@@ -1,79 +1,376 @@
 {
   "schema_version": "4.0",
-  "last_updated": "۱۴۰۳/۰۴/۰۱ | ۱۲:۰۰",
-  "generated_at": 1719820800,
+  "last_updated": "۱۴۰۵/۰۹/۲۲ ۲۱:۰۴",
+  "generated_at": 1797195861,
   "statistics": {
-    "total_count": 4,
-    "critical_count": 1,
-    "last24h_count": 4,
-    "top_category_24h": "💧 آب و تالاب (2 خبر)",
+    "total_count": 18,
+    "critical_count": 3,
+    "last24h_count": 7,
+    "top_category_24h": "💧 آب و تالاب (5 خبر)",
     "category_distribution": [
-      { "id": "wetlands_marine",  "label": "تالاب‌ها، دریا و منابع آب",        "short": "آب و تالاب",  "icon": "💧",  "color": "#0284c7", "bg": "#e0f2fe", "count": 2 },
-      { "id": "climate_soil",     "label": "تغییر اقلیم، خاک و مخاطرات",       "short": "اقلیم و خاک", "icon": "🌡️", "color": "#d97706", "bg": "#fffbeb", "count": 1 },
-      { "id": "biodiversity",     "label": "تنوع زیستی و حیات وحش",            "short": "حیات وحش",   "icon": "🐆",  "color": "#059669", "bg": "#ecfdf5", "count": 1 },
-      { "id": "human_industrial", "label": "محیط زیست انسانی و صنعت",          "short": "هوا و صنعت",  "icon": "🏭",  "color": "#6366f1", "bg": "#eef2ff", "count": 0 },
-      { "id": "governance",       "label": "حکمرانی، حقوقی و محیط‌بانی",       "short": "حکمرانی",    "icon": "⚖️",  "color": "#7c3aed", "bg": "#f5f3ff", "count": 1 }
+      {
+        "id": "wetlands_marine",
+        "label": "تالاب‌ها، دریا و منابع آب",
+        "short": "آب و تالاب",
+        "icon": "💧",
+        "color": "#0284c7",
+        "bg": "#e0f2fe",
+        "count": 7
+      },
+      {
+        "id": "biodiversity",
+        "label": "تنوع زیستی و حیات وحش",
+        "short": "حیات وحش",
+        "icon": "🐆",
+        "color": "#059669",
+        "bg": "#ecfdf5",
+        "count": 6
+      },
+      {
+        "id": "human_industrial",
+        "label": "محیط زیست انسانی و صنعت",
+        "short": "هوا و صنعت",
+        "icon": "🏭",
+        "color": "#6366f1",
+        "bg": "#eef2ff",
+        "count": 5
+      },
+      {
+        "id": "governance",
+        "label": "حکمرانی، حقوقی و محیط‌بانی",
+        "short": "حکمرانی",
+        "icon": "⚖️",
+        "color": "#7c3aed",
+        "bg": "#f5f3ff",
+        "count": 4
+      },
+      {
+        "id": "climate_soil",
+        "label": "تغییر اقلیم، خاک و مخاطرات",
+        "short": "اقلیم و خاک",
+        "icon": "🌡️",
+        "color": "#d97706",
+        "bg": "#fffbeb",
+        "count": 2
+      }
     ],
     "source_distribution": [
-      { "name": "ایرنا",     "count": 2, "color": "#1565C0" },
-      { "name": "ایسنا",     "count": 1, "color": "#1a6b3a" },
-      { "name": "مهر",       "count": 1, "color": "#b71c1c" }
+      {
+        "name": "همشهری",
+        "count": 12,
+        "color": "#33691e"
+      },
+      {
+        "name": "ایسنا",
+        "count": 4,
+        "color": "#1a6b3a"
+      },
+      {
+        "name": "ایرنا",
+        "count": 2,
+        "color": "#1565C0"
+      }
     ]
   },
   "category_meta": [
-    { "id": "human_industrial", "label": "محیط زیست انسانی و صنعت",    "short": "هوا و صنعت",  "icon": "🏭",  "color": "#6366f1", "bg": "#eef2ff" },
-    { "id": "biodiversity",     "label": "تنوع زیستی و حیات وحش",      "short": "حیات وحش",   "icon": "🐆",  "color": "#059669", "bg": "#ecfdf5" },
-    { "id": "wetlands_marine",  "label": "تالاب‌ها، دریا و منابع آب",   "short": "آب و تالاب",  "icon": "💧",  "color": "#0284c7", "bg": "#e0f2fe" },
-    { "id": "climate_soil",     "label": "تغییر اقلیم، خاک و مخاطرات", "short": "اقلیم و خاک", "icon": "🌡️", "color": "#d97706", "bg": "#fffbeb" },
-    { "id": "governance",       "label": "حکمرانی، حقوقی و محیط‌بانی", "short": "حکمرانی",    "icon": "⚖️",  "color": "#7c3aed", "bg": "#f5f3ff" }
+    {
+      "id": "human_industrial",
+      "label": "محیط زیست انسانی و صنعت",
+      "short": "هوا و صنعت",
+      "icon": "🏭",
+      "color": "#6366f1",
+      "bg": "#eef2ff"
+    },
+    {
+      "id": "biodiversity",
+      "label": "تنوع زیستی و حیات وحش",
+      "short": "حیات وحش",
+      "icon": "🐆",
+      "color": "#059669",
+      "bg": "#ecfdf5"
+    },
+    {
+      "id": "wetlands_marine",
+      "label": "تالاب‌ها، دریا و منابع آب",
+      "short": "آب و تالاب",
+      "icon": "💧",
+      "color": "#0284c7",
+      "bg": "#e0f2fe"
+    },
+    {
+      "id": "climate_soil",
+      "label": "تغییر اقلیم، خاک و مخاطرات",
+      "short": "اقلیم و خاک",
+      "icon": "🌡️",
+      "color": "#d97706",
+      "bg": "#fffbeb"
+    },
+    {
+      "id": "governance",
+      "label": "حکمرانی، حقوقی و محیط‌بانی",
+      "short": "حکمرانی",
+      "icon": "⚖️",
+      "color": "#7c3aed",
+      "bg": "#f5f3ff"
+    }
   ],
   "news": [
     {
-      "id": "sample_critical_001",
-      "title": "🚨 هشدار قرمز: آلودگی شدید هوا در ۵ شهر بزرگ — تعطیلی مدارس اعلام شد",
-      "link": "https://www.irna.ir",
-      "summary": "سازمان حفاظت محیط زیست وضعیت قرمز آلودگی هوا را برای تهران، اصفهان، اراک، قم و کرج اعلام کرد. شاخص کیفیت هوا در این شهرها به بالاتر از ۳۰۰ رسیده و مدارس و ادارات دولتی تعطیل شدند. مازوت‌سوزی نیروگاه‌ها به عنوان عامل اصلی این بحران معرفی شد.",
-      "source": "ایرنا",
-      "source_color": "#1565C0",
-      "published": "۱۴۰۳/۰۴/۰۱ ۰۸:۳۰",
-      "timestamp": 1719820800,
-      "categories": ["human_industrial"],
+      "id": "5ed11267f6108f0966a959043c73a6c6",
+      "title": "واکنش سخنگوی سپاه به راستی‌آزمایی سنتکام درباره حوادث تنگه هرمز",
+      "link": "https://www.isna.ir/news/1405092315419/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87-%D8%A8%D9%87-%D8%B1%D8%A7%D8%B3%D8%AA%DB%8C-%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%DB%8C-%D8%B3%D9%86%D8%AA%DA%A9%D8%A7%D9%85-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2",
+      "summary": "سخنگوی سپاه پاسداران انقلاب اسلامی نسبت به ادعای مطرح شده از سوی سنتکام درباره پاکسازی مسیرهای اصلی عبور و مرور در تنگه هرمز از مین‌های دریایی، واکنش نشان داد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۲۲ ۲۱:۰۰",
+      "timestamp": 1797195610,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "e2668722fdad33fd240f6e623f29cf16",
+      "title": "انهدام پهپاد MQ-1 در جنوب قشم/ سپاه: خلیج فارس به گورستان پهپادهای آمریکایی بدل شده است",
+      "link": "https://www.isna.ir/news/1405092215414/%D8%A7%D9%86%D9%87%D8%AF%D8%A7%D9%85-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF-MQ-1-%D8%AF%D8%B1-%D8%AC%D9%86%D9%88%D8%A8-%D9%82%D8%B4%D9%85-%D8%B3%D9%BE%D8%A7%D9%87-%D8%AE%D9%84%DB%8C%D8%AC-%D9%81%D8%A7%D8%B1%D8%B3-%D8%A8%D9%87-%DA%AF%D9%88%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%D9%87%D8%A7%DB%8C",
+      "summary": "روابط‌ عمومی سپاه پاسداران در اطلاعیه‌ای از انهدام یک فروند پهپاد MQ-1 ارتش آمریکا در جنوب قشم با آتش سامانه نوین و پیشرفته پدافندی نیروی هوافضا خبر داد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۲۲ ۲۰:۲۹",
+      "timestamp": 1797193751,
+      "categories": [
+        "biodiversity",
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "0179b0e9e5379dc6040c95beaf590c13",
+      "title": "شکار دوازدهمین پهپاد MQM-170 آمریکایی در جنوب قشم توسط سپاه",
+      "link": "https://www.isna.ir/news/1405092215323/%D8%B4%DA%A9%D8%A7%D8%B1-%D8%AF%D9%88%D8%A7%D8%B2%D8%AF%D9%87%D9%85%DB%8C%D9%86-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF-MQM-170-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AC%D9%86%D9%88%D8%A8-%D9%82%D8%B4%D9%85-%D8%AA%D9%88%D8%B3%D8%B7-%D8%B3%D9%BE%D8%A7%D9%87",
+      "summary": "روابط عمومی سپاه پاسداران اعلام کرد: افسران جوان و نخبه نیروی هوافضای سپاه موفق شدند یک فروند دیگر از پهپادهای آمریکایی MQM-170 را در آسمان جنوب جزیره قشم با بهره‌گیری از سامانه‌های نوین جنگ الکترونیک، تحت کنترل قرار داده و به‌صورت کاملاً سالم به غنیمت بگیرند.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۲۲ ۱۶:۰۷",
+      "timestamp": 1797178022,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "8057c930c6e2e18fd129b405675991e5",
+      "title": "نیروی دریایی سپاه: تنگه هرمز عرصه سرپیچی از مقررات و آزمودن مسیرهای غیرمجاز نیست",
+      "link": "https://www.isna.ir/news/1405092215319/%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D8%B9%D8%B1%D8%B5%D9%87-%D8%B3%D8%B1%D9%BE%DB%8C%DA%86%DB%8C-%D8%A7%D8%B2-%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D9%88-%D8%A2%D8%B2%D9%85%D9%88%D8%AF%D9%86-%D9%85%D8%B3%DB%8C%D8%B1%D9%87%D8%A7%DB%8C",
+      "summary": "نیروی دریایی سپاه پاسداران با تأکید بر اینکه تنگه هرمز عرصه سرپیچی از مقررات و آزمودن مسیرهای غیرمجاز نیست از انفجار شدید و آتش‌سوزی ۲ فروند نفتکش متخلف در آب‌های تنگه هرمز بر اثر برخورد با مین‌های دریایی داد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۲۲ ۱۵:۵۹",
+      "timestamp": 1797177595,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "a97985b3ecc00a3a6ce8d7c5b6b4f4a0",
+      "title": "ثبت گوزن زرد دز با دوربین‌های تله‌ای",
+      "link": "https://www.hamshahrionline.ir/news/1092998/%D8%AB%D8%A8%D8%AA-%DA%AF%D9%88%D8%B2%D9%86-%D8%B2%D8%B1%D8%AF-%D8%AF%D8%B2-%D8%A8%D8%A7-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D8%AA%D9%84%D9%87-%D8%A7%DB%8C",
+      "summary": "پس از سال‌ها رهاسازی گوزن زرد ایرانی در پارک ملی دز، پایش نظام‌مند این گونه با نصب ۱۵دوربین تله‌ای آغاز شده است. نخستین تصاویر این دوربین‌ها حضور یک گوزن ماده بدون تگ را ثبت کرده‌اند؛ گوزنی که به گفته مجریان پروژه، در همین زیستگاه متولد شده و رشد کرده است.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۲ ۱۰:۱۶",
+      "timestamp": 1797156982,
+      "categories": [
+        "biodiversity"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "a8f3078a915619f27285a28175d1348f",
+      "title": "استقرار هوای پاک در چهارگوشه ایران | بازگشت آلودگی به مشهد و تداوم گرد و غبار در یاسوج",
+      "link": "https://www.hamshahrionline.ir/news/1093899/%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D9%87%D9%88%D8%A7%DB%8C-%D9%BE%D8%A7%DA%A9-%D8%AF%D8%B1-%DA%86%D9%87%D8%A7%D8%B1%DA%AF%D9%88%D8%B4%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D8%A8%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%D9%88",
+      "summary": "هوای پاک و قابل قبول در شبانه‌روز گذشته بخش‌های بیشتری از ایران را دربر گرفت، اما گردوغبار در جنوب غرب کشور و آلودگی صنعتی در چند نقطه، شرایط ناسالم و خطرناک ایجاد کرد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۲ ۱۰:۱۶",
+      "timestamp": 1797156976,
+      "categories": [
+        "climate_soil"
+      ],
       "is_critical": true
     },
     {
-      "id": "sample_water_002",
-      "title": "دریاچه ارومیه به پایین‌ترین سطح تراز آبی خود در ۱۰ سال اخیر رسید",
-      "link": "https://www.isna.ir",
-      "summary": "بر اساس آخرین گزارش ستاد احیای دریاچه ارومیه، تراز آبی این دریاچه در تیرماه ۱۴۰۳ به ۱۲۷۰.۳ متر از سطح دریا رسیده که پایین‌ترین رقم در یک دهه اخیر است. کارشناسان خشکسالی مستمر و برداشت بی‌رویه از منابع آبی حوضه را عامل اصلی این وضعیت می‌دانند.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۳/۰۴/۰۱ ۱۰:۱۵",
-      "timestamp": 1719827700,
-      "categories": ["wetlands_marine"],
-      "is_critical": false
+      "id": "968ef0e1678d609b1d51f9369496d3db",
+      "title": "آماده‌باش فوری مدیریت بحران در ۶ استان | از جاری شدن سیل تا انسداد مسیرهای برفگیر",
+      "link": "https://www.hamshahrionline.ir/news/1094053/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D9%81%D9%88%D8%B1%DB%8C-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%DB%B6-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D8%AC%D8%A7%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D8%B3%DB%8C%D9%84-%D8%AA%D8%A7-%D8%A7%D9%86%D8%B3%D8%AF%D8%A7%D8%AF",
+      "summary": "­سازمان مدیریت بحران کشور به دلیل صدور هشدار نارنجی برای بعضی مناطق در پی تشدید فعالیت سامانه بارشی به حالت آماده‌باش درآمد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۲ ۰۷:۲۵",
+      "timestamp": 1797146738,
+      "categories": [
+        "wetlands_marine",
+        "climate_soil"
+      ],
+      "is_critical": true
     },
     {
-      "id": "sample_wildlife_003",
-      "title": "موفقیت طرح ردیابی یوزپلنگ ایرانی؛ شناسایی ۳ توله جدید در خراسان شمالی",
-      "link": "https://www.mehrnews.com",
-      "summary": "یگان حفاظت سازمان محیط زیست خراسان شمالی موفق به شناسایی ۳ توله یوزپلنگ ایرانی در منطقه حفاظت‌شده توران شد. این کشف که با استفاده از دوربین‌های تله‌ای صورت گرفته، تعداد یوزپلنگ‌های شناسایی‌شده در سال جاری را به ۱۷ قلاده رساند.",
-      "source": "مهر",
-      "source_color": "#b71c1c",
-      "published": "۱۴۰۳/۰۴/۰۱ ۱۱:۴۵",
-      "timestamp": 1719834300,
-      "categories": ["biodiversity"],
-      "is_critical": false
-    },
-    {
-      "id": "sample_climate_004",
-      "title": "جنگل‌خواری در حاشیه جنگل‌های هیرکانی؛ یگان حفاظت ۴ متخلف را دستگیر کرد",
-      "link": "https://www.irna.ir",
-      "summary": "مأموران یگان حفاظت محیط زیست گیلان در عملیاتی مشترک با نیروی انتظامی ۴ نفر متخلف را که اقدام به تغییر کاربری اراضی جنگلی در منطقه سیاهکل کرده بودند، دستگیر کردند. جرایم زیست‌محیطی این افراد به مراجع قضایی ارجاع داده شد.",
+      "id": "80a939eb827d104aa3af3e613a9e0b0c",
+      "title": "نماینده اسدآباد: استیضاح وزیر کار در شرایط کنونی به سود کشور و مردم نیست",
+      "link": "https://www.irna.ir/news/86347363/%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D8%A7%D8%B3%D8%AF%D8%A2%D8%A8%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%DB%8C%D8%B6%D8%A7%D8%AD-%D9%88%D8%B2%DB%8C%D8%B1-%DA%A9%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%DA%A9%D9%86%D9%88%D9%86%DB%8C-%D8%A8%D9%87-%D8%B3%D9%88%D8%AF-%DA%A9%D8%B4%D9%88%D8%B1",
+      "summary": "اسدآباد- ایرنا- نماینده مردم اسدآباد در مجلس شورای اسلامی گفت: تغییر وزیر تعاون، کار و رفاه اجتماعی در شرایط فعلی و ایجاد وقفه در روند مدیریتی این وزارتخانه، در شرایط کنونی به سود کشور و مردم نیست.",
       "source": "ایرنا",
       "source_color": "#1565C0",
-      "published": "۱۴۰۳/۰۴/۰۱ ۱۳:۰۰",
-      "timestamp": 1719838800,
-      "categories": ["governance", "climate_soil"],
+      "published": "۱۴۰۵/۰۹/۲۱ ۰۶:۲۶",
+      "timestamp": 1797056770,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "a2e0fb7ca4aca88b3f94091f6178f1e1",
+      "title": "مجروحیت شدید مأمور منابع طبیعی توسط متخلفان + عکس",
+      "link": "https://www.hamshahrionline.ir/news/1093673/%D9%85%D8%AC%D8%B1%D9%88%D8%AD%DB%8C%D8%AA-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%85%D8%A3%D9%85%D9%88%D8%B1-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%D8%B7%D8%A8%DB%8C%D8%B9%DB%8C-%D8%AA%D9%88%D8%B3%D8%B7-%D9%85%D8%AA%D8%AE%D9%84%D9%81%D8%A7%D9%86-%D8%B9%DA%A9%D8%B3",
+      "summary": "مدیرکل منابع طبیعی گیلان از پیگیری قضایی حادثه حمله به مدمور یگان حفاظت این اداره‌کل توسط متخلفان خبر داد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۱ ۰۶:۰۴",
+      "timestamp": 1797055447,
+      "categories": [
+        "biodiversity",
+        "governance"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "ce936090c37a9c2de1a2510fd9b7d60e",
+      "title": "انتقادات به وزارت کار بیشتر سلیقه‌ای است/ بخشی از مشکلات کارگران ناشی از شرایط جنگی است",
+      "link": "https://www.irna.ir/news/86345146/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A8%D9%87-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%DA%A9%D8%A7%D8%B1-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%D8%B3%D9%84%DB%8C%D9%82%D9%87-%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA-%D8%A8%D8%AE%D8%B4%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B4%DA%A9%D9%84%D8%A7%D8%AA-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86",
+      "summary": "تهران - ایرنا - وزیر کار دولتهای سازندگی و اصلاحات، بخشی از مشکلات حوزه کار و کارگران را ناشی از پیامدهای جنگ دانست و تاکید کرد: پاره‌ای از انتقاداتی که به وزارت تعاون مطرح می‌شود بیشتر سلیقه‌ای است تا تخصصی و به نظر نمی‌رسد در مقایسه با سایر دستگاه‌ها در اولویت بررسی قرار داشته باشد.",
+      "source": "ایرنا",
+      "source_color": "#1565C0",
+      "published": "۱۴۰۵/۰۹/۲۱ ۰۴:۳۲",
+      "timestamp": 1797049920,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "66b11301aef205258bbe606db2aa0d82",
+      "title": "اسنقرار هوای پاک در سراسر ایران | گچساران در صدر شهرهای آلوده",
+      "link": "https://www.hamshahrionline.ir/news/1093600/%D8%A7%D8%B3%D9%86%D9%82%D8%B1%D8%A7%D8%B1-%D9%87%D9%88%D8%A7%DB%8C-%D9%BE%D8%A7%DA%A9-%D8%AF%D8%B1-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%DA%AF%DA%86%D8%B3%D8%A7%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1%D9%87%D8%A7%DB%8C-%D8%A2%D9%84%D9%88%D8%AF%D9%87",
+      "summary": "کیفیت هوای بخش‌های گسترده‌ای از کشور در شبانه‌روز گذشته بهبود یافت و بیشتر مناطق در شرایط پاک تا قابل قبول قرار گرفتند. با این حال، گچساران با ثبت شاخص ۲۲۱ و ورود به محدوده بسیار ناسالم آلوده‌ترین شهر کشور شد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۰ ۱۷:۰۲",
+      "timestamp": 1797008554,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "5452d9d08bd997e9367a503cc3fc3082",
+      "title": "هوای پاک بیشتر مناطق ایران را فرا گرفت | یاسوج با شاخص ۵۰۰ در وضعیت خطرناک",
+      "link": "https://www.hamshahrionline.ir/news/1093392/%D9%87%D9%88%D8%A7%DB%8C-%D9%BE%D8%A7%DA%A9-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D9%81%D8%B1%D8%A7-%DA%AF%D8%B1%D9%81%D8%AA-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D8%A8%D8%A7-%D8%B4%D8%A7%D8%AE%D8%B5-%DB%B5%DB%B0%DB%B0-%D8%AF%D8%B1",
+      "summary": "کیفیت هوای کشور در شبانه‌روز گذشته به‌طور محسوسی بهبود یافت و بخش بزرگی از مناطق ایران هوای پاک تا قابل قبول داشتند.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۱۹ ۱۶:۵۷",
+      "timestamp": 1796921839,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": true
+    },
+    {
+      "id": "efe689219fab3c984353823c327cb195",
+      "title": "آلودگی به شهرهای صنعتی و پرجمعیت رسید | یاسوج آلوده‌ ترین شهر ایران شد",
+      "link": "https://www.hamshahrionline.ir/news/1092959/%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D8%A8%D9%87-%D8%B4%D9%87%D8%B1%D9%87%D8%A7%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-%D9%88-%D9%BE%D8%B1%D8%AC%D9%85%D8%B9%DB%8C%D8%AA-%D8%B1%D8%B3%DB%8C%D8%AF-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D8%A2%D9%84%D9%88%D8%AF%D9%87-%D8%AA%D8%B1%DB%8C%D9%86-%D8%B4%D9%87%D8%B1",
+      "summary": "افزایش غلظت آلاینده‌ها در بخش‌هایی از مناطق صنعتی و پرجمعیت کشور، کیفیت هوا را در چند استان و شهر به محدوده ناسالم رساند.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۱۷ ۱۷:۲۴",
+      "timestamp": 1796750657,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "3b0e5110325fdbcaeacf313b3b64f512",
+      "title": "جای خالی زنان در حفاظت از طبیعت | مگر شکارچی زن داریم که محیط‌بان زن داشته باشیم؟",
+      "link": "https://www.hamshahrionline.ir/news/1092654/%D8%AC%D8%A7%DB%8C-%D8%AE%D8%A7%D9%84%DB%8C-%D8%B2%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AD%D9%81%D8%A7%D8%B8%D8%AA-%D8%A7%D8%B2-%D8%B7%D8%A8%DB%8C%D8%B9%D8%AA-%D9%85%DA%AF%D8%B1-%D8%B4%DA%A9%D8%A7%D8%B1%DA%86%DB%8C-%D8%B2%D9%86-%D8%AF%D8%A7%D8%B1%DB%8C%D9%85-%DA%A9%D9%87-%D9%85%D8%AD%DB%8C%D8%B7-%D8%A8%D8%A7%D9%86",
+      "summary": "سال‌ها پیش یکی از مدیران سازمان حفاظت محیط زیست در پاسخ به این پرسش که چرا محیط‌بان زن نداریم، گفته بود: «مگر شکارچی زن داریم که محیط‌بان زن داشته باشیم؟»؛ استدلالی که حفاظت از طبیعت را به مقابله مسلحانه با شکارچیان محدود می‌کند.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۱۷ ۱۲:۲۳",
+      "timestamp": 1796732589,
+      "categories": [
+        "biodiversity",
+        "governance"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "c7c27d3f1e9075a96e776bc8ce95760a",
+      "title": "دستگیری ۳ شکارچی غیرمجاز پرندگان و کشف شکار و سلاح + تصاویر",
+      "link": "https://www.hamshahrionline.ir/news/1092823/%D8%AF%D8%B3%D8%AA%DA%AF%DB%8C%D8%B1%DB%8C-%DB%B3-%D8%B4%DA%A9%D8%A7%D8%B1%DA%86%DB%8C-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%D9%BE%D8%B1%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D9%88-%DA%A9%D8%B4%D9%81-%D8%B4%DA%A9%D8%A7%D8%B1-%D9%88-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1",
+      "summary": "فرمانده یگان حفاظت محیط زیست خوزستان از دستگیری چند متخلف شکار و صید غیرمجاز و کشف سلاح‌، تور، پرندگان زنده و لاشه شکار خبر داد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۱۷ ۰۹:۰۲",
+      "timestamp": 1796720567,
+      "categories": [
+        "biodiversity",
+        "governance"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "8f4ce3f9e062b63773244fa37b2d504b",
+      "title": "مجروحیت ۲ محیط‌بان در درگیری با شکارچیان + عکس",
+      "link": "https://www.hamshahrionline.ir/news/1092373/%D9%85%D8%AC%D8%B1%D9%88%D8%AD%DB%8C%D8%AA-%DB%B2-%D9%85%D8%AD%DB%8C%D8%B7-%D8%A8%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A8%D8%A7-%D8%B4%DA%A9%D8%A7%D8%B1%DA%86%DB%8C%D8%A7%D9%86-%D8%B9%DA%A9%D8%B3",
+      "summary": "مدیرکل حفاظت محیط زیست آذربایجان غربی از زخمی شدن دو محیط‌بان در درگیری با شکارچیان متخلف در منطقه حفاظت‌شده خبر داد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۱۶ ۰۶:۰۰",
+      "timestamp": 1796623228,
+      "categories": [
+        "biodiversity",
+        "governance"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "01e717a3b6253ab7da35124551220af8",
+      "title": "بازگشت هوای پاک به بخش بزرگی از ایران | خوزستان در صدر مناطق آلوده",
+      "link": "https://www.hamshahrionline.ir/news/1092313/%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D9%87%D9%88%D8%A7%DB%8C-%D9%BE%D8%A7%DA%A9-%D8%A8%D9%87-%D8%A8%D8%AE%D8%B4-%D8%A8%D8%B2%D8%B1%DA%AF%DB%8C-%D8%A7%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1-%D9%85%D9%86%D8%A7%D8%B7%D9%82",
+      "summary": "ورود سامانه فعال جوی و ناپایداری هوابخش عمده ای از نقشه کیفیت هوای کشور را به رنگ سبز و زرد درآورد. با وجود بهبود شرایط در بیشتر مناطق، ۵ نقطه از کشور همچنان هوای ناسالم برای همه گروه‌های سنی داشتند و خوزستان آلوده‌ترین پهنه کشور بود.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۱۵ ۱۷:۲۹",
+      "timestamp": 1796578143,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "c8628cfece26fde84ca9e82cca7f8f06",
+      "title": "بیش از ۹۰ درصد نمک کشور از اینجا تامین می شود | پایتخت نمک ایران را بهتر بشناسید",
+      "link": "https://www.hamshahrionline.ir/news/1092259/%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B9%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%86%D9%85%DA%A9-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A7%D8%B2-%D8%A7%DB%8C%D9%86%D8%AC%D8%A7-%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D9%86%D9%85%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+      "summary": "در غرب سمنان، شهری قرار دارد که بخش عمده نمک کشور از دل معادن آن بیرون می‌آید؛ گرمسار با ۳۰ معدن عمده نمک نه‌تنها یکی از قطب‌های مهم معدنی ایران است، بلکه در دل کوه‌هایش چشم‌اندازهایی شبیه غارهای یخی دارد که می‌توانند مقصد تازه‌ای برای گردشگران باشند.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۱۵ ۱۳:۵۹",
+      "timestamp": 1796565583,
+      "categories": [
+        "human_industrial"
+      ],
       "is_critical": false
     }
   ]
