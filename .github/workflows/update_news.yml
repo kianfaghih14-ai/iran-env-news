@@ -1,0 +1,108 @@
+# ==============================================================================
+#  🌿 GitHub Actions Workflow: بروزرسانی خودکار اخبار محیط زیست
+#  اجرا: هر ۲ ساعت یک‌بار + قابلیت اجرای دستی
+# ==============================================================================
+
+name: 🌿 Update Environmental News
+
+on:
+  # ===== اجرای خودکار: هر ۲ ساعت یک‌بار =====
+  # دقیقه ۰ هر ساعت زوج (UTC) | توجه: GitHub Actions ممکن است ۱۵ دقیقه تأخیر داشته باشد
+  schedule:
+    - cron: "0 */2 * * *"
+
+  # ===== اجرای دستی از پنل GitHub Actions =====
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: "دلیل اجرای دستی (اختیاری)"
+        required: false
+        default: "بروزرسانی دستی"
+
+# ===== مجوزهای لازم برای Push خودکار =====
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    name: 📰 Fetch & Update News Data
+    runs-on: ubuntu-latest
+
+    steps:
+      # ===== مرحله ۱: دریافت کد از مخزن =====
+      - name: ⬇️ Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          # استفاده از توکن پیش‌فرض GitHub برای امکان Push بعدی
+          token: ${{ secrets.GITHUB_TOKEN }}
+          # دریافت تمام تاریخچه کامیت‌ها (برای Push صحیح)
+          fetch-depth: 0
+
+      # ===== مرحله ۲: نصب Python 3.12 =====
+      - name: 🐍 Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"  # کش کردن پکیج‌ها برای سرعت بیشتر
+
+      # ===== مرحله ۳: نصب وابستگی‌های پایتون =====
+      - name: 📦 Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      # ===== مرحله ۴: اجرای ایجنت پایتون =====
+      - name: 🤖 Run News Agent
+        run: |
+          echo "🚀 شروع اجرای ایجنت..."
+          python agent.py
+          echo "✅ ایجنت با موفقیت اجرا شد."
+
+      # ===== مرحله ۵: بررسی وجود تغییر در فایل JSON =====
+      - name: 🔍 Check for Changes
+        id: check_changes
+        run: |
+          if git diff --quiet news_data.json; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+            echo "⚠️ هیچ تغییری در news_data.json وجود ندارد."
+          else
+            echo "changed=true" >> $GITHUB_OUTPUT
+            echo "✅ تغییرات جدید شناسایی شدند."
+          fi
+
+      # ===== مرحله ۶: Commit و Push خودکار فایل JSON =====
+      - name: 💾 Commit & Push Updated Data
+        if: steps.check_changes.outputs.changed == 'true'
+        run: |
+          # تنظیم هویت Git برای کامیت خودکار
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+
+          # اضافه کردن فایل JSON به Staging Area
+          git add news_data.json
+
+          # گرفتن تعداد اخبار از فایل JSON برای پیام کامیت
+          NEWS_COUNT=$(python -c "import json; d=json.load(open('news_data.json')); print(d.get('total_count', 0))")
+          TIMESTAMP=$(date -u +'%Y-%m-%d %H:%M UTC')
+
+          # کامیت با پیام توصیفی
+          git commit -m "🌿 auto-update: ${NEWS_COUNT} اخبار محیط زیست | ${TIMESTAMP}"
+
+          # Push به شاخه اصلی
+          git push origin HEAD:${{ github.ref_name }}
+
+          echo "🎉 اخبار با موفقیت Push شدند!"
+
+      # ===== مرحله ۷: نمایش خلاصه نتایج =====
+      - name: 📊 Summary Report
+        run: |
+          if [ -f news_data.json ]; then
+            COUNT=$(python -c "import json; d=json.load(open('news_data.json')); print(d.get('total_count', 0))")
+            UPDATED=$(python -c "import json; d=json.load(open('news_data.json')); print(d.get('last_updated', 'N/A'))")
+            echo "## 🌿 گزارش بروزرسانی اخبار" >> $GITHUB_STEP_SUMMARY
+            echo "| شاخص | مقدار |" >> $GITHUB_STEP_SUMMARY
+            echo "|------|-------|" >> $GITHUB_STEP_SUMMARY
+            echo "| 📰 تعداد اخبار | ${COUNT} |" >> $GITHUB_STEP_SUMMARY
+            echo "| 🕐 آخرین بروزرسانی | ${UPDATED} |" >> $GITHUB_STEP_SUMMARY
+            echo "| ✅ وضعیت | موفق |" >> $GITHUB_STEP_SUMMARY
+          fi
