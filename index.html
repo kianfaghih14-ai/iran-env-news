@@ -3,64 +3,66 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>رصد اخبار محیط زیست ایران 🌿</title>
-  <meta name="description" content="داشبورد هوشمند رصد و تجمیع اخبار محیط زیست ایران از معتبرترین خبرگزاری‌های کشور" />
+  <title>سامانه هوشمند رصد و پایش استراتژیک محیط زیست کشور</title>
+  <meta name="description" content="داشبورد مدیریتی ویژه ریاست سازمان حفاظت محیط زیست — رصد، پایش و تحلیل هوشمند اخبار زیست‌محیطی ایران" />
 
-  <!-- ===== فونت فارسی وزیرمتن ===== -->
+  <!-- ═══ فونت وزیرمتن ═══ -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-  <!-- ===== Tailwind CSS CDN ===== -->
+  <!-- ═══ Tailwind CSS ═══ -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- ===== Alpine.js CDN (مدیریت وضعیت، جستجو، فیلتر) ===== -->
+  <!-- ═══ Alpine.js ═══ -->
   <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 
-  <!-- ===== Lucide Icons ===== -->
+  <!-- ═══ Chart.js ═══ -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+
+  <!-- ═══ Marked.js ═══ -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <!-- ═══ Lucide Icons ═══ -->
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 
   <script>
-    // ===== تنظیمات Tailwind: فونت فارسی و رنگ‌های سفارشی =====
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: {
-            sans: ["Vazirmatn", "sans-serif"],
-          },
+          fontFamily: { sans: ["Vazirmatn", "sans-serif"] },
           colors: {
-            jade: {
-              50:  "#edfcf4",
-              100: "#d3f8e3",
-              200: "#aaf0cb",
-              300: "#72e3ab",
-              400: "#38ce86",
-              500: "#16a76b",
-              600: "#0b8757",
-              700: "#0a6c47",
-              800: "#0b563a",
-              900: "#0a4730",
-              950: "#052817",
+            doe: {
+              50:   "#ecfdf5",
+              100:  "#d1fae5",
+              200:  "#a7f3d0",
+              300:  "#6ee7b7",
+              400:  "#34d399",
+              500:  "#10b981",
+              600:  "#059669",
+              700:  "#047857",
+              800:  "#065f46",
+              900:  "#064e3b",
+              950:  "#022c22",
             },
-          },
-          animation: {
-            "fade-in": "fadeIn 0.4s ease-in-out",
-            "slide-up": "slideUp 0.3s ease-out",
-            shimmer: "shimmer 1.5s infinite linear",
           },
           keyframes: {
-            fadeIn: {
-              "0%": { opacity: "0", transform: "translateY(10px)" },
-              "100%": { opacity: "1", transform: "translateY(0)" },
-            },
-            slideUp: {
-              "0%": { opacity: "0", transform: "translateY(20px)" },
-              "100%": { opacity: "1", transform: "translateY(0)" },
-            },
-            shimmer: {
-              "0%": { backgroundPosition: "-200% 0" },
-              "100%": { backgroundPosition: "200% 0" },
-            },
+            fadeInUp:  { "0%": { opacity: "0", transform: "translateY(14px)" }, "100%": { opacity: "1", transform: "translateY(0)" } },
+            fadeIn:    { "0%": { opacity: "0" }, "100%": { opacity: "1" } },
+            scaleIn:   { "0%": { opacity: "0", transform: "scale(0.94)" }, "100%": { opacity: "1", transform: "scale(1)" } },
+            shimmer:   { "0%": { backgroundPosition: "-600% 0" }, "100%": { backgroundPosition: "600% 0" } },
+            critPulse: { "0%, 100%": { boxShadow: "0 0 0 0 rgba(239,68,68,0.5)" }, "50%": { boxShadow: "0 0 0 8px rgba(239,68,68,0)" } },
+            spin:      { "to": { transform: "rotate(360deg)" } },
+            bounce3:   { "0%, 100%": { transform: "translateY(0)" }, "50%": { transform: "translateY(-6px)" } },
+          },
+          animation: {
+            "fade-in-up": "fadeInUp 0.4s ease-out both",
+            "fade-in":    "fadeIn 0.3s ease-out both",
+            "scale-in":   "scaleIn 0.25s ease-out",
+            shimmer:      "shimmer 2s infinite linear",
+            "crit-pulse": "critPulse 1.6s ease-in-out infinite",
+            spin:         "spin 0.9s linear infinite",
+            bounce3:      "bounce3 0.8s ease-in-out infinite",
           },
         },
       },
@@ -68,404 +70,1171 @@
   </script>
 
   <style>
-    /* ===== استایل‌های سفارشی ===== */
-    body {
-      font-family: "Vazirmatn", sans-serif;
-      background-color: #f0faf5;
+    /* ══════ پایه ══════════════════════════════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; }
+    body { font-family: "Vazirmatn", sans-serif; background: #f1f5f4; color: #1a2e1f; }
+    ::-webkit-scrollbar       { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: #f1f5f4; }
+    ::-webkit-scrollbar-thumb { background: #059669; border-radius: 4px; }
+
+    /* ══════ هدر ═══════════════════════════════════════════════════════════ */
+    .header-bg {
+      background: linear-gradient(135deg, #022c22 0%, #064e3b 45%, #065f46 75%, #047857 100%);
     }
 
-    /* اسکرول‌بار زیبا */
-    ::-webkit-scrollbar { width: 6px; }
-    ::-webkit-scrollbar-track { background: #f0faf5; }
-    ::-webkit-scrollbar-thumb { background: #16a76b; border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: #0a6c47; }
+    /* ══════ KPI Cards ═════════════════════════════════════════════════════ */
+    .kpi-card { transition: transform 0.2s, box-shadow 0.2s; }
+    .kpi-card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(6,78,59,0.14); }
 
-    /* Skeleton Loader */
+    /* ══════ کارت بحرانی ═══════════════════════════════════════════════════ */
+    .critical-badge { animation: critPulse 1.6s ease-in-out infinite; }
+    .critical-card  { border-right: 4px solid #ef4444 !important; }
+
+    /* ══════ Skeleton ══════════════════════════════════════════════════════ */
     .skeleton {
-      background: linear-gradient(
-        90deg,
-        #e2f5ec 25%,
-        #c8eed9 50%,
-        #e2f5ec 75%
-      );
-      background-size: 200% 100%;
-      animation: shimmer 1.5s infinite linear;
-      border-radius: 8px;
+      background: linear-gradient(90deg, #d1fae5 25%, #a7f3d0 50%, #d1fae5 75%);
+      background-size: 600% 100%;
+      animation: shimmer 2s infinite linear;
+      border-radius: 6px;
     }
 
-    /* گلاس‌مورفیسم برای کارت‌ها */
-    .news-card {
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-      backdrop-filter: blur(8px);
-    }
-    .news-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 32px rgba(10, 108, 71, 0.15);
-    }
-
-    /* نشانگر رنگی کنار کارت */
-    .source-badge {
-      display: inline-flex;
-      align-items: center;
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 2px 10px;
-      border-radius: 999px;
+    /* ══════ فیلتر تب‌ها ════════════════════════════════════════════════════ */
+    .tab-btn { transition: all 0.18s ease; }
+    .tab-btn.active {
+      background: #064e3b !important;
+      color: white !important;
+      border-color: #064e3b !important;
+      box-shadow: 0 3px 10px rgba(6,78,59,0.4);
     }
 
-    /* دکمه‌های فیلتر فعال */
-    .filter-btn.active {
-      background-color: #0b8757;
-      color: white;
-      box-shadow: 0 2px 8px rgba(11, 135, 87, 0.4);
+    /* ══════ دکمه AI ════════════════════════════════════════════════════════ */
+    .ai-btn {
+      background: linear-gradient(135deg, #064e3b, #059669, #34d399);
+      background-size: 200% 200%;
+      transition: background-position 0.4s, transform 0.2s, box-shadow 0.2s;
+    }
+    .ai-btn:hover {
+      background-position: right center;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(16,185,129,0.5);
+    }
+    .ai-btn:disabled { opacity: 0.65; transform: none; cursor: not-allowed; }
+
+    /* ══════ مودال ═════════════════════════════════════════════════════════ */
+    .modal-bg  { backdrop-filter: blur(7px); background: rgba(2,44,34,0.65); }
+    .modal-box { animation: scaleIn 0.25s ease-out; }
+
+    /* ══════ Markdown گزارش AI ═════════════════════════════════════════════ */
+    .ai-md h1, .ai-md h2, .ai-md h3 { color: #064e3b; font-weight: 800; margin: 1.1rem 0 0.5rem; }
+    .ai-md h1 { font-size: 1.3rem; border-bottom: 3px solid #d1fae5; padding-bottom: 6px; }
+    .ai-md h2 { font-size: 1.1rem; border-bottom: 2px solid #d1fae5; padding-bottom: 4px; }
+    .ai-md h3 { font-size: 1rem; }
+    .ai-md p  { margin: 0.6rem 0; line-height: 2; color: #1a3728; }
+    .ai-md ul, .ai-md ol { padding-right: 1.5rem; margin: 0.5rem 0; }
+    .ai-md li { margin: 0.35rem 0; line-height: 1.9; color: #1a3728; }
+    .ai-md strong { color: #022c22; font-weight: 800; }
+    .ai-md hr  { border-color: #d1fae5; margin: 1.2rem 0; }
+    .ai-md blockquote {
+      border-right: 4px solid #059669;
+      background: #ecfdf5;
+      padding: 0.7rem 1rem;
+      border-radius: 6px;
+      margin: 0.8rem 0;
+      color: #064e3b;
+    }
+    .ai-md code {
+      background: #d1fae5;
+      color: #064e3b;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.88em;
+    }
+    .ai-md table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+    .ai-md th { background: #064e3b; color: white; padding: 8px 12px; }
+    .ai-md td { padding: 7px 12px; border: 1px solid #d1fae5; }
+    .ai-md tr:nth-child(even) td { background: #f0fdf4; }
+
+    /* ══════ کارت خبر ══════════════════════════════════════════════════════ */
+    .news-card { transition: transform 0.2s, box-shadow 0.2s; }
+    .news-card:hover { transform: translateY(-3px); box-shadow: 0 12px 36px rgba(6,78,59,0.13); }
+
+    /* ══════ جستجو ═════════════════════════════════════════════════════════ */
+    .search-box:focus { outline: none; box-shadow: 0 0 0 3px rgba(5,150,105,0.3); }
+    mark { background: #bbf7d0; color: #022c22; border-radius: 3px; padding: 0 2px; }
+
+    /* ══════ print styles ══════════════════════════════════════════════════ */
+    @media print {
+      header, .no-print { display: none !important; }
+      .print-area { max-width: 100% !important; padding: 0 !important; }
+      body { background: white; }
     }
 
-    /* جستجو - Focus */
-    .search-input:focus {
-      outline: none;
-      box-shadow: 0 0 0 3px rgba(22, 167, 107, 0.3);
-    }
-
-    /* انیمیشن ظهور تدریجی کارت‌ها */
-    .news-card {
-      animation: fadeIn 0.4s ease-in-out both;
-    }
-    .news-card:nth-child(1)  { animation-delay: 0.05s; }
-    .news-card:nth-child(2)  { animation-delay: 0.10s; }
-    .news-card:nth-child(3)  { animation-delay: 0.15s; }
-    .news-card:nth-child(4)  { animation-delay: 0.20s; }
-    .news-card:nth-child(5)  { animation-delay: 0.25s; }
-    .news-card:nth-child(6)  { animation-delay: 0.30s; }
-
-    /* گرادیان هدر */
-    .hero-gradient {
-      background: linear-gradient(135deg, #052817 0%, #0a6c47 50%, #16a76b 100%);
-    }
-
-    /* استایل لینک خبر */
-    .news-link {
-      color: #0a4730;
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-    .news-link:hover {
-      color: #16a76b;
-    }
-
-    /* بج پالس زنده */
-    .live-dot {
-      animation: pulse 2s infinite;
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.4; }
-    }
+    /* تأخیر ترتیبی کارت‌ها */
+    .news-card:nth-child(1)  { animation-delay: 0.04s; }
+    .news-card:nth-child(2)  { animation-delay: 0.08s; }
+    .news-card:nth-child(3)  { animation-delay: 0.12s; }
+    .news-card:nth-child(4)  { animation-delay: 0.16s; }
+    .news-card:nth-child(5)  { animation-delay: 0.20s; }
+    .news-card:nth-child(6)  { animation-delay: 0.24s; }
+    .news-card:nth-child(7)  { animation-delay: 0.28s; }
+    .news-card:nth-child(8)  { animation-delay: 0.32s; }
+    .news-card:nth-child(9)  { animation-delay: 0.36s; }
   </style>
 </head>
 
-<body class="min-h-screen bg-jade-50 text-gray-800">
+<body class="min-h-screen">
 
-  <!-- ======================================================
-       🌿 کامپوننت اصلی Alpine.js
-       ====================================================== -->
-  <div
-    x-data="newsApp()"
-    x-init="init()"
-    class="min-h-screen"
-  >
+<!-- ══════════════════════════════════════════════════════════════════════════
+     🌿  کامپوننت اصلی Alpine.js
+══════════════════════════════════════════════════════════════════════════ -->
+<div x-data="doeApp()" x-init="init()" class="min-h-screen">
 
-    <!-- ===== هدر / Hero Section ===== -->
-    <header class="hero-gradient text-white shadow-lg">
-      <div class="max-w-7xl mx-auto px-4 py-8 sm:py-10">
-        
-        <!-- ردیف اول: لوگو و اطلاعات -->
-        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-6">
-          
-          <!-- لوگو و عنوان -->
-          <div class="flex items-center gap-3">
-            <div class="w-12 h-12 bg-white/15 rounded-2xl flex items-center justify-center backdrop-blur-sm border border-white/20">
-              <span class="text-2xl">🌿</span>
-            </div>
-            <div>
-              <h1 class="text-xl sm:text-2xl font-black tracking-tight leading-tight">
-                رصد اخبار محیط زیست
-              </h1>
-              <p class="text-jade-200 text-sm font-light">ایجنت هوشمند تجمیع اخبار زیست‌محیطی ایران</p>
-            </div>
+  <!-- ══════ هدر رسمی سازمان ═══════════════════════════════════════════════ -->
+  <header class="header-bg text-white shadow-2xl no-print">
+    <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 py-5 sm:py-7">
+
+      <!-- ردیف ۱: برند + ابزار -->
+      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 mb-5">
+
+        <!-- لوگو و عنوان رسمی -->
+        <div class="flex items-center gap-4">
+          <div class="w-14 h-14 bg-white/15 rounded-2xl flex items-center justify-center border border-white/20 shadow-inner flex-shrink-0">
+            <span class="text-3xl">🌿</span>
           </div>
-
-          <!-- وضعیت زنده -->
-          <div class="flex flex-col items-end gap-2">
-            <!-- شمارنده اخبار -->
-            <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-xl px-4 py-2 border border-white/15">
-              <i data-lucide="newspaper" class="w-4 h-4 text-jade-300"></i>
-              <span class="text-sm font-medium">
-                <span class="font-bold text-jade-200" x-text="filteredNews.length"></span>
-                <span class="text-white/70"> از </span>
-                <span class="font-bold" x-text="allNews.length"></span>
-                <span class="text-white/70"> خبر</span>
-              </span>
-            </div>
-
-            <!-- زمان آخرین بروزرسانی -->
-            <div class="flex items-center gap-2 text-jade-200 text-xs">
-              <span class="live-dot inline-block w-2 h-2 bg-green-400 rounded-full"></span>
-              <i data-lucide="clock" class="w-3.5 h-3.5"></i>
-              <span>آخرین بروزرسانی ربات:</span>
-              <span class="font-semibold text-white" x-text="lastUpdated || 'در حال دریافت...'"></span>
-            </div>
+          <div>
+            <h1 class="text-lg sm:text-xl lg:text-2xl font-black leading-tight tracking-tight">
+              سامانه هوشمند رصد و پایش استراتژیک
+            </h1>
+            <p class="text-green-200 text-xs sm:text-sm font-light mt-0.5">
+              محیط زیست کشور | ویژه ریاست و مدیران ارشد سازمان حفاظت محیط زیست
+            </p>
           </div>
         </div>
 
-        <!-- ردیف دوم: جعبه جستجو -->
-        <div class="relative">
-          <div class="absolute inset-y-0 right-4 flex items-center pointer-events-none">
-            <i data-lucide="search" class="w-5 h-5 text-jade-300"></i>
+        <!-- ابزار سمت چپ -->
+        <div class="flex flex-col items-end gap-2.5">
+          <!-- زمان بروزرسانی -->
+          <div class="flex items-center gap-2 text-xs text-green-200">
+            <span class="w-2 h-2 bg-green-400 rounded-full inline-block" style="animation: critPulse 2s infinite;"></span>
+            <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+            <span>آخرین بروزرسانی ربات:</span>
+            <span class="font-bold text-white" x-text="lastUpdated || 'در حال دریافت...'"></span>
           </div>
-          <input
-            type="text"
-            x-model="searchQuery"
-            @input="filterNews()"
-            placeholder="جستجوی زنده در عنوان و متن اخبار..."
-            class="search-input w-full bg-white/10 backdrop-blur-sm border border-white/20 text-white placeholder-jade-300 rounded-2xl pr-12 pl-4 py-3.5 text-sm font-medium transition-all focus:bg-white/20 focus:border-white/40"
-          />
-          <!-- دکمه پاک کردن جستجو -->
-          <button
-            x-show="searchQuery.length > 0"
-            @click="searchQuery = ''; filterNews();"
-            class="absolute inset-y-0 left-4 flex items-center text-jade-300 hover:text-white transition-colors"
-          >
-            <i data-lucide="x-circle" class="w-5 h-5"></i>
-          </button>
-        </div>
-
-      </div>
-    </header>
-
-    <!-- ===== نوار فیلتر خبرگزاری‌ها ===== -->
-    <div class="bg-white border-b border-jade-100 shadow-sm sticky top-0 z-10">
-      <div class="max-w-7xl mx-auto px-4">
-        <div class="flex items-center gap-2 overflow-x-auto py-3 scrollbar-hide">
-          <span class="text-xs text-gray-400 ml-1 whitespace-nowrap flex-shrink-0 font-medium">فیلتر:</span>
-          
-          <!-- دکمه "همه" -->
-          <button
-            @click="setFilter('همه')"
-            :class="{ 'active': activeFilter === 'همه' }"
-            class="filter-btn flex-shrink-0 text-xs font-semibold px-4 py-2 rounded-full border-2 border-jade-200 text-jade-700 bg-jade-50 hover:bg-jade-100 transition-all whitespace-nowrap"
-          >
-            🌍 همه
-          </button>
-
-          <!-- دکمه‌های خبرگزاری‌ها (پویا) -->
-          <template x-for="source in uniqueSources" :key="source">
+          <!-- دکمه‌های ابزار -->
+          <div class="flex items-center gap-2">
+            <!-- تنظیم کلید AI -->
             <button
-              @click="setFilter(source)"
-              :class="{ 'active': activeFilter === source }"
-              class="filter-btn flex-shrink-0 text-xs font-semibold px-4 py-2 rounded-full border-2 border-jade-200 text-jade-700 bg-jade-50 hover:bg-jade-100 transition-all whitespace-nowrap"
-              x-text="source"
-            ></button>
-          </template>
+              @click="openKeyModal()"
+              class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-xs font-semibold text-white/80 hover:text-white transition-all"
+            >
+              <i data-lucide="key-round" class="w-3.5 h-3.5"></i>
+              <span>⚙️ کلید هوش مصنوعی</span>
+              <span x-show="!!storedApiKey()" class="w-2 h-2 bg-green-400 rounded-full"></span>
+            </button>
+          </div>
         </div>
       </div>
-    </div>
 
-    <!-- ===== محتوای اصلی ===== -->
-    <main class="max-w-7xl mx-auto px-4 py-6">
-
-      <!-- وضعیت بارگذاری: Skeleton Loader -->
-      <div x-show="isLoading" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
-        <template x-for="i in 9" :key="i">
-          <div class="bg-white rounded-2xl p-5 border border-jade-100 shadow-sm">
-            <div class="skeleton h-4 w-24 mb-3"></div>
-            <div class="skeleton h-5 w-full mb-2"></div>
-            <div class="skeleton h-5 w-3/4 mb-4"></div>
-            <div class="skeleton h-3 w-full mb-2"></div>
-            <div class="skeleton h-3 w-5/6 mb-2"></div>
-            <div class="skeleton h-3 w-4/6 mb-4"></div>
-            <div class="flex justify-between">
-              <div class="skeleton h-3 w-24"></div>
-              <div class="skeleton h-3 w-16"></div>
-            </div>
-          </div>
-        </template>
-      </div>
-
-      <!-- پیام خطای بارگذاری -->
-      <div x-show="!isLoading && hasError" class="text-center py-20">
-        <div class="text-6xl mb-4">⚠️</div>
-        <h3 class="text-xl font-bold text-gray-700 mb-2">خطا در دریافت اخبار</h3>
-        <p class="text-gray-500 text-sm mb-6">امکان بارگذاری فایل اخبار وجود ندارد. لطفاً مطمئن شوید GitHub Actions حداقل یک بار اجرا شده است.</p>
-        <button @click="init()" class="bg-jade-600 text-white px-6 py-2.5 rounded-xl text-sm font-semibold hover:bg-jade-700 transition-colors">
-          🔄 تلاش مجدد
+      <!-- ردیف ۲: دکمه بولتن AI -->
+      <div class="mb-5">
+        <button
+          @click="handleBulletin()"
+          :disabled="aiLoading"
+          class="ai-btn inline-flex items-center gap-3 px-6 py-3.5 rounded-2xl text-base font-black text-white shadow-xl disabled:opacity-60"
+        >
+          <span class="text-xl" x-text="aiLoading ? '⚙️' : '🧠'"></span>
+          <span x-text="aiLoading ? 'در حال تولید بولتن...' : 'تولید بولتن تحلیلی ۲۴ ساعته (ویژه ریاست)'"></span>
+          <i x-show="aiLoading" data-lucide="loader-2" class="w-5 h-5 animate-spin"></i>
         </button>
       </div>
 
-      <!-- پیام نبود نتیجه در جستجو -->
-      <div x-show="!isLoading && !hasError && filteredNews.length === 0" class="text-center py-20">
-        <div class="text-6xl mb-4">🔍</div>
-        <h3 class="text-xl font-bold text-gray-700 mb-2">خبری یافت نشد</h3>
-        <p class="text-gray-500 text-sm">عبارت جستجو را تغییر دهید یا فیلتر دیگری انتخاب کنید.</p>
+      <!-- ردیف ۳: KPI Cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+
+        <!-- کل اخبار -->
+        <div class="kpi-card bg-white/10 border border-white/15 backdrop-blur-sm rounded-2xl p-4">
+          <div class="flex items-center gap-2 mb-1">
+            <i data-lucide="newspaper" class="w-4 h-4 text-green-300"></i>
+            <span class="text-green-200 text-xs font-medium">کل اخبار رصد شده</span>
+          </div>
+          <div class="text-3xl font-black text-white" x-text="stats.total_count ?? '—'"></div>
+          <div class="text-xs text-green-300 mt-1">در پایگاه داده سامانه</div>
+        </div>
+
+        <!-- اخبار ۲۴ ساعته -->
+        <div class="kpi-card bg-white/10 border border-white/15 backdrop-blur-sm rounded-2xl p-4">
+          <div class="flex items-center gap-2 mb-1">
+            <i data-lucide="clock-4" class="w-4 h-4 text-blue-300"></i>
+            <span class="text-green-200 text-xs font-medium">اخبار ۲۴ ساعت اخیر</span>
+          </div>
+          <div class="text-3xl font-black text-white" x-text="stats.last24h_count ?? '—'"></div>
+          <div class="text-xs text-green-300 mt-1">در روز جاری</div>
+        </div>
+
+        <!-- هشدارهای بحرانی -->
+        <div class="kpi-card bg-red-500/20 border border-red-400/30 backdrop-blur-sm rounded-2xl p-4">
+          <div class="flex items-center gap-2 mb-1">
+            <i data-lucide="alert-triangle" class="w-4 h-4 text-red-300"></i>
+            <span class="text-red-200 text-xs font-medium">🚨 هشدارهای بحرانی</span>
+          </div>
+          <div
+            class="text-3xl font-black"
+            :class="(stats.critical_count ?? 0) > 0 ? 'text-red-300' : 'text-white'"
+            x-text="stats.critical_count ?? '—'"
+          ></div>
+          <div class="text-xs mt-1" :class="(stats.critical_count ?? 0) > 0 ? 'text-red-300' : 'text-green-300'">
+            <span x-text="(stats.critical_count ?? 0) > 0 ? 'نیازمند توجه فوری' : 'وضعیت پایدار'"></span>
+          </div>
+        </div>
+
+        <!-- پرتکرارترین حوزه -->
+        <div class="kpi-card bg-white/10 border border-white/15 backdrop-blur-sm rounded-2xl p-4">
+          <div class="flex items-center gap-2 mb-1">
+            <i data-lucide="trending-up" class="w-4 h-4 text-yellow-300"></i>
+            <span class="text-green-200 text-xs font-medium">پرتکرارترین حوزه ۲۴ ساعته</span>
+          </div>
+          <div class="text-sm font-black text-white leading-snug mt-1" x-text="stats.top_category_24h || '—'"></div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ══════ نمودارهای تحلیلی ════════════════════════════════════════════ -->
+  <section class="max-w-screen-2xl mx-auto px-4 sm:px-6 py-6 no-print">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+
+      <!-- نمودار دونات: توزیع موضوعی -->
+      <div class="bg-white rounded-2xl border border-doe-100 shadow-sm p-5">
+        <div class="flex items-center gap-2 mb-4">
+          <i data-lucide="pie-chart" class="w-5 h-5 text-doe-700"></i>
+          <h2 class="text-sm font-black text-doe-900">توزیع موضوعی اخبار (بر اساس معاونت‌های سازمان)</h2>
+        </div>
+        <div class="flex flex-col sm:flex-row items-center gap-5">
+          <div class="relative w-48 h-48 flex-shrink-0">
+            <canvas id="doughnutChart"></canvas>
+            <div class="absolute inset-0 flex items-center justify-center flex-col pointer-events-none">
+              <span class="text-2xl font-black text-doe-900" x-text="stats.total_count || 0"></span>
+              <span class="text-xs text-doe-600 font-medium">خبر</span>
+            </div>
+          </div>
+          <!-- لژاند -->
+          <div class="flex flex-col gap-1.5 flex-1 w-full">
+            <template x-for="cat in (stats.category_distribution || [])" :key="cat.id">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full flex-shrink-0" :style="`background:${cat.color}`"></span>
+                  <span class="text-xs text-gray-700 font-medium" x-text="`${cat.icon} ${cat.short}`"></span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <div class="h-1.5 rounded-full bg-gray-100 w-20 overflow-hidden">
+                    <div
+                      class="h-full rounded-full transition-all"
+                      :style="`width:${stats.total_count > 0 ? Math.round((cat.count / stats.total_count) * 100) : 0}%; background:${cat.color}`"
+                    ></div>
+                  </div>
+                  <span class="text-xs font-black text-doe-900 w-6 text-left" x-text="cat.count"></span>
+                </div>
+              </div>
+            </template>
+          </div>
+        </div>
       </div>
 
-      <!-- گرید اخبار -->
-      <div
-        x-show="!isLoading && !hasError && filteredNews.length > 0"
-        class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5"
-      >
-        <template x-for="(article, index) in filteredNews" :key="article.id">
-          <article
-            class="news-card bg-white rounded-2xl border border-jade-100 shadow-sm overflow-hidden flex flex-col"
-            :style="`border-right: 4px solid ${article.color}`"
+      <!-- نمودار ستونی: سهم خبرگزاری‌ها -->
+      <div class="bg-white rounded-2xl border border-doe-100 shadow-sm p-5">
+        <div class="flex items-center gap-2 mb-4">
+          <i data-lucide="bar-chart-2" class="w-5 h-5 text-doe-700"></i>
+          <h2 class="text-sm font-black text-doe-900">سهم خبرگزاری‌ها در پوشش اخبار زیست‌محیطی</h2>
+        </div>
+        <div class="h-48 relative">
+          <canvas id="barChart"></canvas>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════ نوار ابزار فیلترینگ پیشرفته (Sticky) ═══════════════════════ -->
+  <div class="bg-white/95 backdrop-blur-md border-b border-doe-100 shadow-sm sticky top-0 z-30 no-print">
+    <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 py-3 space-y-3">
+
+      <!-- ردیف ۱: جستجو + دراپ‌داون منبع + تاگل بحرانی -->
+      <div class="flex flex-wrap items-center gap-3">
+
+        <!-- جستجوی آنی -->
+        <div class="relative flex-1 min-w-48">
+          <span class="absolute inset-y-0 right-3 flex items-center pointer-events-none">
+            <i data-lucide="search" class="w-4 h-4 text-doe-400"></i>
+          </span>
+          <input
+            type="text"
+            x-model="searchQuery"
+            @input.debounce.200ms="applyFilters()"
+            placeholder="جستجوی آنی در عنوان و متن اخبار..."
+            class="search-box w-full border-2 border-doe-100 rounded-xl pr-9 pl-4 py-2.5 text-sm bg-doe-50 focus:bg-white focus:border-doe-400 transition-all"
+          />
+          <button
+            x-show="searchQuery.length > 0"
+            x-transition
+            @click="searchQuery = ''; applyFilters();"
+            class="absolute inset-y-0 left-3 flex items-center text-gray-400 hover:text-gray-700 transition-colors"
           >
-            <!-- هدر کارت: نام خبرگزاری و تاریخ -->
-            <div class="flex items-center justify-between px-5 pt-4 pb-3 border-b border-jade-50">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- دراپ‌داون خبرگزاری -->
+        <select
+          x-model="sourceFilter"
+          @change="applyFilters()"
+          class="border-2 border-doe-100 rounded-xl px-3 py-2.5 text-sm bg-doe-50 focus:outline-none focus:border-doe-400 transition-all font-medium text-doe-900"
+        >
+          <option value="همه">🏛️ همه خبرگزاری‌ها</option>
+          <template x-for="src in uniqueSources" :key="src">
+            <option :value="src" x-text="src"></option>
+          </template>
+        </select>
+
+        <!-- تاگل بحرانی -->
+        <button
+          @click="criticalOnly = !criticalOnly; applyFilters();"
+          :class="criticalOnly ? 'bg-red-100 border-red-400 text-red-700' : 'bg-doe-50 border-doe-200 text-doe-700'"
+          class="flex items-center gap-2 px-4 py-2.5 rounded-xl border-2 text-sm font-bold transition-all"
+        >
+          <span class="text-sm">🚨</span>
+          <span x-text="criticalOnly ? 'فقط بحرانی (فعال)' : 'فقط اخبار بحرانی'"></span>
+        </button>
+
+        <!-- شمارنده نتایج -->
+        <div class="text-xs text-gray-500 font-medium mr-auto">
+          <span class="font-black text-doe-800" x-text="filteredNews.length"></span>
+          <span> از </span>
+          <span class="font-bold" x-text="allNews.length"></span>
+          <span> خبر</span>
+        </div>
+
+      </div>
+
+      <!-- ردیف ۲: تب‌های دسته تخصصی -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-0.5">
+        <span class="text-xs text-gray-400 font-medium flex-shrink-0 ml-1">حوزه:</span>
+        <button
+          @click="categoryFilter = 'all'; applyFilters();"
+          :class="{'active': categoryFilter === 'all'}"
+          class="tab-btn flex-shrink-0 text-xs font-bold px-3.5 py-1.5 rounded-full border-2 border-doe-200 text-doe-700 bg-doe-50 hover:border-doe-400 whitespace-nowrap"
+        >🌍 همه حوزه‌ها</button>
+
+        <template x-for="cat in categoryMeta" :key="cat.id">
+          <button
+            @click="categoryFilter = cat.id; applyFilters();"
+            :class="{'active': categoryFilter === cat.id}"
+            class="tab-btn flex-shrink-0 text-xs font-bold px-3.5 py-1.5 rounded-full border-2 border-doe-200 text-doe-700 bg-doe-50 hover:border-doe-400 whitespace-nowrap"
+            x-text="`${cat.icon} ${cat.short}`"
+          ></button>
+        </template>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══════ محتوای اصلی: لیست اخبار ════════════════════════════════════ -->
+  <main class="max-w-screen-2xl mx-auto px-4 sm:px-6 py-5">
+
+    <!-- Skeleton Loader -->
+    <div x-show="isLoading" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+      <template x-for="i in 9" :key="i">
+        <div class="bg-white rounded-2xl p-5 border border-doe-100 shadow-sm space-y-3">
+          <div class="flex justify-between">
+            <div class="skeleton h-5 w-20 rounded-full"></div>
+            <div class="skeleton h-4 w-32"></div>
+          </div>
+          <div class="skeleton h-5 w-full"></div>
+          <div class="skeleton h-5 w-5/6"></div>
+          <div class="skeleton h-3.5 w-full"></div>
+          <div class="skeleton h-3.5 w-4/5"></div>
+          <div class="skeleton h-3.5 w-3/5 mb-2"></div>
+          <div class="flex gap-2">
+            <div class="skeleton h-5 w-16 rounded-full"></div>
+            <div class="skeleton h-5 w-20 rounded-full"></div>
+          </div>
+        </div>
+      </template>
+    </div>
+
+    <!-- پیام خطا -->
+    <div x-show="!isLoading && hasError" x-transition class="text-center py-24">
+      <div class="text-7xl mb-4">⚠️</div>
+      <h3 class="text-xl font-black text-gray-700 mb-2">خطا در دریافت داده‌ها</h3>
+      <p class="text-gray-500 text-sm mb-6 max-w-md mx-auto">
+        فایل <code class="bg-doe-50 px-1.5 py-0.5 rounded">news_data.json</code> بارگذاری نشد.
+        مطمئن شوید GitHub Actions حداقل یک بار اجرا شده است.
+      </p>
+      <button @click="init()" class="bg-doe-700 hover:bg-doe-900 text-white px-7 py-2.5 rounded-xl text-sm font-black transition-colors shadow">
+        🔄 تلاش مجدد
+      </button>
+    </div>
+
+    <!-- پیام نبود نتیجه -->
+    <div x-show="!isLoading && !hasError && filteredNews.length === 0" x-transition class="text-center py-24">
+      <div class="text-7xl mb-4">🔍</div>
+      <h3 class="text-xl font-black text-gray-700 mb-2">نتیجه‌ای یافت نشد</h3>
+      <p class="text-gray-500 text-sm">فیلتر یا عبارت جستجو را تغییر دهید.</p>
+    </div>
+
+    <!-- ─── گرید کارت‌های خبری ─── -->
+    <div
+      x-show="!isLoading && !hasError && filteredNews.length > 0"
+      class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"
+    >
+      <template x-for="(article, idx) in filteredNews" :key="article.id">
+        <article
+          class="news-card bg-white rounded-2xl border border-doe-100 shadow-sm overflow-hidden flex flex-col animation-fade-in-up"
+          :class="article.is_critical ? 'critical-card' : ''"
+          :style="!article.is_critical ? `border-right: 4px solid ${article.source_color || '#064e3b'}` : ''"
+        >
+          <!-- هدر کارت -->
+          <div class="px-4 pt-4 pb-3 border-b border-doe-50 flex flex-col gap-2">
+            <!-- ردیف ۱: منبع + تاریخ -->
+            <div class="flex items-center justify-between gap-2">
               <span
-                class="source-badge text-white text-xs"
-                :style="`background-color: ${article.color}`"
+                class="inline-flex items-center text-xs font-black text-white px-2.5 py-1 rounded-full"
+                :style="`background: ${article.source_color || '#064e3b'}`"
                 x-text="article.source"
               ></span>
               <div class="flex items-center gap-1 text-gray-400 text-xs">
-                <i data-lucide="calendar" class="w-3 h-3"></i>
+                <i data-lucide="calendar-days" class="w-3 h-3"></i>
                 <span x-text="article.published"></span>
               </div>
             </div>
-
-            <!-- بدنه کارت -->
-            <div class="px-5 py-4 flex-1 flex flex-col">
-              <!-- عنوان خبر -->
-              <h2 class="text-sm sm:text-base font-bold text-gray-900 leading-relaxed mb-3 line-clamp-2">
-                <a
-                  :href="article.link"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="news-link"
-                  x-text="article.title"
-                ></a>
-              </h2>
-
-              <!-- خلاصه خبر -->
-              <p
-                x-show="article.summary && article.summary.length > 0"
-                class="text-gray-500 text-xs leading-relaxed line-clamp-3 flex-1 mb-4"
-                x-text="article.summary"
-              ></p>
+            <!-- ردیف ۲: بج‌های دسته‌بندی و بحرانی -->
+            <div class="flex flex-wrap gap-1.5">
+              <!-- بج بحرانی -->
+              <span
+                x-show="article.is_critical"
+                class="critical-badge inline-flex items-center text-xs font-black text-white bg-red-500 px-2 py-0.5 rounded-full"
+              >🚨 بحرانی</span>
+              <!-- بج‌های دسته -->
+              <template x-for="catId in (article.categories || [])" :key="catId">
+                <span
+                  class="inline-flex items-center text-xs font-bold px-2 py-0.5 rounded-full"
+                  :style="`background:${getCatMeta(catId).bg}; color:${getCatMeta(catId).color}`"
+                  x-text="`${getCatMeta(catId).icon} ${getCatMeta(catId).short}`"
+                ></span>
+              </template>
             </div>
+          </div>
 
-            <!-- فوتر کارت: لینک بیشتر -->
-            <div class="px-5 pb-4">
+          <!-- بدنه کارت -->
+          <div class="px-4 py-4 flex-1 flex flex-col gap-2">
+            <!-- عنوان -->
+            <h2 class="text-sm font-black text-gray-900 leading-relaxed line-clamp-2">
               <a
                 :href="article.link"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-1.5 text-xs font-semibold text-jade-700 hover:text-jade-900 transition-colors group"
-              >
-                <span>مطالعه خبر کامل</span>
-                <i data-lucide="arrow-left" class="w-3.5 h-3.5 group-hover:-translate-x-1 transition-transform"></i>
-              </a>
-            </div>
-          </article>
-        </template>
+                class="hover:text-doe-700 transition-colors"
+                x-html="highlight(article.title)"
+              ></a>
+            </h2>
+            <!-- خلاصه -->
+            <p
+              x-show="article.summary && article.summary.length > 10"
+              class="text-gray-500 text-xs leading-relaxed line-clamp-3 flex-1"
+              x-html="highlight(article.summary)"
+            ></p>
+          </div>
+
+          <!-- فوتر کارت -->
+          <div class="px-4 pb-4">
+            <a
+              :href="article.link"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-xs font-black text-doe-700 hover:text-doe-900 transition-colors group"
+            >
+              <span>مطالعه خبر کامل</span>
+              <i data-lucide="arrow-left" class="w-3.5 h-3.5 group-hover:-translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </article>
+      </template>
+    </div>
+
+    <!-- پاورقی -->
+    <footer class="mt-14 pb-8 text-center text-gray-400 text-xs space-y-1.5 no-print">
+      <p class="font-medium">
+        🤖 بروزرسانی خودکار هر ۲ ساعت توسط GitHub Actions |
+        🔒 تحلیل هوش مصنوعی توسط Google Gemini API
+      </p>
+      <p>سامانه هوشمند رصد استراتژیک محیط زیست | میزبانی رایگان بر GitHub Pages</p>
+    </footer>
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════════════════════
+       🔑  مودال کلید API
+  ══════════════════════════════════════════════════════════════════════════ -->
+  <div
+    x-show="showKeyModal"
+    x-transition.opacity
+    class="fixed inset-0 z-50 flex items-center justify-center p-4 modal-bg"
+    @click.self="showKeyModal = false"
+  >
+    <div class="modal-box bg-white rounded-3xl shadow-2xl w-full max-w-lg p-7">
+      <!-- هدر -->
+      <div class="flex items-center justify-between mb-5">
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 bg-doe-100 rounded-xl flex items-center justify-center">
+            <i data-lucide="key-round" class="w-5 h-5 text-doe-800"></i>
+          </div>
+          <div>
+            <h3 class="text-base font-black text-gray-900">تنظیم کلید Gemini API</h3>
+            <p class="text-xs text-gray-500">ذخیره فقط در مرورگر شما — ارسال به هیچ سروری نمی‌شود</p>
+          </div>
+        </div>
+        <button @click="showKeyModal = false" class="text-gray-400 hover:text-gray-700 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
       </div>
 
-      <!-- پاورقی -->
-      <footer class="mt-12 pb-8 text-center text-gray-400 text-xs space-y-1">
-        <p class="font-medium">🤖 این پنل به‌صورت خودکار هر ۲ ساعت یک‌بار توسط GitHub Actions بروزرسانی می‌شود</p>
-        <p>ساخته‌شده با ❤️ با Python + Alpine.js + Tailwind CSS | میزبانی رایگان روی GitHub Pages</p>
-      </footer>
+      <!-- راهنما -->
+      <div class="bg-doe-50 border border-doe-200 rounded-xl p-4 mb-5 text-xs text-doe-800 leading-relaxed space-y-2">
+        <p>🔒 کلید API شما <strong>فقط در localStorage مرورگرتان</strong> ذخیره می‌شود و هرگز به سرور ارسال نمی‌شود.</p>
+        <p>
+          🆓 برای دریافت کلید رایگان (۱۵ درخواست در دقیقه، ۱ میلیون توکن در روز):
+          <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer"
+             class="font-black text-doe-700 underline hover:text-doe-900">
+            Google AI Studio
+          </a>
+          → Sign in → Create API key
+        </p>
+      </div>
 
-    </main>
-  </div><!-- end x-data -->
+      <!-- فرم -->
+      <div class="space-y-3">
+        <div class="relative">
+          <input
+            x-model="apiKeyInput"
+            :type="showKeyText ? 'text' : 'password'"
+            placeholder="AIzaSy..."
+            class="w-full border-2 border-doe-200 focus:border-doe-600 rounded-xl px-4 py-3 text-sm font-mono text-gray-800 outline-none transition-colors"
+          />
+          <button
+            @click="showKeyText = !showKeyText"
+            class="absolute inset-y-0 left-3 flex items-center text-gray-400 hover:text-gray-700 transition-colors"
+          >
+            <i :data-lucide="showKeyText ? 'eye-off' : 'eye'" class="w-4 h-4"></i>
+          </button>
+        </div>
+        <div class="flex gap-2">
+          <button
+            @click="saveKey()"
+            :disabled="!apiKeyInput.trim()"
+            class="flex-1 bg-doe-700 hover:bg-doe-900 disabled:bg-gray-200 disabled:text-gray-400 text-white font-black py-2.5 rounded-xl text-sm transition-colors shadow"
+          >ذخیره کلید</button>
+          <button
+            x-show="!!storedApiKey()"
+            @click="clearKey()"
+            class="px-4 py-2.5 bg-red-50 hover:bg-red-100 text-red-600 font-black rounded-xl text-sm transition-colors"
+          >حذف</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-  <!-- ======================================================
-       ⚙️ لاجیک Alpine.js
-       ====================================================== -->
-  <script>
-    function newsApp() {
-      return {
-        // وضعیت‌ها
-        isLoading: true,
-        hasError: false,
-        allNews: [],
-        filteredNews: [],
-        uniqueSources: [],
-        lastUpdated: "",
-        searchQuery: "",
-        activeFilter: "همه",
+  <!-- ══════════════════════════════════════════════════════════════════════
+       🧠  مودال بولتن هوش مصنوعی
+  ══════════════════════════════════════════════════════════════════════════ -->
+  <div
+    x-show="showBulletinModal"
+    x-transition.opacity
+    class="fixed inset-0 z-50 flex items-start justify-center p-4 pt-6 modal-bg overflow-y-auto"
+    @click.self="showBulletinModal = false"
+  >
+    <div class="modal-box bg-white rounded-3xl shadow-2xl w-full max-w-3xl mb-6">
 
-        // ===== مقداردهی اولیه: دریافت JSON با Cache-Busting =====
-        async init() {
-          this.isLoading = true;
-          this.hasError = false;
+      <!-- هدر مودال بولتن -->
+      <div class="flex items-center justify-between p-6 border-b border-doe-100">
+        <div class="flex items-center gap-3">
+          <div class="w-13 h-13 bg-gradient-to-br from-doe-900 to-doe-600 rounded-xl flex items-center justify-center shadow-lg p-2.5">
+            <span class="text-2xl">🧠</span>
+          </div>
+          <div>
+            <h3 class="text-lg font-black text-doe-900">بولتن تحلیلی ویژه ریاست</h3>
+            <p class="text-xs text-gray-500 mt-0.5" x-text="`تحلیل ${bulletinNewsCount} خبر از ۲۴ ساعت گذشته · Google Gemini AI`"></p>
+          </div>
+        </div>
+        <button @click="showBulletinModal = false" class="text-gray-400 hover:text-gray-700 transition-colors p-1">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
 
-          try {
-            // Cache-Busting: اضافه کردن timestamp به URL تا مرورگر همیشه آخرین فایل را بخواند
-            const cacheBuster = `?v=${Date.now()}`;
-            const response = await fetch(`news_data.json${cacheBuster}`);
+      <!-- حالت در حال تفکر -->
+      <div x-show="aiLoading" class="p-12 text-center">
+        <div class="relative mx-auto w-20 h-20 mb-6">
+          <div class="absolute inset-0 rounded-full border-4 border-doe-100"></div>
+          <div class="absolute inset-0 rounded-full border-4 border-doe-700 border-t-transparent animate-spin"></div>
+          <span class="absolute inset-0 flex items-center justify-center text-3xl">🌿</span>
+        </div>
+        <p class="font-black text-doe-900 text-base mb-2">در حال پردازش و تحلیل هوشمند اخبار...</p>
+        <p class="text-sm text-gray-500 mb-4">مشاور هوش مصنوعی در حال بررسی اخبار زیست‌محیطی است.</p>
+        <div class="flex justify-center gap-2">
+          <span class="w-2.5 h-2.5 bg-doe-500 rounded-full" style="animation: bounce3 0.8s 0s infinite;"></span>
+          <span class="w-2.5 h-2.5 bg-doe-500 rounded-full" style="animation: bounce3 0.8s 0.15s infinite;"></span>
+          <span class="w-2.5 h-2.5 bg-doe-500 rounded-full" style="animation: bounce3 0.8s 0.30s infinite;"></span>
+        </div>
+      </div>
 
-            if (!response.ok) {
-              throw new Error(`HTTP error! status: ${response.status}`);
-            }
+      <!-- پیام خطای API -->
+      <div x-show="!aiLoading && aiError" class="p-8 text-center">
+        <div class="text-6xl mb-4">❌</div>
+        <h4 class="font-black text-gray-800 mb-3 text-lg">خطا در دریافت تحلیل</h4>
+        <div class="bg-red-50 border border-red-200 rounded-xl p-4 text-sm text-red-700 font-mono text-xs mb-5" x-text="aiError"></div>
+        <div class="flex gap-3 justify-center">
+          <button
+            @click="retryBulletin()"
+            class="bg-doe-700 text-white text-sm font-black px-6 py-2.5 rounded-xl hover:bg-doe-900 transition-colors"
+          >🔄 تلاش مجدد</button>
+          <button
+            @click="openKeyModal()"
+            class="bg-gray-100 text-gray-700 text-sm font-black px-6 py-2.5 rounded-xl hover:bg-gray-200 transition-colors"
+          >🔑 تغییر کلید API</button>
+        </div>
+      </div>
 
-            const data = await response.json();
+      <!-- خروجی بولتن -->
+      <div x-show="!aiLoading && !aiError && bulletinContent" class="flex flex-col">
 
-            this.allNews = data.news || [];
-            this.lastUpdated = data.last_updated || "نامشخص";
+        <!-- هشدار محرمانه -->
+        <div class="mx-6 mt-5 bg-amber-50 border border-amber-200 rounded-xl p-3 flex items-center gap-2 text-xs text-amber-800 font-bold">
+          <span>🔒</span>
+          <span>این بولتن محرمانه است و صرفاً جهت استفاده ریاست و مدیران ارشد سازمان تهیه شده است.</span>
+        </div>
 
-            // استخراج منابع یکتا برای دکمه‌های فیلتر
-            const sources = new Set(this.allNews.map(n => n.source));
-            this.uniqueSources = [...sources];
+        <!-- محتوای بولتن -->
+        <div class="p-6 print-area">
+          <div
+            class="ai-md bg-doe-50/50 border border-doe-100 rounded-2xl p-6 max-h-[55vh] overflow-y-auto text-sm"
+            x-html="bulletinContent"
+          ></div>
+        </div>
 
-            // اعمال فیلتر اولیه
-            this.filterNews();
+        <!-- فوتر مودال -->
+        <div class="flex flex-wrap items-center justify-between gap-3 px-6 pb-6 pt-2 border-t border-doe-100">
+          <span class="text-xs text-gray-400 flex items-center gap-1.5">
+            <i data-lucide="bot" class="w-3.5 h-3.5"></i>
+            تولیدشده توسط Google Gemini AI — جهت بررسی و تأیید متخصص
+          </span>
+          <div class="flex gap-2">
+            <button
+              @click="copyBulletin()"
+              class="flex items-center gap-2 text-xs font-black text-doe-700 bg-doe-100 hover:bg-doe-200 px-4 py-2 rounded-lg transition-colors"
+            >
+              <i :data-lucide="copyDone ? 'check' : 'copy'" class="w-3.5 h-3.5"></i>
+              <span x-text="copyDone ? '✅ کپی شد!' : 'کپی بولتن'"></span>
+            </button>
+            <button
+              @click="printBulletin()"
+              class="flex items-center gap-2 text-xs font-black text-blue-700 bg-blue-100 hover:bg-blue-200 px-4 py-2 rounded-lg transition-colors"
+            >
+              <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+              <span>چاپ / PDF</span>
+            </button>
+            <button
+              @click="showBulletinModal = false"
+              class="text-xs font-black text-gray-500 bg-gray-100 hover:bg-gray-200 px-4 py-2 rounded-lg transition-colors"
+            >بستن</button>
+          </div>
+        </div>
+      </div>
 
-          } catch (error) {
-            console.error("خطا در بارگذاری اخبار:", error);
-            this.hasError = true;
-          } finally {
-            this.isLoading = false;
-            // فعال‌سازی آیکون‌های Lucide پس از رندر DOM
-            this.$nextTick(() => {
-              lucide.createIcons();
-            });
-          }
-        },
+    </div>
+  </div>
 
-        // ===== تنظیم فیلتر خبرگزاری =====
-        setFilter(source) {
-          this.activeFilter = source;
-          this.filterNews();
-        },
+</div><!-- /x-data -->
 
-        // ===== منطق فیلترینگ ترکیبی (جستجو + خبرگزاری) =====
-        filterNews() {
-          let result = this.allNews;
+<!-- ══════════════════════════════════════════════════════════════════════
+     ⚙️  لاجیک Alpine.js — کد کامل
+══════════════════════════════════════════════════════════════════════════ -->
+<script>
+/* ═══════════════════ ثابت‌های سراسری ══════════════════════════════════ */
+const API_KEY_STORAGE_KEY = "doe_gemini_api_key_v4";
+const GEMINI_MODEL        = "gemini-1.5-flash";
+const GEMINI_ENDPOINT     = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`;
+const TWENTY_FOUR_H_SEC   = 86400;
+const FALLBACK_NEWS_COUNT = 30;
 
-          // فیلتر بر اساس خبرگزاری
-          if (this.activeFilter !== "همه") {
-            result = result.filter(n => n.source === this.activeFilter);
-          }
+/* ═══════════════════ تابع اصلی Alpine ══════════════════════════════════ */
+function doeApp() {
+  return {
 
-          // فیلتر جستجوی زنده
-          const query = this.searchQuery.trim().toLowerCase();
-          if (query.length > 0) {
-            result = result.filter(n => {
-              const titleMatch = n.title.toLowerCase().includes(query);
-              const summaryMatch = (n.summary || "").toLowerCase().includes(query);
-              return titleMatch || summaryMatch;
-            });
-          }
+    /* ── وضعیت‌های کلی ──────────────────────────────────────────────── */
+    isLoading:    true,
+    hasError:     false,
+    allNews:      [],
+    filteredNews: [],
+    uniqueSources:[],
+    categoryMeta: [],
+    catMetaMap:   {},
+    lastUpdated:  "",
+    generatedAt:  0,
+    stats:        {},
 
-          this.filteredNews = result;
+    /* ── فیلترها ─────────────────────────────────────────────────────── */
+    searchQuery:    "",
+    categoryFilter: "all",
+    sourceFilter:   "همه",
+    criticalOnly:   false,
 
-          // بروزرسانی آیکون‌های Lucide پس از تغییر DOM
-          this.$nextTick(() => {
-            lucide.createIcons();
-          });
-        },
+    /* ── مودال کلید ─────────────────────────────────────────────────── */
+    showKeyModal: false,
+    apiKeyInput:  "",
+    showKeyText:  false,
+
+    /* ── مودال بولتن AI ─────────────────────────────────────────────── */
+    showBulletinModal: false,
+    aiLoading:         false,
+    aiError:           "",
+    bulletinContent:   "",
+    bulletinNewsCount: 0,
+    copyDone:          false,
+    _retryNewsList:    [],
+
+    /* ── Chart.js instances ──────────────────────────────────────────── */
+    _doughnutChart: null,
+    _barChart:      null,
+
+    /* ════════════════════════════════════════════════════════════════════
+       init: دریافت داده‌ها و رسم نمودارها
+    ════════════════════════════════════════════════════════════════════ */
+    async init() {
+      this.isLoading = true;
+      this.hasError  = false;
+
+      try {
+        const res = await fetch(`news_data.json?v=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+
+        this.allNews     = data.news || [];
+        this.lastUpdated = data.last_updated || "نامشخص";
+        this.generatedAt = data.generated_at || 0;
+        this.stats       = data.statistics || {};
+        this.categoryMeta = data.category_meta || [];
+
+        /* ساخت Map دسته‌بندی برای دسترسی سریع */
+        this.catMetaMap = {};
+        this.categoryMeta.forEach(c => { this.catMetaMap[c.id] = c; });
+
+        /* استخراج منابع یکتا */
+        const srcSet = new Set(this.allNews.map(n => n.source));
+        this.uniqueSources = [...srcSet];
+
+        this.applyFilters();
+
+        /* رسم نمودارها پس از رندر DOM */
+        await this.$nextTick();
+        lucide.createIcons();
+        this._buildCharts();
+
+      } catch (err) {
+        console.error("خطا در بارگذاری:", err);
+        this.hasError = true;
+      } finally {
+        this.isLoading = false;
+        await this.$nextTick();
+        lucide.createIcons();
+      }
+    },
+
+    /* ════════════════════════════════════════════════════════════════════
+       فیلترینگ ترکیبی چهارگانه
+    ════════════════════════════════════════════════════════════════════ */
+    applyFilters() {
+      let result = this.allNews;
+
+      /* ۱. فیلتر دسته موضوعی */
+      if (this.categoryFilter !== "all") {
+        result = result.filter(n =>
+          (n.categories || []).includes(this.categoryFilter)
+        );
+      }
+
+      /* ۲. فیلتر منبع */
+      if (this.sourceFilter !== "همه") {
+        result = result.filter(n => n.source === this.sourceFilter);
+      }
+
+      /* ۳. فیلتر بحرانی */
+      if (this.criticalOnly) {
+        result = result.filter(n => n.is_critical);
+      }
+
+      /* ۴. جستجوی آنی */
+      const q = this.searchQuery.trim().toLowerCase();
+      if (q.length > 0) {
+        result = result.filter(n =>
+          n.title.toLowerCase().includes(q) ||
+          (n.summary || "").toLowerCase().includes(q)
+        );
+      }
+
+      this.filteredNews = result;
+      this.$nextTick(() => lucide.createIcons());
+    },
+
+    /* هایلایت متن جستجو */
+    highlight(text) {
+      if (!text) return "";
+      const q = this.searchQuery.trim();
+      if (!q) return text;
+      const esc = q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      return text.replace(new RegExp(`(${esc})`, "gi"), "<mark>$1</mark>");
+    },
+
+    /* اطلاعات متا دسته با fallback */
+    getCatMeta(catId) {
+      return this.catMetaMap[catId] || {
+        id: catId, label: catId, short: catId,
+        icon: "📌", color: "#64748b", bg: "#f1f5f9",
       };
-    }
-  </script>
+    },
+
+    /* ════════════════════════════════════════════════════════════════════
+       رسم نمودارهای Chart.js
+    ════════════════════════════════════════════════════════════════════ */
+    _buildCharts() {
+      const catDist = this.stats.category_distribution || [];
+      const srcDist = this.stats.source_distribution   || [];
+
+      /* ─── نمودار دونات ─── */
+      const dCtx = document.getElementById("doughnutChart");
+      if (dCtx && catDist.length > 0) {
+        if (this._doughnutChart) this._doughnutChart.destroy();
+        this._doughnutChart = new Chart(dCtx, {
+          type: "doughnut",
+          data: {
+            labels:   catDist.map(c => `${c.icon} ${c.short}`),
+            datasets: [{
+              data:            catDist.map(c => c.count || 0),
+              backgroundColor: catDist.map(c => c.color),
+              borderColor:     catDist.map(c => c.color + "20"),
+              borderWidth: 2,
+              hoverOffset: 6,
+            }],
+          },
+          options: {
+            responsive:  true,
+            maintainAspectRatio: true,
+            cutout: "72%",
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                rtl:          true,
+                bodyFont:     { family: "Vazirmatn" },
+                titleFont:    { family: "Vazirmatn" },
+                callbacks: {
+                  label: (ctx) => ` ${ctx.label}: ${ctx.raw} خبر`,
+                },
+              },
+            },
+          },
+        });
+      }
+
+      /* ─── نمودار ستونی افقی ─── */
+      const bCtx = document.getElementById("barChart");
+      if (bCtx && srcDist.length > 0) {
+        if (this._barChart) this._barChart.destroy();
+        this._barChart = new Chart(bCtx, {
+          type: "bar",
+          data: {
+            labels:   srcDist.map(s => s.name),
+            datasets: [{
+              label:           "تعداد اخبار",
+              data:            srcDist.map(s => s.count),
+              backgroundColor: srcDist.map(s => s.color + "cc"),
+              borderColor:     srcDist.map(s => s.color),
+              borderWidth: 1.5,
+              borderRadius: 6,
+            }],
+          },
+          options: {
+            responsive:  true,
+            maintainAspectRatio: false,
+            indexAxis: "y",
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                rtl:       true,
+                bodyFont:  { family: "Vazirmatn" },
+                titleFont: { family: "Vazirmatn" },
+                callbacks: {
+                  label: (ctx) => ` ${ctx.raw} خبر`,
+                },
+              },
+            },
+            scales: {
+              x: {
+                ticks: { font: { family: "Vazirmatn", size: 11 }, color: "#6b7280" },
+                grid:  { color: "#e5e7eb" },
+              },
+              y: {
+                ticks: { font: { family: "Vazirmatn", size: 11 }, color: "#374151" },
+                grid:  { display: false },
+              },
+            },
+          },
+        });
+      }
+    },
+
+    /* ════════════════════════════════════════════════════════════════════
+       مدیریت کلید API
+    ════════════════════════════════════════════════════════════════════ */
+    storedApiKey() {
+      return localStorage.getItem(API_KEY_STORAGE_KEY) || "";
+    },
+
+    openKeyModal() {
+      this.apiKeyInput  = this.storedApiKey();
+      this.showKeyText  = false;
+      this.showKeyModal = true;
+      this.$nextTick(() => lucide.createIcons());
+    },
+
+    saveKey() {
+      const k = this.apiKeyInput.trim();
+      if (!k) return;
+      localStorage.setItem(API_KEY_STORAGE_KEY, k);
+      this.showKeyModal = false;
+      this.$nextTick(() => lucide.createIcons());
+    },
+
+    clearKey() {
+      localStorage.removeItem(API_KEY_STORAGE_KEY);
+      this.apiKeyInput  = "";
+      this.showKeyModal = false;
+    },
+
+    /* ════════════════════════════════════════════════════════════════════
+       منطق اصلی تولید بولتن AI
+    ════════════════════════════════════════════════════════════════════ */
+    async handleBulletin() {
+      /* بررسی کلید */
+      const apiKey = this.storedApiKey();
+      if (!apiKey) {
+        this.openKeyModal();
+        return;
+      }
+
+      /* انتخاب اخبار ۲۴ ساعته */
+      const nowTs      = Math.floor(Date.now() / 1000);
+      const cutoff     = nowTs - TWENTY_FOUR_H_SEC;
+      let   newsToSend = this.allNews.filter(n => (n.timestamp || 0) >= cutoff);
+
+      /* Fallback: اگر کمتر از ۵ خبر بود */
+      if (newsToSend.length < 5) {
+        newsToSend = this.allNews.slice(0, FALLBACK_NEWS_COUNT);
+      }
+
+      this._retryNewsList    = newsToSend;
+      this.bulletinNewsCount = newsToSend.length;
+      this.bulletinContent   = "";
+      this.aiError           = "";
+      this.aiLoading         = true;
+      this.showBulletinModal = true;
+
+      await this.$nextTick();
+      lucide.createIcons();
+
+      await this._callGemini(newsToSend, apiKey);
+    },
+
+    async retryBulletin() {
+      const apiKey = this.storedApiKey();
+      if (!apiKey) { this.openKeyModal(); return; }
+      this.aiError         = "";
+      this.bulletinContent = "";
+      this.aiLoading       = true;
+      await this.$nextTick();
+      lucide.createIcons();
+      await this._callGemini(this._retryNewsList, apiKey);
+    },
+
+    /* ════════════════════════════════════════════════════════════════════
+       فراخوانی Gemini API + ساخت پرامپت مدیریتی
+    ════════════════════════════════════════════════════════════════════ */
+    async _callGemini(newsList, apiKey) {
+      try {
+        /* ساخت متن فشرده اخبار */
+        const newsBlock = newsList.map((n, i) => {
+          const catLabels = (n.categories || [])
+            .map(c => this.getCatMeta(c).short)
+            .join("، ");
+          const critical = n.is_critical ? " [🚨 بحرانی]" : "";
+          return (
+            `---\n` +
+            `خبر ${i + 1}${critical}\n` +
+            `منبع: ${n.source} | تاریخ: ${n.published} | حوزه: ${catLabels}\n` +
+            `عنوان: ${n.title}\n` +
+            `خلاصه: ${n.summary || "بدون خلاصه"}`
+          );
+        }).join("\n\n");
+
+        /* پرامپت سیستمی تخصصی */
+        const systemPrompt = `تو مشاور عالی رسانه، استراتژی و اطلاعات ویژه رئیس سازمان حفاظت محیط زیست جمهوری اسلامی ایران هستی.
+وظیفه تو تهیه یک «بولتن محرمانه و مدیریتی» برای ریاست سازمان است.
+این بولتن باید دقیق، کوتاه، قابل اتکا و کاملاً عملیاتی باشد.
+از عبارات کلیشه‌ای و حاشیه‌ای بپرهیز.
+خروجی را در Markdown شیوا و ساختاریافته بنویس.
+
+بولتن را دقیقاً در ۴ بخش زیر بنویس:
+
+## 🎯 خلاصه وضعیت (Executive Summary)
+نبض رسانه‌ای محیط زیست در ۲۴ ساعت گذشته:
+- مهم‌ترین رخدادها در ۳ تا ۵ جمله.
+- بیشترین چه موضوعی پوشش داشت؟ چرا؟
+
+## 🚨 اتاق وضعیت — بحران‌های فوری و هشدارها
+- فقط اخبار فوری و حساس که نیاز به دستور یا واکنش فوری دارند.
+- به تفکیک استان/موضوع فهرست‌وار (بدون ذکر موارد غیرفوری).
+- اگر بحران فوری نیست صریح بنویس: «در این بازه زمانی بحران فوری گزارش نشده است.»
+
+## 📊 تحلیل معاونت‌ها و رویکرد رسانه‌ای
+- کدام حوزه (هوا، آب، حیات وحش، اقلیم، حکمرانی) بیشترین فشار رسانه‌ای داشت؟
+- رویکرد خبرگزاری‌ها: انتقادی، حمایتی یا خنثی نسبت به سازمان؟
+- آیا موضوع خاصی در رسانه‌ها بزرگنمایی یا کم‌رنگ شده است؟
+
+## 💡 پیشنهاد اقدام و پیوست رسانه‌ای
+- حداکثر ۵ پیشنهاد عملی برای روابط عمومی یا معاونت‌های سازمان.
+- کلیدواژه‌های راهبردی این دوره: (فهرست به شکل **#کلیدواژه**).
+- توصیه رسانه‌ای برای ریاست.`;
+
+        const userMessage = `تعداد اخبار ارسال‌شده: ${newsList.length}\n\n${newsBlock}`;
+
+        /* ارسال درخواست */
+        const response = await fetch(`${GEMINI_ENDPOINT}?key=${apiKey}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            system_instruction: { parts: [{ text: systemPrompt }] },
+            contents: [{ role: "user", parts: [{ text: userMessage }] }],
+            generationConfig: {
+              temperature:     0.65,
+              maxOutputTokens: 2500,
+              topP:            0.88,
+              topK:            40,
+            },
+            safetySettings: [
+              { category: "HARM_CATEGORY_HARASSMENT",        threshold: "BLOCK_NONE" },
+              { category: "HARM_CATEGORY_HATE_SPEECH",       threshold: "BLOCK_NONE" },
+              { category: "HARM_CATEGORY_SEXUALLY_EXPLICIT", threshold: "BLOCK_NONE" },
+              { category: "HARM_CATEGORY_DANGEROUS_CONTENT", threshold: "BLOCK_NONE" },
+            ],
+          }),
+        });
+
+        if (!response.ok) {
+          const errData = await response.json().catch(() => ({}));
+          throw new Error(errData?.error?.message || `خطای سرور: HTTP ${response.status}`);
+        }
+
+        const data    = await response.json();
+        const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+
+        if (!rawText) {
+          const reason = data?.candidates?.[0]?.finishReason || "UNKNOWN";
+          throw new Error(`پاسخی دریافت نشد. دلیل: ${reason}`);
+        }
+
+        /* رندر Markdown */
+        this.bulletinContent = marked.parse(rawText);
+
+      } catch (err) {
+        console.error("Gemini Error:", err);
+        this.aiError = err.message || "خطای ناشناخته در ارتباط با هوش مصنوعی";
+      } finally {
+        this.aiLoading = false;
+        await this.$nextTick();
+        lucide.createIcons();
+      }
+    },
+
+    /* ════════════════════════════════════════════════════════════════════
+       کپی و چاپ بولتن
+    ════════════════════════════════════════════════════════════════════ */
+    async copyBulletin() {
+      const temp = document.createElement("div");
+      temp.innerHTML = this.bulletinContent;
+      const plain = temp.innerText;
+
+      try {
+        await navigator.clipboard.writeText(plain);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = plain;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+      }
+
+      this.copyDone = true;
+      setTimeout(() => {
+        this.copyDone = false;
+        this.$nextTick(() => lucide.createIcons());
+      }, 2500);
+      this.$nextTick(() => lucide.createIcons());
+    },
+
+    printBulletin() {
+      /* باز کردن پنجره چاپ با محتوای بولتن */
+      const printWin = window.open("", "_blank");
+      if (!printWin) return;
+      printWin.document.write(`<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <title>بولتن تحلیلی محیط زیست</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet"/>
+  <style>
+    body { font-family: Vazirmatn, sans-serif; padding: 32px; color: #1a2e1f; direction: rtl; }
+    h1,h2,h3 { color: #064e3b; }
+    h1 { font-size: 1.4rem; border-bottom: 3px solid #d1fae5; padding-bottom: 8px; }
+    h2 { font-size: 1.1rem; border-bottom: 2px solid #d1fae5; padding-bottom: 4px; margin-top: 20px; }
+    p, li { line-height: 2; }
+    strong { color: #022c22; }
+    blockquote { border-right: 4px solid #059669; background: #ecfdf5; padding: 10px 16px; border-radius: 6px; }
+    .header { background: #064e3b; color: white; padding: 16px 24px; border-radius: 12px; margin-bottom: 24px; }
+    .header h1 { color: white; border: none; }
+    .confidential { color: #b45309; font-weight: 900; font-size: 0.85rem; }
+    @page { margin: 2cm; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🌿 بولتن تحلیلی ویژه ریاست</h1>
+    <p style="margin:4px 0;font-size:0.85rem;opacity:0.85">
+      سامانه هوشمند رصد استراتژیک محیط زیست | تاریخ تهیه: ${this.lastUpdated}
+    </p>
+  </div>
+  <p class="confidential">🔒 محرمانه — صرفاً جهت استفاده ریاست و مدیران ارشد سازمان</p>
+  <hr style="border-color:#d1fae5;margin:12px 0"/>
+  ${this.bulletinContent}
+  <hr style="border-color:#d1fae5;margin:24px 0"/>
+  <p style="font-size:0.75rem;color:#6b7280;text-align:center">
+    تولیدشده توسط Google Gemini AI — جهت بررسی و تأیید متخصص | سامانه رصد محیط زیست
+  </p>
+</body>
+</html>`);
+      printWin.document.close();
+      setTimeout(() => printWin.print(), 500);
+    },
+
+  };
+}
+</script>
 
 </body>
 </html>
