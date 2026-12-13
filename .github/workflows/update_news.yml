@@ -1,25 +1,37 @@
 # ==============================================================================
-#  🌿 GitHub Actions Workflow
-#  سامانه هوشمند رصد استراتژیک محیط زیست — بروزرسانی خودکار
-#  اجرا: هر ۲ ساعت + قابلیت اجرای دستی
+#  🌿 GitHub Actions Workflow — سامانه رصد محیط زیست
+#  به‌روزرسانی: ۲۲ آذر ۱۴۰۵  |  13 December 2026
+#  actions/checkout@v7     (جدیدترین — Node 24)
+#  actions/setup-python@v7 (جدیدترین — Node 24)
 # ==============================================================================
 
 name: 🌿 Update Environmental News Data
 
 on:
+  # ── اجرای خودکار: هر ۲ ساعت یک‌بار (دقیقه ۱۵ — کاهش ازدحام صف) ──────
   schedule:
-    # هر ۲ ساعت یک‌بار (دقیقه ۱۰ — کاهش ازدحام صف GitHub)
-    - cron: "10 */2 * * *"
+    - cron: "15 */2 * * *"
 
+  # ── اجرای دستی از پنل GitHub Actions ─────────────────────────────────────
   workflow_dispatch:
     inputs:
       reason:
-        description: "دلیل اجرای دستی"
-        required: false
-        default: "بروزرسانی دستی توسط اپراتور"
+        description: "دلیل اجرای دستی (اختیاری)"
+        required:    false
+        default:     "بروزرسانی دستی توسط اپراتور"
+      debug_mode:
+        description: "نمایش خروجی کامل (true/false)"
+        required:    false
+        default:     "false"
 
+# ── مجوز Write برای Push خودکار ───────────────────────────────────────────
 permissions:
   contents: write
+
+# ── جلوگیری از اجرای موازی ────────────────────────────────────────────────
+concurrency:
+  group: "news-update"
+  cancel-in-progress: false   # ← منتظر می‌ماند، لغو نمی‌کند
 
 jobs:
   update-news:
@@ -31,31 +43,40 @@ jobs:
 
       # ── ۱. دریافت کد مخزن ────────────────────────────────────────────────
       - name: ⬇️ Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token:       ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
 
       # ── ۲. نصب Python 3.12 ───────────────────────────────────────────────
       - name: 🐍 Setup Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-          cache: "pip"
+          cache:          "pip"
 
-      # ── ۳. نصب وابستگی‌ها ────────────────────────────────────────────────
+      # ── ۳. نصب وابستگی‌های به‌روز ─────────────────────────────────────────
       - name: 📦 Install Dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+          echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+          echo "نسخه‌های نصب‌شده:"
+          pip show feedparser beautifulsoup4 lxml jdatetime requests \
+            | grep -E "^(Name|Version):" | paste - -
+          echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 
       # ── ۴. اجرای ایجنت هوشمند ────────────────────────────────────────────
-      - name: 🤖 Run Intelligent News Agent
+      - name: 🤖 Run News Agent
         run: |
-          echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
-          echo "🌿  سامانه هوشمند رصد استراتژیک محیط زیست — نسخه ۴.۰"
-          echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+          echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+          echo "🌿  سامانه رصد استراتژیک محیط زیست — نسخه ۵.۰"
+          echo "📅  آذر ۱۴۰۵ | December 2026"
+          echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
           python agent.py
+        env:
+          PYTHONUNBUFFERED: "1"
+          PYTHONIOENCODING: "utf-8"
 
       # ── ۵. تشخیص تغییرات ─────────────────────────────────────────────────
       - name: 🔍 Detect Changes
@@ -66,77 +87,93 @@ jobs:
             echo "⚠️  بدون تغییر جدید در news_data.json"
           else
             echo "has_changes=true" >> "$GITHUB_OUTPUT"
-            TOTAL=$(python -c "
-          import json, sys
+
+            # استخراج آمار با Python
+            python - << 'PYEOF'
+          import json, os
+
           try:
-            d = json.load(open('news_data.json', encoding='utf-8'))
-            print(d['statistics']['total_count'])
+              with open("news_data.json", encoding="utf-8") as f:
+                  d = json.load(f)
+              s = d.get("statistics", {})
+              with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                  out.write(f"total_count={s.get('total_count', 0)}\n")
+                  out.write(f"critical_count={s.get('critical_count', 0)}\n")
+                  out.write(f"last24h_count={s.get('last24h_count', 0)}\n")
           except Exception as e:
-            print(0)
-            ")
-            CRITICAL=$(python -c "
-          import json, sys
-          try:
-            d = json.load(open('news_data.json', encoding='utf-8'))
-            print(d['statistics']['critical_count'])
-          except:
-            print(0)
-            ")
-            echo "total_count=${TOTAL}"    >> "$GITHUB_OUTPUT"
-            echo "critical_count=${CRITICAL}" >> "$GITHUB_OUTPUT"
-            echo "✅ تغییر شناسایی شد: ${TOTAL} خبر (بحرانی: ${CRITICAL})"
+              print(f"خطا در خواندن آمار: {e}")
+              with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                  out.write("total_count=0\ncritical_count=0\nlast24h_count=0\n")
+          PYEOF
+
+            echo "✅ تغییرات جدید شناسایی شدند."
           fi
 
-      # ── ۶. Commit و Push ──────────────────────────────────────────────────
+      # ── ۶. Commit و Push خودکار ───────────────────────────────────────────
       - name: 💾 Commit & Push JSON
         if: steps.detect.outputs.has_changes == 'true'
         run: |
-          git config --local user.name  "doe-news-bot[bot]"
-          git config --local user.email "doe-news-bot@users.noreply.github.com"
+          git config --local user.name  "doe-env-monitor[bot]"
+          git config --local user.email "doe-env-monitor[bot]@users.noreply.github.com"
 
           git add news_data.json
 
           TOTAL="${{ steps.detect.outputs.total_count }}"
           CRITICAL="${{ steps.detect.outputs.critical_count }}"
+          LAST24="${{ steps.detect.outputs.last24h_count }}"
           TS=$(date -u +'%Y-%m-%d %H:%M UTC')
 
-          if [ "$CRITICAL" -gt "0" ]; then
+          # پیشوند کامیت بر اساس وجود اخبار بحرانی
+          if [ "${CRITICAL:-0}" -gt "0" ]; then
             PREFIX="🚨"
           else
             PREFIX="🌿"
           fi
 
-          git commit -m "${PREFIX} auto: ${TOTAL} خبر (بحرانی: ${CRITICAL}) | ${TS}"
+          git commit -m "${PREFIX} auto: ${TOTAL} خبر (بحرانی: ${CRITICAL} | ۲۴ساعته: ${LAST24}) | ${TS}"
           git push origin HEAD:${{ github.ref_name }}
+
           echo "🎉 Push موفق!"
 
-      # ── ۷. خلاصه گزارش اجرا ──────────────────────────────────────────────
+      # ── ۷. خلاصه گزارش اجرا در پنل Actions ──────────────────────────────
       - name: 📊 Write Job Summary
         if: always()
         run: |
-          echo "## 🌿 گزارش اجرای سامانه رصد محیط زیست" >> "$GITHUB_STEP_SUMMARY"
-          echo "" >> "$GITHUB_STEP_SUMMARY"
+          python - << 'PYEOF'
+          import json, os
+          from datetime import datetime, timezone
 
-          if [ -f news_data.json ]; then
-            python - << 'PYEOF'
-          import json
+          summary_file = os.environ.get("GITHUB_STEP_SUMMARY", "")
+          if not summary_file:
+              print("GITHUB_STEP_SUMMARY تنظیم نشده.")
+              exit(0)
 
-          with open("news_data.json", encoding="utf-8") as f:
-              d = json.load(f)
-
-          s = d.get("statistics", {})
-          summary_lines = [
+          lines = [
+              "## 🌿 گزارش اجرای سامانه رصد محیط زیست — نسخه ۵.۰",
+              f"> تاریخ اجرا (UTC): {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M')}",
+              "",
               "| شاخص | مقدار |",
               "|:-----|:------|",
-              f"| 📰 کل اخبار رصد شده | **{s.get('total_count', 0)}** |",
-              f"| 🕐 اخبار ۲۴ ساعته | {s.get('last24h_count', 0)} |",
-              f"| 🚨 اخبار بحرانی | {s.get('critical_count', 0)} |",
-              f"| 🏆 پرتکرارترین حوزه | {s.get('top_category_24h', 'N/A')} |",
-              f"| 🕰️ آخرین بروزرسانی | {d.get('last_updated', 'N/A')} |",
-              "| ✅ وضعیت | موفق |",
           ]
-          print("\n".join(summary_lines))
+
+          try:
+              with open("news_data.json", encoding="utf-8") as f:
+                  d = json.load(f)
+              s = d.get("statistics", {})
+              lines += [
+                  f"| 📰 کل اخبار رصد شده | **{s.get('total_count', 0)}** |",
+                  f"| 🕐 اخبار ۲۴ ساعته | {s.get('last24h_count', 0)} |",
+                  f"| 🚨 اخبار بحرانی | {s.get('critical_count', 0)} |",
+                  f"| 🏆 پرتکرارترین حوزه | {s.get('top_category_24h', 'N/A')} |",
+                  f"| 🕰️ آخرین بروزرسانی | {d.get('last_updated', 'N/A')} |",
+                  f"| 🔖 نسخه Schema | {d.get('schema_version', 'N/A')} |",
+                  "| ✅ وضعیت اجرا | موفق |",
+              ]
+          except Exception as e:
+              lines.append(f"| ❌ خطا | {e} |")
+
+          with open(summary_file, "a", encoding="utf-8") as f:
+              f.write("\n".join(lines) + "\n")
+
+          print("گزارش نوشته شد.")
           PYEOF
-          else
-            echo "❌ فایل news_data.json تولید نشد." >> "$GITHUB_STEP_SUMMARY"
-          fi
