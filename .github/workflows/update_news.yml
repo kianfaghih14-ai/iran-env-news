@@ -1,108 +1,142 @@
 # ==============================================================================
-#  🌿 GitHub Actions Workflow: بروزرسانی خودکار اخبار محیط زیست
-#  اجرا: هر ۲ ساعت یک‌بار + قابلیت اجرای دستی
+#  🌿 GitHub Actions Workflow
+#  سامانه هوشمند رصد استراتژیک محیط زیست — بروزرسانی خودکار
+#  اجرا: هر ۲ ساعت + قابلیت اجرای دستی
 # ==============================================================================
 
-name: 🌿 Update Environmental News
+name: 🌿 Update Environmental News Data
 
 on:
-  # ===== اجرای خودکار: هر ۲ ساعت یک‌بار =====
-  # دقیقه ۰ هر ساعت زوج (UTC) | توجه: GitHub Actions ممکن است ۱۵ دقیقه تأخیر داشته باشد
   schedule:
-    - cron: "0 */2 * * *"
+    # هر ۲ ساعت یک‌بار (دقیقه ۱۰ — کاهش ازدحام صف GitHub)
+    - cron: "10 */2 * * *"
 
-  # ===== اجرای دستی از پنل GitHub Actions =====
   workflow_dispatch:
     inputs:
       reason:
-        description: "دلیل اجرای دستی (اختیاری)"
+        description: "دلیل اجرای دستی"
         required: false
-        default: "بروزرسانی دستی"
+        default: "بروزرسانی دستی توسط اپراتور"
 
-# ===== مجوزهای لازم برای Push خودکار =====
 permissions:
   contents: write
 
 jobs:
   update-news:
-    name: 📰 Fetch & Update News Data
+    name: 📰 Fetch · Classify · Commit
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
-      # ===== مرحله ۱: دریافت کد از مخزن =====
+
+      # ── ۱. دریافت کد مخزن ────────────────────────────────────────────────
       - name: ⬇️ Checkout Repository
         uses: actions/checkout@v4
         with:
-          # استفاده از توکن پیش‌فرض GitHub برای امکان Push بعدی
           token: ${{ secrets.GITHUB_TOKEN }}
-          # دریافت تمام تاریخچه کامیت‌ها (برای Push صحیح)
           fetch-depth: 0
 
-      # ===== مرحله ۲: نصب Python 3.12 =====
-      - name: 🐍 Set up Python 3.12
+      # ── ۲. نصب Python 3.12 ───────────────────────────────────────────────
+      - name: 🐍 Setup Python 3.12
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: "pip"  # کش کردن پکیج‌ها برای سرعت بیشتر
+          cache: "pip"
 
-      # ===== مرحله ۳: نصب وابستگی‌های پایتون =====
+      # ── ۳. نصب وابستگی‌ها ────────────────────────────────────────────────
       - name: 📦 Install Dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      # ===== مرحله ۴: اجرای ایجنت پایتون =====
-      - name: 🤖 Run News Agent
+      # ── ۴. اجرای ایجنت هوشمند ────────────────────────────────────────────
+      - name: 🤖 Run Intelligent News Agent
         run: |
-          echo "🚀 شروع اجرای ایجنت..."
+          echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+          echo "🌿  سامانه هوشمند رصد استراتژیک محیط زیست — نسخه ۴.۰"
+          echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
           python agent.py
-          echo "✅ ایجنت با موفقیت اجرا شد."
 
-      # ===== مرحله ۵: بررسی وجود تغییر در فایل JSON =====
-      - name: 🔍 Check for Changes
-        id: check_changes
+      # ── ۵. تشخیص تغییرات ─────────────────────────────────────────────────
+      - name: 🔍 Detect Changes
+        id: detect
         run: |
-          if git diff --quiet news_data.json; then
-            echo "changed=false" >> $GITHUB_OUTPUT
-            echo "⚠️ هیچ تغییری در news_data.json وجود ندارد."
+          if git diff --quiet news_data.json 2>/dev/null; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+            echo "⚠️  بدون تغییر جدید در news_data.json"
           else
-            echo "changed=true" >> $GITHUB_OUTPUT
-            echo "✅ تغییرات جدید شناسایی شدند."
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+            TOTAL=$(python -c "
+          import json, sys
+          try:
+            d = json.load(open('news_data.json', encoding='utf-8'))
+            print(d['statistics']['total_count'])
+          except Exception as e:
+            print(0)
+            ")
+            CRITICAL=$(python -c "
+          import json, sys
+          try:
+            d = json.load(open('news_data.json', encoding='utf-8'))
+            print(d['statistics']['critical_count'])
+          except:
+            print(0)
+            ")
+            echo "total_count=${TOTAL}"    >> "$GITHUB_OUTPUT"
+            echo "critical_count=${CRITICAL}" >> "$GITHUB_OUTPUT"
+            echo "✅ تغییر شناسایی شد: ${TOTAL} خبر (بحرانی: ${CRITICAL})"
           fi
 
-      # ===== مرحله ۶: Commit و Push خودکار فایل JSON =====
-      - name: 💾 Commit & Push Updated Data
-        if: steps.check_changes.outputs.changed == 'true'
+      # ── ۶. Commit و Push ──────────────────────────────────────────────────
+      - name: 💾 Commit & Push JSON
+        if: steps.detect.outputs.has_changes == 'true'
         run: |
-          # تنظیم هویت Git برای کامیت خودکار
-          git config --local user.name "github-actions[bot]"
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name  "doe-news-bot[bot]"
+          git config --local user.email "doe-news-bot@users.noreply.github.com"
 
-          # اضافه کردن فایل JSON به Staging Area
           git add news_data.json
 
-          # گرفتن تعداد اخبار از فایل JSON برای پیام کامیت
-          NEWS_COUNT=$(python -c "import json; d=json.load(open('news_data.json')); print(d.get('total_count', 0))")
-          TIMESTAMP=$(date -u +'%Y-%m-%d %H:%M UTC')
+          TOTAL="${{ steps.detect.outputs.total_count }}"
+          CRITICAL="${{ steps.detect.outputs.critical_count }}"
+          TS=$(date -u +'%Y-%m-%d %H:%M UTC')
 
-          # کامیت با پیام توصیفی
-          git commit -m "🌿 auto-update: ${NEWS_COUNT} اخبار محیط زیست | ${TIMESTAMP}"
+          if [ "$CRITICAL" -gt "0" ]; then
+            PREFIX="🚨"
+          else
+            PREFIX="🌿"
+          fi
 
-          # Push به شاخه اصلی
+          git commit -m "${PREFIX} auto: ${TOTAL} خبر (بحرانی: ${CRITICAL}) | ${TS}"
           git push origin HEAD:${{ github.ref_name }}
+          echo "🎉 Push موفق!"
 
-          echo "🎉 اخبار با موفقیت Push شدند!"
-
-      # ===== مرحله ۷: نمایش خلاصه نتایج =====
-      - name: 📊 Summary Report
+      # ── ۷. خلاصه گزارش اجرا ──────────────────────────────────────────────
+      - name: 📊 Write Job Summary
+        if: always()
         run: |
+          echo "## 🌿 گزارش اجرای سامانه رصد محیط زیست" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+
           if [ -f news_data.json ]; then
-            COUNT=$(python -c "import json; d=json.load(open('news_data.json')); print(d.get('total_count', 0))")
-            UPDATED=$(python -c "import json; d=json.load(open('news_data.json')); print(d.get('last_updated', 'N/A'))")
-            echo "## 🌿 گزارش بروزرسانی اخبار" >> $GITHUB_STEP_SUMMARY
-            echo "| شاخص | مقدار |" >> $GITHUB_STEP_SUMMARY
-            echo "|------|-------|" >> $GITHUB_STEP_SUMMARY
-            echo "| 📰 تعداد اخبار | ${COUNT} |" >> $GITHUB_STEP_SUMMARY
-            echo "| 🕐 آخرین بروزرسانی | ${UPDATED} |" >> $GITHUB_STEP_SUMMARY
-            echo "| ✅ وضعیت | موفق |" >> $GITHUB_STEP_SUMMARY
+            python - << 'PYEOF'
+          import json
+
+          with open("news_data.json", encoding="utf-8") as f:
+              d = json.load(f)
+
+          s = d.get("statistics", {})
+          summary_lines = [
+              "| شاخص | مقدار |",
+              "|:-----|:------|",
+              f"| 📰 کل اخبار رصد شده | **{s.get('total_count', 0)}** |",
+              f"| 🕐 اخبار ۲۴ ساعته | {s.get('last24h_count', 0)} |",
+              f"| 🚨 اخبار بحرانی | {s.get('critical_count', 0)} |",
+              f"| 🏆 پرتکرارترین حوزه | {s.get('top_category_24h', 'N/A')} |",
+              f"| 🕰️ آخرین بروزرسانی | {d.get('last_updated', 'N/A')} |",
+              "| ✅ وضعیت | موفق |",
+          ]
+          print("\n".join(summary_lines))
+          PYEOF
+          else
+            echo "❌ فایل news_data.json تولید نشد." >> "$GITHUB_STEP_SUMMARY"
           fi
