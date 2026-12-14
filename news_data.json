@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۳ ۰۶:۰۵",
-  "generated_at": 1797228353,
+  "last_updated": "۱۴۰۵/۰۹/۲۳ ۰۸:۴۱",
+  "generated_at": 1797237705,
   "statistics": {
-    "total_count": 23,
+    "total_count": 25,
     "critical_count": 4,
-    "last24h_count": 11,
-    "top_category_24h": "💧 آب و تالاب (7 خبر)",
+    "last24h_count": 12,
+    "top_category_24h": "💧 آب و تالاب (8 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 9
+        "count": 11
       },
       {
         "id": "biodiversity",
@@ -62,7 +62,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 5,
+        "count": 7,
         "color": "#1a6b3a"
       },
       {
@@ -120,6 +120,34 @@
     }
   ],
   "news": [
+    {
+      "id": "ad0ffd1e0da48b7a33f1505e3f361ac3",
+      "title": "دستورات اژه‌ای درباره مطالبات تجمعات شبانه، مسدودسازی حساب‌های بانکی و پیامک‌های تبلیغاتی",
+      "link": "https://www.isna.ir/news/1405092315701/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%DA%98%D9%87-%D8%A7%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D8%AA%D8%AC%D9%85%D8%B9%D8%A7%D8%AA-%D8%B4%D8%A8%D8%A7%D9%86%D9%87-%D9%85%D8%B3%D8%AF%D9%88%D8%AF%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AD%D8%B3%D8%A7%D8%A8-%D9%87%D8%A7%DB%8C",
+      "summary": "رئیس قوه قضاییه به موضوع مسدودسازی حساب‌های بانکی پرداخت و از دادستان کل کشور و سایر مسئولان ذی‌صلاح خواست ترتیبی اتخاذ کنند که در صورت مسدود شدن حساب افراد، مراتب به‌صورت روشن و موثر به اطلاع آنان برسد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۲۳ ۰۸:۰۹",
+      "timestamp": 1797235778,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "71a5071c5f2b5af314246838efae8036",
+      "title": "ساخت جاده دسترسی ایستگاه مرزی راه‌آهن شمتیغ خواف به کجا رسید؟",
+      "link": "https://www.isna.ir/news/1405092315575/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AC%D8%A7%D8%AF%D9%87-%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C-%D8%A7%DB%8C%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%85%D8%B1%D8%B2%DB%8C-%D8%B1%D8%A7%D9%87-%D8%A2%D9%87%D9%86-%D8%B4%D9%85%D8%AA%DB%8C%D8%BA-%D8%AE%D9%88%D8%A7%D9%81-%D8%A8%D9%87-%DA%A9%D8%AC%D8%A7-%D8%B1%D8%B3%DB%8C%D8%AF",
+      "summary": "نماینده مردم خواف و رشتخوار در مجلس شورای اسلامی بر ضرورت تکمیل جاده دسترسی به ایستگاه راه‌آهن شمتیغ تاکید کرد و گفت: یکی از خلاءهای موجود در این مسیر، نبود جاده دسترسی مناسب است و این ظرفیت زمانی به بلوغ می‌رسد که امکان تردد و حمل‌ونقل جاده‌ای در کنار مسیر ریلی نیز فراهم شود.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۲۳ ۰۶:۳۸",
+      "timestamp": 1797230320,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "cf4afcd41a6d161cfac179d878e35202",
       "title": "تاخیر پروازها با پاسخ‌گویی مناسب همراه نیست / مسافران سرگردان و ناراضی اند",
