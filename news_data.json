@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۳ ۱۷:۵۰",
-  "generated_at": 1797270619,
+  "last_updated": "۱۴۰۵/۰۹/۲۳ ۱۹:۴۱",
+  "generated_at": 1797277268,
   "statistics": {
-    "total_count": 21,
-    "critical_count": 4,
-    "last24h_count": 6,
-    "top_category_24h": "💧 آب و تالاب (2 خبر)",
+    "total_count": 24,
+    "critical_count": 5,
+    "last24h_count": 9,
+    "top_category_24h": "💧 آب و تالاب (4 خبر)",
     "category_distribution": [
       {
         "id": "human_industrial",
@@ -15,7 +15,16 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 6
+        "count": 7
+      },
+      {
+        "id": "wetlands_marine",
+        "label": "تالاب‌ها، دریا و منابع آب",
+        "short": "آب و تالاب",
+        "icon": "💧",
+        "color": "#0284c7",
+        "bg": "#e0f2fe",
+        "count": 7
       },
       {
         "id": "biodiversity",
@@ -25,15 +34,6 @@
         "color": "#059669",
         "bg": "#ecfdf5",
         "count": 6
-      },
-      {
-        "id": "wetlands_marine",
-        "label": "تالاب‌ها، دریا و منابع آب",
-        "short": "آب و تالاب",
-        "icon": "💧",
-        "color": "#0284c7",
-        "bg": "#e0f2fe",
-        "count": 5
       },
       {
         "id": "climate_soil",
@@ -57,17 +57,17 @@
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 15,
+        "count": 16,
         "color": "#33691e"
       },
       {
         "name": "ایسنا",
-        "count": 3,
+        "count": 4,
         "color": "#1a6b3a"
       },
       {
         "name": "ایرنا",
-        "count": 2,
+        "count": 3,
         "color": "#1565C0"
       },
       {
@@ -120,6 +120,48 @@
     }
   ],
   "news": [
+    {
+      "id": "a8a5c4ea365033b8b478cc3f1178ca2c",
+      "title": "تمرکز آلودگی هوا در کلانشهرها | یاسوج و گچساران از وضعیت خطرناک خارج شدند",
+      "link": "https://www.hamshahrionline.ir/news/1094668/%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7-%D8%AF%D8%B1-%DA%A9%D9%84%D8%A7%D9%86%D8%B4%D9%87%D8%B1%D9%87%D8%A7-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D9%88-%DA%AF%DA%86%D8%B3%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AE%D8%B7%D8%B1%D9%86%D8%A7%DA%A9",
+      "summary": "پایداری هوا در شبانه‌روز گذشته غلظت آلاینده‌ها را در چند استان و مرکز صنعتی افزایش داد و اصفهان با ثبت ۱۷ شهر ناسالم برای همه گروه‌های سنی، آلوده‌ترین استان کشور شد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۳ ۱۸:۵۹",
+      "timestamp": 1797274768,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": true
+    },
+    {
+      "id": "19d94c97c8ec9bbf9efea09c42890dcb",
+      "title": "تسلیت معاون اول رئیس‌جمهور به سرلشکر ایزدی",
+      "link": "https://www.isna.ir/news/1405092316147/%D8%AA%D8%B3%D9%84%DB%8C%D8%AA-%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%88%D9%84-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%A8%D9%87-%D8%B3%D8%B1%D9%84%D8%B4%DA%A9%D8%B1-%D8%A7%DB%8C%D8%B2%D8%AF%DB%8C",
+      "summary": "معاون اول رئیس‌جمهور در پیامی، درگذشت پدر همسر سردار سرلشکر پاسدار مصطفی ایزدی، جانشین فرمانده کل سپاه پاسداران انقلاب اسلامی را تسلیت گفت و با خانواده داغدار ابراز همدردی کرد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۲۳ ۱۸:۱۸",
+      "timestamp": 1797272294,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "49b84f915da94ae30a0cf150e57b10e9",
+      "title": "تسلیت معاون اول رئیس جمهور به سرلشکر ایزدی",
+      "link": "https://www.irna.ir/news/86349994/%D8%AA%D8%B3%D9%84%DB%8C%D8%AA-%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%88%D9%84-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%A8%D9%87-%D8%B3%D8%B1%D9%84%D8%B4%DA%A9%D8%B1-%D8%A7%DB%8C%D8%B2%D8%AF%DB%8C",
+      "summary": "تهران- ایرنا- محمدرضا عارف معاون اول رئیس‌جمهور در پیامی درگذشت پدر همسر سردار سرلشکر پاسدار مصطفی ایزدی جانشین فرمانده کل سپاه پاسداران انقلاب اسلامی را تسلیت گفت و با خانواده داغدار ابراز همدردی کرد.",
+      "source": "ایرنا",
+      "source_color": "#1565C0",
+      "published": "۱۴۰۵/۰۹/۲۳ ۱۸:۰۱",
+      "timestamp": 1797271274,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "536987f01abae317159acd872b9f98ae",
       "title": "کلیات سند راهبرد ملی برای مقابله با فساد به تصویب رسید",
