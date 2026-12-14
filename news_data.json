@@ -1,22 +1,13 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۳ ۱۲:۰۵",
-  "generated_at": 1797249945,
+  "last_updated": "۱۴۰۵/۰۹/۲۳ ۱۴:۰۷",
+  "generated_at": 1797257274,
   "statistics": {
     "total_count": 22,
     "critical_count": 4,
-    "last24h_count": 6,
+    "last24h_count": 8,
     "top_category_24h": "💧 آب و تالاب (3 خبر)",
     "category_distribution": [
-      {
-        "id": "biodiversity",
-        "label": "تنوع زیستی و حیات وحش",
-        "short": "حیات وحش",
-        "icon": "🐆",
-        "color": "#059669",
-        "bg": "#ecfdf5",
-        "count": 7
-      },
       {
         "id": "human_industrial",
         "label": "محیط زیست انسانی و صنعت",
@@ -24,6 +15,15 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
+        "count": 6
+      },
+      {
+        "id": "biodiversity",
+        "label": "تنوع زیستی و حیات وحش",
+        "short": "حیات وحش",
+        "icon": "🐆",
+        "color": "#059669",
+        "bg": "#ecfdf5",
         "count": 6
       },
       {
@@ -36,22 +36,22 @@
         "count": 6
       },
       {
-        "id": "governance",
-        "label": "حکمرانی، حقوقی و محیط‌بانی",
-        "short": "حکمرانی",
-        "icon": "⚖️",
-        "color": "#7c3aed",
-        "bg": "#f5f3ff",
-        "count": 5
-      },
-      {
         "id": "climate_soil",
         "label": "تغییر اقلیم، خاک و مخاطرات",
         "short": "اقلیم و خاک",
         "icon": "🌡️",
         "color": "#d97706",
         "bg": "#fffbeb",
-        "count": 3
+        "count": 4
+      },
+      {
+        "id": "governance",
+        "label": "حکمرانی، حقوقی و محیط‌بانی",
+        "short": "حکمرانی",
+        "icon": "⚖️",
+        "color": "#7c3aed",
+        "bg": "#f5f3ff",
+        "count": 4
       }
     ],
     "source_distribution": [
@@ -62,18 +62,18 @@
       },
       {
         "name": "ایسنا",
-        "count": 4,
+        "count": 3,
         "color": "#1a6b3a"
+      },
+      {
+        "name": "خبرآنلاین",
+        "count": 2,
+        "color": "#006064"
       },
       {
         "name": "ایرنا",
         "count": 2,
         "color": "#1565C0"
-      },
-      {
-        "name": "خبرآنلاین",
-        "count": 1,
-        "color": "#006064"
       }
     ]
   },
@@ -121,6 +121,48 @@
   ],
   "news": [
     {
+      "id": "cbf5a88259effb5824f252a9c060e5b3",
+      "title": "پس از سال‌ ها انتظار؛ آب به تالاب گاوخونی رسید | جزئیات رهاسازی آب + تصاویر اختصاصی از گاخونی",
+      "link": "https://www.hamshahrionline.ir/news/1094582/%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%B3%D8%A7%D9%84-%D9%87%D8%A7-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%A2%D8%A8-%D8%A8%D9%87-%D8%AA%D8%A7%D9%84%D8%A7%D8%A8-%DA%AF%D8%A7%D9%88%D8%AE%D9%88%D9%86%DB%8C-%D8%B1%D8%B3%DB%8C%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA-%D8%B1%D9%87%D8%A7%D8%B3%D8%A7%D8%B2%DB%8C",
+      "summary": "بعد از چند سال، بار دیگر تالاب گاوخونی در استان اصفهان پرآب شد. در روزهای اخیر، ۵ میلیون مترمکعب آب برای تامین بخشی از آب این تالاب رهاسازی شد که با احتساب آزادسازی آب پشت برخی از بندها، جریان آب در گاوخونی به ۱۲ میلیون مترمکعب رسید.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۳ ۱۳:۲۲",
+      "timestamp": 1797254525,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "4c0febf12918cd0dfe871991bb0293ee",
+      "title": "سراب و کوهرنگ سردترین مناطق کشور شدند",
+      "link": "https://www.hamshahrionline.ir/news/1094493/%D8%B3%D8%B1%D8%A7%D8%A8-%D9%88-%DA%A9%D9%88%D9%87%D8%B1%D9%86%DA%AF-%D8%B3%D8%B1%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
+      "summary": "در روز دوشنبه ۲۳ آذرماه با افزایش دما در بسیاری از استان ها، دو شهر در استان های آذربایجان شرقی و استان چهارمحال و بختیاری به عنوان سردترین مناطق کشور شناخته شدند.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۳ ۱۳:۱۶",
+      "timestamp": 1797254173,
+      "categories": [
+        "climate_soil"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "33993f6cb5e967b5584ba72d28700618",
+      "title": "هیچ قطعی گازی در بخش خانگی و تجاری نداشتیم/ روایت‌های مطرح‌شده درباره صادرات گاز به عراق با واقعیت‌های موجود همخوانی ندارد",
+      "link": "https://www.khabaronline.ir/news/2314583/%D9%87%DB%8C%DA%86-%D9%82%D8%B7%D8%B9%DB%8C-%DA%AF%D8%A7%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%AE%D8%B4-%D8%AE%D8%A7%D9%86%DA%AF%DB%8C-%D9%88-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C%D9%85-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D8%B7%D8%B1%D8%AD-%D8%B4%D8%AF%D9%87",
+      "summary": "مدیرعامل شرکت ملی گاز ایران از تداوم پایداری شبکه گاز پس از حادثه پالایشگاه‌های پارس جنوبی خبر داد و گفت: با اجرای اقدامات جبرانی و بازسازی تاسیسات آسیب‌دیده تاکنون گاز بخش خانگی و تجاری قطع نشده است.",
+      "source": "خبرآنلاین",
+      "source_color": "#006064",
+      "published": "۱۴۰۵/۰۹/۲۳ ۱۲:۰۸",
+      "timestamp": 1797250080,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": false
+    },
+    {
       "id": "053c0a011449460e22a7e2b583462c07",
       "title": "سخنگوی هیئت منصفه دادگاه‌های سیاسی و مطبوعاتی: مدیرعامل ایرنا مجرم نیست/ کواکبیان مجرم است",
       "link": "https://www.isna.ir/news/1405092315924/%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D9%87%DB%8C%D8%A6%D8%AA-%D9%85%D9%86%D8%B5%D9%81%D9%87-%D8%AF%D8%A7%D8%AF%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%B3%DB%8C%D8%A7%D8%B3%DB%8C-%D9%88-%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA%DB%8C-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D8%A7%DB%8C%D8%B1%D9%86%D8%A7",
@@ -157,20 +199,6 @@
       "source_color": "#1a6b3a",
       "published": "۱۴۰۵/۰۹/۲۳ ۰۸:۰۹",
       "timestamp": 1797235778,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "71a5071c5f2b5af314246838efae8036",
-      "title": "ساخت جاده دسترسی ایستگاه مرزی راه‌آهن شمتیغ خواف به کجا رسید؟",
-      "link": "https://www.isna.ir/news/1405092315575/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AC%D8%A7%D8%AF%D9%87-%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C-%D8%A7%DB%8C%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%85%D8%B1%D8%B2%DB%8C-%D8%B1%D8%A7%D9%87-%D8%A2%D9%87%D9%86-%D8%B4%D9%85%D8%AA%DB%8C%D8%BA-%D8%AE%D9%88%D8%A7%D9%81-%D8%A8%D9%87-%DA%A9%D8%AC%D8%A7-%D8%B1%D8%B3%DB%8C%D8%AF",
-      "summary": "نماینده مردم خواف و رشتخوار در مجلس شورای اسلامی بر ضرورت تکمیل جاده دسترسی به ایستگاه راه‌آهن شمتیغ تاکید کرد و گفت: یکی از خلاءهای موجود در این مسیر، نبود جاده دسترسی مناسب است و این ظرفیت زمانی به بلوغ می‌رسد که امکان تردد و حمل‌ونقل جاده‌ای در کنار مسیر ریلی نیز فراهم شود.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۰۹/۲۳ ۰۶:۳۸",
-      "timestamp": 1797230320,
       "categories": [
         "wetlands_marine"
       ],
@@ -399,35 +427,6 @@
       "source_color": "#33691e",
       "published": "۱۴۰۵/۰۹/۱۶ ۱۵:۲۱",
       "timestamp": 1796656883,
-      "categories": [
-        "human_industrial"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "8f4ce3f9e062b63773244fa37b2d504b",
-      "title": "مجروحیت ۲ محیط‌بان در درگیری با شکارچیان + عکس",
-      "link": "https://www.hamshahrionline.ir/news/1092373/%D9%85%D8%AC%D8%B1%D9%88%D8%AD%DB%8C%D8%AA-%DB%B2-%D9%85%D8%AD%DB%8C%D8%B7-%D8%A8%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A8%D8%A7-%D8%B4%DA%A9%D8%A7%D8%B1%DA%86%DB%8C%D8%A7%D9%86-%D8%B9%DA%A9%D8%B3",
-      "summary": "مدیرکل حفاظت محیط زیست آذربایجان غربی از زخمی شدن دو محیط‌بان در درگیری با شکارچیان متخلف در منطقه حفاظت‌شده خبر داد.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۱۶ ۰۶:۰۰",
-      "timestamp": 1796623228,
-      "categories": [
-        "biodiversity",
-        "governance"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "01e717a3b6253ab7da35124551220af8",
-      "title": "بازگشت هوای پاک به بخش بزرگی از ایران | خوزستان در صدر مناطق آلوده",
-      "link": "https://www.hamshahrionline.ir/news/1092313/%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D9%87%D9%88%D8%A7%DB%8C-%D9%BE%D8%A7%DA%A9-%D8%A8%D9%87-%D8%A8%D8%AE%D8%B4-%D8%A8%D8%B2%D8%B1%DA%AF%DB%8C-%D8%A7%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1-%D9%85%D9%86%D8%A7%D8%B7%D9%82",
-      "summary": "ورود سامانه فعال جوی و ناپایداری هوابخش عمده ای از نقشه کیفیت هوای کشور را به رنگ سبز و زرد درآورد. با وجود بهبود شرایط در بیشتر مناطق، ۵ نقطه از کشور همچنان هوای ناسالم برای همه گروه‌های سنی داشتند و خوزستان آلوده‌ترین پهنه کشور بود.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۱۵ ۱۷:۲۹",
-      "timestamp": 1796578143,
       "categories": [
         "human_industrial"
       ],
