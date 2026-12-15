@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۴ ۱۵:۵۲",
-  "generated_at": 1797349966,
+  "last_updated": "۱۴۰۵/۰۹/۲۴ ۱۷:۴۳",
+  "generated_at": 1797356615,
   "statistics": {
-    "total_count": 32,
+    "total_count": 36,
     "critical_count": 6,
-    "last24h_count": 20,
-    "top_category_24h": "💧 آب و تالاب (11 خبر)",
+    "last24h_count": 24,
+    "top_category_24h": "💧 آب و تالاب (14 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 14
+        "count": 17
       },
       {
         "id": "climate_soil",
@@ -33,7 +33,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 7
+        "count": 8
       },
       {
         "id": "biodiversity",
@@ -57,8 +57,13 @@
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 14,
+        "count": 15,
         "color": "#33691e"
+      },
+      {
+        "name": "خبرآنلاین",
+        "count": 8,
+        "color": "#006064"
       },
       {
         "name": "ایرنا",
@@ -66,13 +71,8 @@
         "color": "#1565C0"
       },
       {
-        "name": "خبرآنلاین",
-        "count": 6,
-        "color": "#006064"
-      },
-      {
         "name": "ایسنا",
-        "count": 5,
+        "count": 6,
         "color": "#1a6b3a"
       }
     ]
@@ -120,6 +120,62 @@
     }
   ],
   "news": [
+    {
+      "id": "72d676957b6b8fe82d27247aa3271053",
+      "title": "تهران در صدر مناطق آلوده | بازگشت گرد و غبار به یاسوج و گچساران",
+      "link": "https://www.hamshahrionline.ir/news/1095030/%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A2%D9%84%D9%88%D8%AF%D9%87-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%DA%AF%D8%B1%D8%AF-%D9%88-%D8%BA%D8%A8%D8%A7%D8%B1-%D8%A8%D9%87-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D9%88-%DA%AF%DA%86%D8%B3%D8%A7%D8%B1%D8%A7%D9%86",
+      "summary": "آلودگی هوا در شبانه‌روز گذشته بیشتر در کلانشهرها و مراکز جمعیتی متمرکز بود و تهران آلوده‌ترین پهنه کشور شد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۴ ۱۷:۲۰",
+      "timestamp": 1797355227,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "b7e1ed535848f90197c3f4d7dbbe45c5",
+      "title": "سومین شمپاد دشمن متجاوز آمریکایی در تنگه هرمز شکار شد",
+      "link": "https://www.isna.ir/news/1405092416990/%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%B4%D9%85%D9%BE%D8%A7%D8%AF-%D8%AF%D8%B4%D9%85%D9%86-%D9%85%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D8%B4%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF",
+      "summary": "روابط عمومی نیروی دریایی سپاه پاسداران از شکار سومین شمپاد دشمن متجاوز آمریکایی در تنگه هرمز خبر داد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۲۴ ۱۷:۱۷",
+      "timestamp": 1797355038,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "b6420e70bca7534c6d3d0a9925b295f1",
+      "title": "ضرورت تغییر مدل حکمرانی اقتصادی",
+      "link": "https://www.khabaronline.ir/news/2314725/%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D9%85%D8%AF%D9%84-%D8%AD%DA%A9%D9%85%D8%B1%D8%A7%D9%86%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C",
+      "summary": "پیروزی بزرگ دموکرات‌ها در کنگره و سنا و ایجاد محدودیت‌های متعدد بر ادامه جنگ و محاصره اقتصادی، لزوماً به معنای عقب‌نشینی ترامپ از سیاست‌های خود در قبال ایران نخواهد بود. به نظر می‌رسد ترامپ تا پایان دوره ریاست‌جمهوری خود، شرایط تعلیق، تهدید و محاصره اقتصادی را حفظ کند. در این میان، احتمال دارد با میدان‌داری و پیش‌دستی اسرائیل، حملاتی به زیرساخت‌های کشور با هدف ضربه زدن به اقتصاد ایران صورت گیرد.",
+      "source": "خبرآنلاین",
+      "source_color": "#006064",
+      "published": "۱۴۰۵/۰۹/۲۴ ۱۷:۰۰",
+      "timestamp": 1797354000,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "691303e703147376543b3d517ecf68b8",
+      "title": "معافیت مالیاتی حقوق در سال ۱۴۰۶ به ۶۰ میلیون تومان می‌رسد/ مالیات فقط به مازاد حقوق تعلق می‌گیرد",
+      "link": "https://www.khabaronline.ir/news/2315150/%D9%85%D8%B9%D8%A7%D9%81%DB%8C%D8%AA-%D9%85%D8%A7%D9%84%DB%8C%D8%A7%D8%AA%DB%8C-%D8%AD%D9%82%D9%88%D9%82-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%A8%D9%87-%DB%B6%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF-%D9%85%D8%A7%D9%84%DB%8C%D8%A7%D8%AA",
+      "summary": "حقوق‌بگیری که سال آینده ماهانه ۶۵ میلیون تومان درآمد دارد، باید ۵۰۰ هزار تومان از این رقم را به عنوان مالیات بر درآمد بپردازد",
+      "source": "خبرآنلاین",
+      "source_color": "#006064",
+      "published": "۱۴۰۵/۰۹/۲۴ ۱۶:۳۷",
+      "timestamp": 1797352620,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "849576b1ee311ace4af41c6727bd5da4",
       "title": "فکور صنعت برنده مناقصه احداث خطوط تولید ورق‌های الکتریکی فولاد مبارکه شد",
