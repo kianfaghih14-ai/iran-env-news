@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۴ ۱۷:۴۳",
-  "generated_at": 1797356615,
+  "last_updated": "۱۴۰۵/۰۹/۲۴ ۱۹:۴۱",
+  "generated_at": 1797363718,
   "statistics": {
-    "total_count": 36,
+    "total_count": 38,
     "critical_count": 6,
     "last24h_count": 24,
-    "top_category_24h": "💧 آب و تالاب (14 خبر)",
+    "top_category_24h": "💧 آب و تالاب (15 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 17
+        "count": 19
       },
       {
         "id": "climate_soil",
@@ -57,7 +57,7 @@
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 15,
+        "count": 16,
         "color": "#33691e"
       },
       {
@@ -66,14 +66,14 @@
         "color": "#006064"
       },
       {
+        "name": "ایسنا",
+        "count": 7,
+        "color": "#1a6b3a"
+      },
+      {
         "name": "ایرنا",
         "count": 7,
         "color": "#1565C0"
-      },
-      {
-        "name": "ایسنا",
-        "count": 6,
-        "color": "#1a6b3a"
       }
     ]
   },
@@ -120,6 +120,34 @@
     }
   ],
   "news": [
+    {
+      "id": "4ebc2ec39b3af36eddf48e3efc980f1b",
+      "title": "هشدار نارنجی برای ۳۰ استان؛ سرمای شدید و بارش برف در راه است",
+      "link": "https://www.hamshahrionline.ir/news/1095052/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%B3%DB%B0-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%88-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA",
+      "summary": "با صدور هشدار سطح نارنجی هواشناسی، بارش برف و باران و کاهش ۱۰ تا ۱۵ درجه‌ای دما از ۲۵ آذر تا چهارم دی‌ماه در ۳۰ استان پیش‌بینی شده است. هم‌زمان راهداران برای جلوگیری از انسداد جاده‌ها در محورهای برف‌گیر مستقر شده‌اند.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۴ ۱۹:۲۳",
+      "timestamp": 1797362628,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "50e4be813d185db4d2f326c3de9d86a8",
+      "title": "روایتی از پیگیری بی‌سابقه امام خمینی(ره) نسبت به یک مسئله",
+      "link": "https://www.isna.ir/news/1405092417019/%D8%B1%D9%88%D8%A7%DB%8C%D8%AA%DB%8C-%D8%A7%D8%B2-%D9%BE%DB%8C%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A8%DB%8C-%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%A7%D9%85%D8%A7%D9%85-%D8%AE%D9%85%DB%8C%D9%86%DB%8C-%D8%B1%D9%87-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%DB%8C%DA%A9-%D9%85%D8%B3%D8%A6%D9%84%D9%87",
+      "summary": "بیست و چهارم آذر سالروز صدور فرمانی از سوی بنیانگذار جمهوری اسلامی است که مرحوم حجت‌الاسلام سید احمد خمینی درباره آن گفته است: من ندیدم، امام هیچ مسئله‌ای را این قدر پی‌گیری کرده باشد که به جایی برسد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۲۴ ۱۸:۰۹",
+      "timestamp": 1797358143,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "72d676957b6b8fe82d27247aa3271053",
       "title": "تهران در صدر مناطق آلوده | بازگشت گرد و غبار به یاسوج و گچساران",
