@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۴ ۱۹:۴۱",
-  "generated_at": 1797363718,
+  "last_updated": "۱۴۰۵/۰۹/۲۴ ۲۱:۲۶",
+  "generated_at": 1797369975,
   "statistics": {
-    "total_count": 38,
+    "total_count": 37,
     "critical_count": 6,
-    "last24h_count": 24,
-    "top_category_24h": "💧 آب و تالاب (15 خبر)",
+    "last24h_count": 23,
+    "top_category_24h": "💧 آب و تالاب (14 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 19
+        "count": 18
       },
       {
         "id": "climate_soil",
@@ -61,14 +61,14 @@
         "color": "#33691e"
       },
       {
-        "name": "خبرآنلاین",
-        "count": 8,
-        "color": "#006064"
-      },
-      {
         "name": "ایسنا",
         "count": 7,
         "color": "#1a6b3a"
+      },
+      {
+        "name": "خبرآنلاین",
+        "count": 7,
+        "color": "#006064"
       },
       {
         "name": "ایرنا",
@@ -414,20 +414,6 @@
       "timestamp": 1797322289,
       "categories": [
         "climate_soil"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "804c1021b721521c36c0e48859233644",
-      "title": "قیمت منطقی هر شانه تخم‌مرغ ۵۸۰ هزار تومان است/ کاشانی: هر کیلوگرم ۱۱۰ هزار تومان پایین‌تر از قیمت تمام‌شده به فروش می‌رسد",
-      "link": "https://www.khabaronline.ir/news/2314927/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D9%86%D8%B7%D9%82%DB%8C-%D9%87%D8%B1-%D8%B4%D8%A7%D9%86%D9%87-%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%DB%B5%DB%B8%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C-%D9%87%D8%B1-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85",
-      "summary": "رئیس هیئت‌مدیره اتحادیه مرغداران میهن با اشاره به این‌که هر کیلوگرم حدود ۱۰۰ تا ۱۱۰ هزار تومان پایین‌تر از قیمت تمام‌شده به فروش می‌رسد، گفت: با توجه به قیمت تخم‌مرغ درب مرغداری، نرخ منطقی هر شانه تخم‌مرغ برای مصرف‌کننده حدود ۵۸۰ هزار تومان است.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۰۹/۲۴ ۰۷:۵۶",
-      "timestamp": 1797321376,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
