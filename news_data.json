@@ -1,11 +1,11 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۵ ۰۴:۵۷",
-  "generated_at": 1797397030,
+  "last_updated": "۱۴۰۵/۰۹/۲۵ ۰۷:۱۳",
+  "generated_at": 1797405222,
   "statistics": {
-    "total_count": 35,
-    "critical_count": 6,
-    "last24h_count": 22,
+    "total_count": 30,
+    "critical_count": 5,
+    "last24h_count": 18,
     "top_category_24h": "💧 آب و تالاب (13 خبر)",
     "category_distribution": [
       {
@@ -24,7 +24,7 @@
         "icon": "🌡️",
         "color": "#d97706",
         "bg": "#fffbeb",
-        "count": 8
+        "count": 7
       },
       {
         "id": "human_industrial",
@@ -33,7 +33,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 7
+        "count": 4
       },
       {
         "id": "biodiversity",
@@ -51,19 +51,14 @@
         "icon": "⚖️",
         "color": "#7c3aed",
         "bg": "#f5f3ff",
-        "count": 3
+        "count": 2
       }
     ],
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 15,
+        "count": 14,
         "color": "#33691e"
-      },
-      {
-        "name": "خبرآنلاین",
-        "count": 7,
-        "color": "#006064"
       },
       {
         "name": "ایرنا",
@@ -71,8 +66,13 @@
         "color": "#1565C0"
       },
       {
+        "name": "خبرآنلاین",
+        "count": 5,
+        "color": "#006064"
+      },
+      {
         "name": "ایسنا",
-        "count": 6,
+        "count": 4,
         "color": "#1a6b3a"
       }
     ]
@@ -275,20 +275,6 @@
       "is_critical": true
     },
     {
-      "id": "274d15d565b05918225b5db629e468c4",
-      "title": "۲ وعده وزیر پیشنهادی نفت در کمیسیون ویژه جهش تولید",
-      "link": "https://www.isna.ir/news/1405092416843/%DB%B2-%D9%88%D8%B9%D8%AF%D9%87-%D9%88%D8%B2%DB%8C%D8%B1-%D9%BE%DB%8C%D8%B4%D9%86%D9%87%D8%A7%D8%AF%DB%8C-%D9%86%D9%81%D8%AA-%D8%AF%D8%B1-%DA%A9%D9%85%DB%8C%D8%B3%DB%8C%D9%88%D9%86-%D9%88%DB%8C%DA%98%D9%87-%D8%AC%D9%87%D8%B4-%D8%AA%D9%88%D9%84%DB%8C%D8%AF",
-      "summary": "رئیس کمیسیون ویژه حمایت از تولید و نظارت بر اجرای سیاست‌های کلی اصل ۴۴ قانون اساسی گفت که تسهیل واگذاری میادین به بخش خصوصی داخلی و خارجی برای افزایش تولید و تخصیص حداقل یک میلیون بشکه نفت خام در روز به پالایشگاه‌ها برای تبدیل به فرآورده‌های نفتی اعم از نفت سفید، گازوئیل و بنزین دو وعده‌ای بود که وزیر پیشنهادی نفت در کمیسیون مطرح کردند.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۰۹/۲۴ ۱۲:۳۹",
-      "timestamp": 1797338390,
-      "categories": [
-        "human_industrial"
-      ],
-      "is_critical": false
-    },
-    {
       "id": "906497b80d9c6b4c61452263c2b3b1b5",
       "title": "رئیس‌جمهور: باید با استفاده از انرژی‌های پاک از مصرف نفت و گاز بی‌نیاز شویم",
       "link": "https://www.irna.ir/news/86350788/%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%DA%A9-%D8%A7%D8%B2-%D9%85%D8%B5%D8%B1%D9%81-%D9%86%D9%81%D8%AA-%D9%88-%DA%AF%D8%A7%D8%B2",
@@ -297,20 +283,6 @@
       "source_color": "#1565C0",
       "published": "۱۴۰۵/۰۹/۲۴ ۱۲:۱۹",
       "timestamp": 1797337199,
-      "categories": [
-        "climate_soil"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "2324fe76199eb977e39dd30d9432352c",
-      "title": "گفت‌وگوی بی‌واسطه پزشکیان با شهروندان تهرانی",
-      "link": "https://www.isna.ir/news/1405092416822/%DA%AF%D9%81%D8%AA-%D9%88%DA%AF%D9%88%DB%8C-%D8%A8%DB%8C-%D9%88%D8%A7%D8%B3%D8%B7%D9%87-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B4%D9%87%D8%B1%D9%88%D9%86%D8%AF%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86%DB%8C",
-      "summary": "رئیس‌جمهوری پس از جلسه «واگذاری ۳۰۰ مگاوات نیروگاه خورشیدی به مددجویان کمیته امداد» در ساختمان کوثر ریاست‌جمهوری، محل برگزاری جلسه را بدون استفاده از خودرو ترک و تا مسیر دفتر کارش پیاده‌روی کرد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۰۹/۲۴ ۱۲:۰۸",
-      "timestamp": 1797336505,
       "categories": [
         "climate_soil"
       ],
@@ -327,34 +299,6 @@
       "timestamp": 1797336000,
       "categories": [
         "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "77d7ad6210f0c52220192bfc9fc685d7",
-      "title": "همکاری معاونت علمی و پیدمکو برای ساخت داخل تجهیزات گلوگاهی صنعت پتروشیمی",
-      "link": "https://www.khabaronline.ir/news/2315099/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D9%85%D8%B9%D8%A7%D9%88%D9%86%D8%AA-%D8%B9%D9%84%D9%85%DB%8C-%D9%88-%D9%BE%DB%8C%D8%AF%D9%85%DA%A9%D9%88-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%D8%A7%D8%AE%D9%84-%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA-%DA%AF%D9%84%D9%88%DA%AF%D8%A7%D9%87%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA",
-      "summary": "ساخت تجهیزات راهبردی صنعت پتروشیمی در داخل کشور و استفاده از ظرفیت شرکت‌های دانش‌بنیان، محور همکاری جدید معاونت علمی ریاست‌جمهوری و پیدمکو است؛ توافقی که بر شناسایی نیازهای فناورانه، اجرای پروژه‌های ساخت بار اول و آزمون صنعتی محصولات داخلی تمرکز دارد.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۰۹/۲۴ ۱۱:۳۲",
-      "timestamp": 1797334361,
-      "categories": [
-        "human_industrial"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "8c79c7cd5aa66b00038238d0f67bb717",
-      "title": "گزارش بازار سرمایه امروز ۲۴ آذر ۱۴۰۵/ بورس ۹۵ هزار واحد رشد کرد",
-      "link": "https://www.khabaronline.ir/live/2314910/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B2%DB%B4-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B1%D8%B4%D8%AF-%DB%B4%DB%B6-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88%D8%A7%D8%AD%D8%AF%DB%8C-%D8%B4%D8%A7%D8%AE%D8%B5",
-      "summary": "بورس تهران در پایان معاملات سه‌شنبه ۲۴ آذرماه با رشد شاخص‌ها و ورود بیش از ۶ همت پول حقیقی به کار خود پایان داد؛ به‌طوری‌که ۸۰ درصد نمادها سبزپوش شدند.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۰۹/۲۴ ۱۱:۲۰",
-      "timestamp": 1797333600,
-      "categories": [
-        "governance"
       ],
       "is_critical": false
     },
@@ -598,20 +542,6 @@
         "human_industrial"
       ],
       "is_critical": false
-    },
-    {
-      "id": "5452d9d08bd997e9367a503cc3fc3082",
-      "title": "هوای پاک بیشتر مناطق ایران را فرا گرفت | یاسوج با شاخص ۵۰۰ در وضعیت خطرناک",
-      "link": "https://www.hamshahrionline.ir/news/1093392/%D9%87%D9%88%D8%A7%DB%8C-%D9%BE%D8%A7%DA%A9-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D9%81%D8%B1%D8%A7-%DA%AF%D8%B1%D9%81%D8%AA-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D8%A8%D8%A7-%D8%B4%D8%A7%D8%AE%D8%B5-%DB%B5%DB%B0%DB%B0-%D8%AF%D8%B1",
-      "summary": "کیفیت هوای کشور در شبانه‌روز گذشته به‌طور محسوسی بهبود یافت و بخش بزرگی از مناطق ایران هوای پاک تا قابل قبول داشتند.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۱۹ ۱۶:۵۷",
-      "timestamp": 1796921839,
-      "categories": [
-        "human_industrial"
-      ],
-      "is_critical": true
     }
   ]
 }
