@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۶ ۱۰:۵۴",
-  "generated_at": 1797504891,
+  "last_updated": "۱۴۰۵/۰۹/۲۶ ۱۳:۰۵",
+  "generated_at": 1797512731,
   "statistics": {
     "total_count": 43,
     "critical_count": 7,
-    "last24h_count": 12,
-    "top_category_24h": "💧 آب و تالاب (5 خبر)",
+    "last24h_count": 11,
+    "top_category_24h": "💧 آب و تالاب (4 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -42,7 +42,7 @@
         "icon": "⚖️",
         "color": "#7c3aed",
         "bg": "#f5f3ff",
-        "count": 9
+        "count": 8
       },
       {
         "id": "human_industrial",
@@ -51,7 +51,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 6
+        "count": 7
       }
     ],
     "source_distribution": [
@@ -72,12 +72,12 @@
       },
       {
         "name": "ایرنا",
-        "count": 5,
+        "count": 4,
         "color": "#1565C0"
       },
       {
         "name": "خبرآنلاین",
-        "count": 1,
+        "count": 2,
         "color": "#006064"
       }
     ]
@@ -125,6 +125,20 @@
     }
   ],
   "news": [
+    {
+      "id": "86f92c8c0ce0d77f5d7f874842f8c20a",
+      "title": "شروع فاز دوم پتروشیمی گلستان پیش از پایان سال/ گلستان، اولین پتروشیمی بورسی مستقر در مناطق آزاد کشور شد",
+      "link": "https://www.khabaronline.ir/news/2315955/%D8%B4%D8%B1%D9%88%D8%B9-%D9%81%D8%A7%D8%B2-%D8%AF%D9%88%D9%85-%D9%BE%D8%AA%D8%B1%D9%88%D8%B4%DB%8C%D9%85%DB%8C-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B3%D8%A7%D9%84-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D9%88%D9%84%DB%8C%D9%86",
+      "summary": "پتروشیمی گلستان در کنار پیگیری تکمیل فاز نخست تولید آمونیاک و اوره، توسعه واحدهای پایین‌دستی و تنوع‌بخشی به سبد محصولات خود را دنبال می‌کند؛ برنامه‌ای که با هدف افزایش ارزش افزوده و تقویت منابع مالی شرکت، تا پایان سال ۱۴۰۵ وارد مراحل اجرایی مقدماتی خواهد شد.",
+      "source": "خبرآنلاین",
+      "source_color": "#006064",
+      "published": "۱۴۰۵/۰۹/۲۶ ۱۱:۰۶",
+      "timestamp": 1797505615,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": false
+    },
     {
       "id": "a2f684787e0f4335c08fd2df5822af0b",
       "title": "سپاه: ۲ نفتکش متخلف در شرق تنگه هرمز دچار انفجار و آتش‌سوزی شدند",
@@ -277,20 +291,6 @@
       "categories": [
         "wetlands_marine",
         "climate_soil"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "1abc79ad68fc1ad430c6832e1db12bfa",
-      "title": "پزشکیان: کشور برای عبور از چالش‌های پیچیده به پژوهش‌های مسئله‌محور نیاز دارد",
-      "link": "https://www.irna.ir/news/86351759/%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D8%B2-%DA%86%D8%A7%D9%84%D8%B4-%D9%87%D8%A7%DB%8C-%D9%BE%DB%8C%DA%86%DB%8C%D8%AF%D9%87-%D8%A8%D9%87-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D9%87%D8%A7%DB%8C-%D9%85%D8%B3%D8%A6%D9%84%D9%87",
-      "summary": "تهران- ایرنا- رئیس‌جمهور با تاکید بر ضرورت تقویت ارتباط میان دانشگاه، صنعت، جامعه و نظام تصمیم‌گیری کشور گفت: ایران برای عبور از چالش‌های پیچیده اقتصادی، اجتماعی، زیست‌محیطی و فناورانه به پژوهش‌های مسئله‌محور، دانش بومی و مشارکت نخبگان به‌ویژه جوانان اندیشمند نیاز دارد.",
-      "source": "ایرنا",
-      "source_color": "#1565C0",
-      "published": "۱۴۰۵/۰۹/۲۵ ۱۱:۳۸",
-      "timestamp": 1797421138,
-      "categories": [
-        "governance"
       ],
       "is_critical": false
     },
