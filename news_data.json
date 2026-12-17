@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۶ ۱۶:۵۷",
-  "generated_at": 1797526629,
+  "last_updated": "۱۴۰۵/۰۹/۲۶ ۱۸:۵۹",
+  "generated_at": 1797533953,
   "statistics": {
-    "total_count": 25,
+    "total_count": 23,
     "critical_count": 5,
-    "last24h_count": 7,
-    "top_category_24h": "💧 آب و تالاب (4 خبر)",
+    "last24h_count": 6,
+    "top_category_24h": "💧 آب و تالاب (3 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 12
+        "count": 11
       },
       {
         "id": "climate_soil",
@@ -42,7 +42,7 @@
         "icon": "🐆",
         "color": "#059669",
         "bg": "#ecfdf5",
-        "count": 4
+        "count": 3
       },
       {
         "id": "governance",
@@ -62,12 +62,12 @@
       },
       {
         "name": "ایرنا",
-        "count": 6,
+        "count": 5,
         "color": "#1565C0"
       },
       {
         "name": "ایسنا",
-        "count": 3,
+        "count": 2,
         "color": "#1a6b3a"
       },
       {
@@ -205,20 +205,6 @@
       "is_critical": false
     },
     {
-      "id": "308d35b3172a4f1fdd41be9b7e045d9c",
-      "title": "پزشکیان: فرهنگ غنی ایرانی باید در عرصه‌های اجتماعی و فرهنگی بازتولید شود",
-      "link": "https://www.isna.ir/news/1405092618077/%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D8%BA%D9%86%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B9%D8%B1%D8%B5%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D9%88-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D8%A8%D8%A7%D8%B2%D8%AA%D9%88%D9%84%DB%8C%D8%AF",
-      "summary": "رئیس‌جمهوری با تاکید بر ضرورت صیانت از میراث تاریخی و تمدنی ایران و پاسداشت سنت‌های نیک گذشتگان، بهره‌گیری از ظرفیت‌های مجموعه جهانی تخت جمشید برای توسعه گردشگری فرهنگی، علمی و آموزشی، خلق ارزش افزوده اقتصادی و تقویت هویت ملی و همبستگی اجتماعی را از جمله مصادیق این ضرورت‌ عنوان کرد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۰۹/۲۶ ۰۸:۳۱",
-      "timestamp": 1797496279,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
       "id": "86d59202962a43b48c0abf0feb3bc276",
       "title": "تهران همچنان صدرنشین آلودگی هوا | هوای یاسوج و گچساران پاک شد",
       "link": "https://www.hamshahrionline.ir/news/1095400/%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%87%D9%85%DA%86%D9%86%D8%A7%D9%86-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7-%D9%87%D9%88%D8%A7%DB%8C-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D9%88-%DA%AF%DA%86%D8%B3%D8%A7%D8%B1%D8%A7%D9%86-%D9%BE%D8%A7%DA%A9-%D8%B4%D8%AF",
@@ -231,20 +217,6 @@
         "human_industrial"
       ],
       "is_critical": true
-    },
-    {
-      "id": "e4b4b907c968f3dfed0fab5683123cc1",
-      "title": "پزشکیان: نباید برخورداران سهم بیشتری از یارانه‌ها ببرند و کم‌درآمدها هزینه تورم را بدهند",
-      "link": "https://www.irna.ir/news/86352031/%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D9%86%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D8%B1%D8%AE%D9%88%D8%B1%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B3%D9%87%D9%85-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1%DB%8C-%D8%A7%D8%B2-%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%D9%87-%D9%87%D8%A7-%D8%A8%D8%A8%D8%B1%D9%86%D8%AF-%D9%88-%DA%A9%D9%85-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF%D9%87%D8%A7",
-      "summary": "تهران- ایرنا- رئیس‌جمهور امروز چهارشنبه ۲۵ آذر ۱۴۰۵ در ادامه برنامه‌های سفر ۲ روزه خود به استان فارس، در دیدار با جمعی از علما، فضلا و روحانیون این استان، با تاکید بر ضرورت اصلاح نظام توزیع یارانه‌ها و منابع کشور به نفع اقشار کم‌درآمد، گفت: نباید افراد برخوردار سهم بیشتری از منابع و یارانه‌ها ببرند، درحالی‌که اقشار کم‌درآمد، هزینه تورم و مشکلات اقتصادی را متحمل شوند.",
-      "source": "ایرنا",
-      "source_color": "#1565C0",
-      "published": "۱۴۰۵/۰۹/۲۵ ۱۵:۵۲",
-      "timestamp": 1797436351,
-      "categories": [
-        "biodiversity"
-      ],
-      "is_critical": false
     },
     {
       "id": "31fc9ccd0bb723c06ba137c6736146f3",
