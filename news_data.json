@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۷ ۰۹:۰۱",
-  "generated_at": 1797584499,
+  "last_updated": "۱۴۰۵/۰۹/۲۷ ۱۰:۵۶",
+  "generated_at": 1797591381,
   "statistics": {
     "total_count": 21,
     "critical_count": 4,
     "last24h_count": 6,
-    "top_category_24h": "💧 آب و تالاب (4 خبر)",
+    "top_category_24h": "💧 آب و تالاب (5 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -62,12 +62,12 @@
       },
       {
         "name": "ایرنا",
-        "count": 4,
+        "count": 3,
         "color": "#1565C0"
       },
       {
         "name": "ایسنا",
-        "count": 1,
+        "count": 2,
         "color": "#1a6b3a"
       },
       {
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "7eb16a2848efe6239cc14447da0f326f",
+      "title": "تقدیر سردار کرمی از مجاهدت‌های رزمندگان لشکر ۲۵ کربلا در حراست از مرزهای آبی جنوب کشور",
+      "link": "https://www.isna.ir/news/1405092718632/%D9%85%D8%A7%D8%B2%D9%86%D8%AF%D8%B1%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4%D8%AA%D8%A7%D8%B2-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%AC%D8%A8%D9%87%D9%87-%D8%AC%D9%86%DA%AF-%D8%AF%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1",
+      "summary": "فرمانده نیروی زمینی سپاه پاسداران انقلاب اسلامی با حضور در ستاد سپاه کربلا و در دیدار با فرمانده این سپاه، از مجاهدت‌های رزمندگان لشکر عملیاتی ۲۵ کربلا در حراست از مرزهای آبی جنوب کشور و همچنین حمایت‌ها و پشتیبانی‌های فرمانده سپاه کربلا و پیشتازی مردم مازندران در پشتیبانی از جبهه جنگ قدردانی کرد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۲۷ ۱۰:۱۸",
+      "timestamp": 1797589103,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "a6dde84e4553960d1dc17907344abe0e",
       "title": "خبر خوش از دریاچه ارومیه | افزایش ۷۹ سانتی‌ متری تراز آب با بارندگی های اخیر",
@@ -287,20 +301,6 @@
       "categories": [
         "biodiversity",
         "governance"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "251cf5a8ca68cac36431c715ec0f53ac",
-      "title": "رئیس مجلس: تعیین تکلیف بانک‌های ناتراز از طریق سازوکار «گزیر» با سرعت انجام شود",
-      "link": "https://www.irna.ir/news/86350366/%D8%B1%D8%A6%DB%8C%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D8%AA%DA%A9%D9%84%DB%8C%D9%81-%D8%A8%D8%A7%D9%86%DA%A9-%D9%87%D8%A7%DB%8C-%D9%86%D8%A7%D8%AA%D8%B1%D8%A7%D8%B2-%D8%A7%D8%B2-%D8%B7%D8%B1%DB%8C%D9%82-%D8%B3%D8%A7%D8%B2%D9%88%DA%A9%D8%A7%D8%B1-%DA%AF%D8%B2%DB%8C%D8%B1",
-      "summary": "تهران-ایرنا-رئیس مجلس شورای اسلامی گفت: سازوکار گزیر می‌تواند در شرایطی که ناترازی‌های بانکی ایجاد شده است، تکلیف موضوع را روشن کند، از این رو یکی از مهم‌ترین قوانینی است که باید در شرایط فعلی با سرعت به سرانجام برسد.",
-      "source": "ایرنا",
-      "source_color": "#1565C0",
-      "published": "۱۴۰۵/۰۹/۲۴ ۰۷:۳۰",
-      "timestamp": 1797319836,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
