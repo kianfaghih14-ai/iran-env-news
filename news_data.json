@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۷ ۲۰:۵۰",
-  "generated_at": 1797627052,
+  "last_updated": "۱۴۰۵/۰۹/۲۷ ۲۲:۴۷",
+  "generated_at": 1797634050,
   "statistics": {
-    "total_count": 26,
+    "total_count": 27,
     "critical_count": 4,
-    "last24h_count": 9,
-    "top_category_24h": "💧 آب و تالاب (8 خبر)",
+    "last24h_count": 10,
+    "top_category_24h": "💧 آب و تالاب (9 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 15
+        "count": 16
       },
       {
         "id": "human_industrial",
@@ -62,7 +62,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 5,
+        "count": 6,
         "color": "#1a6b3a"
       },
       {
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "43ea5988cf992ac66f476bec59275510",
+      "title": "سرلشکر وحیدی: رحلت آیت‌الله خرازی ضایعه‌ای سنگین برای جبهه فرهنگی انقلاب اسلامی است",
+      "link": "https://www.isna.ir/news/1405092818884/%D8%B3%D8%B1%D9%84%D8%B4%DA%A9%D8%B1-%D9%88%D8%AD%DB%8C%D8%AF%DB%8C-%D8%B1%D8%AD%D9%84%D8%AA-%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D8%AE%D8%B1%D8%A7%D8%B2%DB%8C-%D8%B6%D8%A7%DB%8C%D8%B9%D9%87-%D8%A7%DB%8C-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%A8%D9%87%D9%87-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C",
+      "summary": "فرمانده کل سپاه پاسداران انقلاب اسلامی در پی رحلت آیت‌الله حاج سید محسن خرازی با صدور پیامی عنوان کرد: رحلت جانکاه حضرت آیت‌الله حاج سید محسن خرازی، فقیه بصیر و عالم خدمتگزار، ضایعه‌ای سنگین برای حوزه علمیه قم و جبهه فرهنگی انقلاب اسلامی است.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۲۷ ۲۰:۴۹",
+      "timestamp": 1797626992,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "60710ddbad3093fe19152d75d9978227",
       "title": "عضو کمیسیون اقتصادی: سوابق «بورد» نشان‌دهنده توان مدیریتی و تصمیم‌گیری اوست",
