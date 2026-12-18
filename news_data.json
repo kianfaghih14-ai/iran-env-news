@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۷ ۰۷:۱۸",
-  "generated_at": 1797578335,
+  "last_updated": "۱۴۰۵/۰۹/۲۷ ۰۹:۰۱",
+  "generated_at": 1797584499,
   "statistics": {
-    "total_count": 22,
-    "critical_count": 5,
-    "last24h_count": 5,
-    "top_category_24h": "💧 آب و تالاب (3 خبر)",
+    "total_count": 21,
+    "critical_count": 4,
+    "last24h_count": 6,
+    "top_category_24h": "💧 آب و تالاب (4 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 11
+        "count": 10
       },
       {
         "id": "human_industrial",
@@ -33,7 +33,7 @@
         "icon": "🌡️",
         "color": "#d97706",
         "bg": "#fffbeb",
-        "count": 5
+        "count": 4
       },
       {
         "id": "biodiversity",
@@ -62,7 +62,7 @@
       },
       {
         "name": "ایرنا",
-        "count": 5,
+        "count": 4,
         "color": "#1565C0"
       },
       {
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "a6dde84e4553960d1dc17907344abe0e",
+      "title": "خبر خوش از دریاچه ارومیه | افزایش ۷۹ سانتی‌ متری تراز آب با بارندگی های اخیر",
+      "link": "https://www.hamshahrionline.ir/news/1095536/%D8%AE%D8%A8%D8%B1-%D8%AE%D9%88%D8%B4-%D8%A7%D8%B2-%D8%AF%D8%B1%DB%8C%D8%A7%DA%86%D9%87-%D8%A7%D8%B1%D9%88%D9%85%DB%8C%D9%87-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B7%DB%B9-%D8%B3%D8%A7%D9%86%D8%AA%DB%8C-%D9%85%D8%AA%D8%B1%DB%8C-%D8%AA%D8%B1%D8%A7%D8%B2-%D8%A2%D8%A8-%D8%A8%D8%A7-%D8%A8%D8%A7%D8%B1%D9%86%D8%AF%DA%AF%DB%8C",
+      "summary": "بارندگی هفته‌های اخیر در آذربایجان غربی، دریاچه ارومیه را پر آب کرد؛ در حال حاضر تراز دریاچه ارومیه به ۱۲۷۰ متر و ۶۱ سانتی‌متر رسیده است که نسبت به مدت مشابه سال گذشته ۷۹ سانتی‌متر افزایش یافته.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۷ ۰۸:۳۱",
+      "timestamp": 1797582703,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "e610fea1cd39fba7f96246f2e6b769e7",
       "title": "انفجار چهارمین نفتکش متخلف در تنگه هرمز؛ هشدار جدی به شناور های متخلف!",
@@ -291,20 +305,6 @@
       "is_critical": false
     },
     {
-      "id": "f3fdae8e10b9029858889866ab693058",
-      "title": "قالیباف: روند تحقیق و تفحص در مجلس نیازمند اصلاح است",
-      "link": "https://www.irna.ir/news/86350329/%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81-%D8%B1%D9%88%D9%86%D8%AF-%D8%AA%D8%AD%D9%82%DB%8C%D9%82-%D9%88-%D8%AA%D9%81%D8%AD%D8%B5-%D8%AF%D8%B1-%D9%85%D8%AC%D9%84%D8%B3-%D9%86%DB%8C%D8%A7%D8%B2%D9%85%D9%86%D8%AF-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D8%B3%D8%AA",
-      "summary": "تهران-ایرنا-رئیس مجلس شورای اسلامی با تاکید بر اینکه روند تحقیق و تفحص در مجلس نیازمند اصلاح است، گفت: در هر دوره مجلس حدود ۲۰۰ درخواست تحقیق و تفحص ثبت می‌شود، اما پس از طی مراحل قانونی و رسیدن به مرحله رای‌گیری درباره گزارش نهایی، تعداد آنها به اندازه انگشتان یک دست هم نمی‌رسد.",
-      "source": "ایرنا",
-      "source_color": "#1565C0",
-      "published": "۱۴۰۵/۰۹/۲۴ ۰۷:۱۶",
-      "timestamp": 1797319001,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
       "id": "a8a5c4ea365033b8b478cc3f1178ca2c",
       "title": "تمرکز آلودگی هوا در کلانشهرها | یاسوج و گچساران از وضعیت خطرناک خارج شدند",
       "link": "https://www.hamshahrionline.ir/news/1094668/%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7-%D8%AF%D8%B1-%DA%A9%D9%84%D8%A7%D9%86%D8%B4%D9%87%D8%B1%D9%87%D8%A7-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D9%88-%DA%AF%DA%86%D8%B3%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AE%D8%B7%D8%B1%D9%86%D8%A7%DA%A9",
@@ -398,21 +398,6 @@
       "published": "۱۴۰۵/۰۹/۲۲ ۱۰:۱۶",
       "timestamp": 1797156976,
       "categories": [
-        "climate_soil"
-      ],
-      "is_critical": true
-    },
-    {
-      "id": "968ef0e1678d609b1d51f9369496d3db",
-      "title": "آماده‌باش فوری مدیریت بحران در ۶ استان | از جاری شدن سیل تا انسداد مسیرهای برفگیر",
-      "link": "https://www.hamshahrionline.ir/news/1094053/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D9%81%D9%88%D8%B1%DB%8C-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%DB%B6-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D8%AC%D8%A7%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D8%B3%DB%8C%D9%84-%D8%AA%D8%A7-%D8%A7%D9%86%D8%B3%D8%AF%D8%A7%D8%AF",
-      "summary": "سازمان مدیریت بحران کشور به دلیل صدور هشدار نارنجی برای بعضی مناطق در پی تشدید فعالیت سامانه بارشی به حالت آماده‌باش درآمد.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۲ ۰۷:۲۵",
-      "timestamp": 1797146738,
-      "categories": [
-        "wetlands_marine",
         "climate_soil"
       ],
       "is_critical": true
