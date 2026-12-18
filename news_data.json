@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۷ ۰۲:۵۸",
-  "generated_at": 1797562738,
+  "last_updated": "۱۴۰۵/۰۹/۲۷ ۰۵:۰۰",
+  "generated_at": 1797570023,
   "statistics": {
-    "total_count": 23,
+    "total_count": 22,
     "critical_count": 5,
-    "last24h_count": 6,
-    "top_category_24h": "💧 آب و تالاب (4 خبر)",
+    "last24h_count": 5,
+    "top_category_24h": "💧 آب و تالاب (3 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 12
+        "count": 11
       },
       {
         "id": "human_industrial",
@@ -67,7 +67,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 2,
+        "count": 1,
         "color": "#1a6b3a"
       },
       {
@@ -173,20 +173,6 @@
       "timestamp": 1797505615,
       "categories": [
         "human_industrial"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "a2f684787e0f4335c08fd2df5822af0b",
-      "title": "سپاه: ۲ نفتکش متخلف در شرق تنگه هرمز دچار انفجار و آتش‌سوزی شدند",
-      "link": "https://www.isna.ir/news/1405092618170/%D8%B3%D9%BE%D8%A7%D9%87-%DB%B2-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AF%D8%B1-%D8%B4%D8%B1%D9%82-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D8%AF%DA%86%D8%A7%D8%B1-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%88-%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF",
-      "summary": "روابط عمومی نیروی دریایی سپاه پاسداران انقلاب اسلامی: طی ساعات گذشته دو فروند نفتکش متخلف که در ماموریت انتقال نفت خام به روش کشتی‌به‌کشتی (STS) مشارکت داشتند، در محدوده شرقی این آبراه دچار انفجار و آتش‌سوزی شدند.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۰۹/۲۶ ۱۰:۱۸",
-      "timestamp": 1797502692,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
