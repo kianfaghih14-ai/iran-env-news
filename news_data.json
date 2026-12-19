@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۸ ۱۰:۴۶",
-  "generated_at": 1797677162,
+  "last_updated": "۱۴۰۵/۰۹/۲۸ ۱۲:۵۹",
+  "generated_at": 1797685165,
   "statistics": {
-    "total_count": 28,
-    "critical_count": 4,
-    "last24h_count": 12,
-    "top_category_24h": "💧 آب و تالاب (9 خبر)",
+    "total_count": 22,
+    "critical_count": 3,
+    "last24h_count": 9,
+    "top_category_24h": "💧 آب و تالاب (6 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 15
+        "count": 12
       },
       {
         "id": "human_industrial",
@@ -27,15 +27,6 @@
         "count": 6
       },
       {
-        "id": "climate_soil",
-        "label": "تغییر اقلیم، خاک و مخاطرات",
-        "short": "اقلیم و خاک",
-        "icon": "🌡️",
-        "color": "#d97706",
-        "bg": "#fffbeb",
-        "count": 4
-      },
-      {
         "id": "biodiversity",
         "label": "تنوع زیستی و حیات وحش",
         "short": "حیات وحش",
@@ -43,6 +34,15 @@
         "color": "#059669",
         "bg": "#ecfdf5",
         "count": 3
+      },
+      {
+        "id": "climate_soil",
+        "label": "تغییر اقلیم، خاک و مخاطرات",
+        "short": "اقلیم و خاک",
+        "icon": "🌡️",
+        "color": "#d97706",
+        "bg": "#fffbeb",
+        "count": 2
       },
       {
         "id": "governance",
@@ -57,23 +57,23 @@
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 15,
+        "count": 14,
         "color": "#33691e"
       },
       {
         "name": "خبرآنلاین",
-        "count": 5,
+        "count": 3,
         "color": "#006064"
-      },
-      {
-        "name": "ایسنا",
-        "count": 5,
-        "color": "#1a6b3a"
       },
       {
         "name": "ایرنا",
         "count": 3,
         "color": "#1565C0"
+      },
+      {
+        "name": "ایسنا",
+        "count": 2,
+        "color": "#1a6b3a"
       }
     ]
   },
@@ -120,6 +120,35 @@
     }
   ],
   "news": [
+    {
+      "id": "2365087e7bed9586ed877a4d1f681a02",
+      "title": "دختران هم محیط‌بان می‌ شوند؟ | گرایش‌ های جدید محیط‌ زیستی به دانشگاه می ‌آیند",
+      "link": "https://www.hamshahrionline.ir/news/1095617/%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86-%D9%87%D9%85-%D9%85%D8%AD%DB%8C%D8%B7-%D8%A8%D8%A7%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF-%DA%AF%D8%B1%D8%A7%DB%8C%D8%B4-%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%85%D8%AD%DB%8C%D8%B7-%D8%B2%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87",
+      "summary": "دختران علاقه‌مند به طبیعت می‌توانند از سال آینده در رشته‌های کاردانی محیط ‌زیست با گرایش اکوتوریسم و آموزش محیط‌زیست ادامه تحصیل دهند.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۸ ۱۰:۵۰",
+      "timestamp": 1797677425,
+      "categories": [
+        "biodiversity",
+        "governance"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "6f9a9991ffbd70ac47dafabb37bae7da",
+      "title": "حفر ۵۵۰ هزار چاه غیر مجاز در کشور | مسدود سازی سیم ‌کارت و حساب بانکی متخلفان آب | دو استان صدرنشین در چاه‌ غیرمجاز",
+      "link": "https://www.hamshahrionline.ir/news/1095621/%D8%AD%D9%81%D8%B1-%DB%B5%DB%B5%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%DA%86%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1-%D9%85%D8%AC%D8%A7%D8%B2-%D8%AF%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D9%85%D8%B3%D8%AF%D9%88%D8%AF-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B3%DB%8C%D9%85-%DA%A9%D8%A7%D8%B1%D8%AA-%D9%88-%D8%AD%D8%B3%D8%A7%D8%A8",
+      "summary": "بررسی‌ها نشان می‌دهد تعداد چاه‌های غیرمجاز در دوره‌های مختلف آماربرداری روند افزایشی داشته است.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۸ ۱۰:۵۰",
+      "timestamp": 1797677409,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "fd8ef9a0a4388db897647d93cfb768ca",
       "title": "سود سهام عدالت برای برخی از سهامداران واریز نشد/ دلیل عدم واریز سود مشخص شد",
@@ -177,20 +206,6 @@
       "is_critical": false
     },
     {
-      "id": "f8e91ea4dd70c47f8568bd38a5e2d2d3",
-      "title": "بورس سبزپوش شد/ شاخص کل به ۱۰.۶ میلیون واحد رسید",
-      "link": "https://www.khabaronline.ir/news/2316523/%D8%A8%D9%88%D8%B1%D8%B3-%D8%B3%D8%A8%D8%B2%D9%BE%D9%88%D8%B4-%D8%B4%D8%AF-%D8%B4%D8%A7%D8%AE%D8%B5-%DA%A9%D9%84-%D8%A8%D9%87-%DB%B1%DB%B0-%DB%B6-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D8%AD%D8%AF-%D8%B1%D8%B3%DB%8C%D8%AF",
-      "summary": "شاخص کل بورس با افزایش ۲۲۴ هزار و ۶۵۳ واحدی به ارتفاع ۱۰ میلیون و ۶۰۳ هزار و ۱۶۱ واحد رسیده است.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۰۹/۲۸ ۰۷:۲۵",
-      "timestamp": 1797665102,
-      "categories": [
-        "governance"
-      ],
-      "is_critical": false
-    },
-    {
       "id": "43ea5988cf992ac66f476bec59275510",
       "title": "سرلشکر وحیدی: رحلت آیت‌الله خرازی ضایعه‌ای سنگین برای جبهه فرهنگی انقلاب اسلامی است",
       "link": "https://www.isna.ir/news/1405092818884/%D8%B3%D8%B1%D9%84%D8%B4%DA%A9%D8%B1-%D9%88%D8%AD%DB%8C%D8%AF%DB%8C-%D8%B1%D8%AD%D9%84%D8%AA-%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D8%AE%D8%B1%D8%A7%D8%B2%DB%8C-%D8%B6%D8%A7%DB%8C%D8%B9%D9%87-%D8%A7%DB%8C-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%A8%D9%87%D9%87-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C",
@@ -219,20 +234,6 @@
       "is_critical": false
     },
     {
-      "id": "aee0a55ab7a9d905420b06e12a1b79f5",
-      "title": "تجری: مبارزه با فساد بدون اصلاح زمینه‌های بروز، به نتیجه پایدار نمی‌رسد",
-      "link": "https://www.isna.ir/news/1405092718806/%D8%AA%D8%AC%D8%B1%DB%8C-%D9%85%D8%A8%D8%A7%D8%B1%D8%B2%D9%87-%D8%A8%D8%A7-%D9%81%D8%B3%D8%A7%D8%AF-%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%D8%B2%D9%85%DB%8C%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1%D9%88%D8%B2-%D8%A8%D9%87-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1",
-      "summary": "قاضی بازنشسته دیوان عالی کشور با تاکید بر اینکه مبارزه با فساد به ظرافت و تدبیر نیاز دارد، اظهار کرد: مبارزه موثر با فساد زمانی محقق می‌شود که علاوه بر برخورد قاطع با متخلفان، زمینه‌های شکل‌گیری فساد در قوانین، ساختار اداری، نظام نظارتی و فرآیندهای اقتصادی نیز اصلاح شود؛ در غیر این صورت، به نتیجه پایدار منجر نمی‌شود.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۰۹/۲۷ ۱۵:۴۲",
-      "timestamp": 1797608565,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
       "id": "23f640ed2520450e416cb69f66127e5d",
       "title": "قیمت آپارتمان در تهران ۱۰ سال پیش؛ خانه ۵۵ متری در پیروزی فقط ۱۴۳ میلیون تومان!",
       "link": "https://www.khabaronline.ir/news/2316314/%D9%82%DB%8C%D9%85%D8%AA-%D8%A2%D9%BE%D8%A7%D8%B1%D8%AA%D9%85%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%DB%B1%DB%B0-%D8%B3%D8%A7%D9%84-%D9%BE%DB%8C%D8%B4-%D8%AE%D8%A7%D9%86%D9%87-%DB%B5%DB%B5-%D9%85%D8%AA%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%81%D9%82%D8%B7",
@@ -241,48 +242,6 @@
       "source_color": "#006064",
       "published": "۱۴۰۵/۰۹/۲۷ ۱۵:۰۵",
       "timestamp": 1797606343,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "b37d4ad6fbdeab6946667a6b5fc13165",
-      "title": "دعوت شورای هماهنگی از مردم برای پاسداشت شیرخوارگان و کودکان شهید در تجمعات امشب",
-      "link": "https://www.isna.ir/news/1405092718774/%D8%AF%D8%B9%D9%88%D8%AA-%D8%B4%D9%88%D8%B1%D8%A7%DB%8C-%D9%87%D9%85%D8%A7%D9%87%D9%86%DA%AF%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B4%D8%AA-%D8%B4%DB%8C%D8%B1%D8%AE%D9%88%D8%A7%D8%B1%DA%AF%D8%A7%D9%86-%D8%B4%D9%87%DB%8C%D8%AF-%D9%88-%DA%A9%D9%88%D8%AF%DA%A9%D8%A7%D9%86",
-      "summary": "شورای هماهنگی تبلیغات اسلامی از ملت ایران دعوت کرد به پاسداشت شیرخوارگان شهید و کودکان معصوم جنگ تحمیلی؛ امشب در تجمعات شبانه سراسر کشور حضور یابند.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۰۹/۲۷ ۱۴:۲۵",
-      "timestamp": 1797603900,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "e1c325bb5f741c025a427f8b371d8acf",
-      "title": "حداقل حقوق کارکنان دولت در سال ۱۴۰۶ با افزایش ۶۰ درصدی به ۳۰ میلیون تومان می‌رسد",
-      "link": "https://www.khabaronline.ir/news/2316311/%D8%AD%D8%AF%D8%A7%D9%82%D9%84-%D8%AD%D9%82%D9%88%D9%82-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D9%88%D9%84%D8%AA-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%A8%D8%A7-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B6%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%A8%D9%87-%DB%B3%DB%B0",
-      "summary": "افزایش میانگین ۶۰ درصدی حقوق کارکنان در سال ۱۴۰۶ با پیشنهاد رئیس‌جمهور در هیات دولت تصویب شد اما سرنوشت نهایی آن به تصمیم مجلس درباره لایحه بودجه سال آینده بستگی دارد.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۰۹/۲۷ ۱۴:۱۶",
-      "timestamp": 1797603377,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "b017afe5bdf07ab5089de9c70663b517",
-      "title": "فرمانده کل سپاه: مرحوم مرندی کارنامه‌ای درخور تقدیر از خود به یادگار گذاشت",
-      "link": "https://www.isna.ir/news/1405092718766/%D9%81%D8%B1%D9%85%D8%A7%D9%86%D8%AF%D9%87-%DA%A9%D9%84-%D8%B3%D9%BE%D8%A7%D9%87-%D9%85%D8%B1%D8%AD%D9%88%D9%85-%D9%85%D8%B1%D9%86%D8%AF%DB%8C-%DA%A9%D8%A7%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%A7%DB%8C-%D8%AF%D8%B1%D8%AE%D9%88%D8%B1-%D8%AA%D9%82%D8%AF%DB%8C%D8%B1-%D8%A7%D8%B2-%D8%AE%D9%88%D8%AF-%D8%A8%D9%87",
-      "summary": "سرلشکر پاسدار احمد وحیدی، فرمانده کل سپاه پاسداران انقلاب اسلامی در پی رحلت دکتر سیدعلیرضا مرندی، پیامی صادر کرد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۰۹/۲۷ ۱۴:۰۳",
-      "timestamp": 1797602636,
       "categories": [
         "wetlands_marine"
       ],
@@ -455,48 +414,6 @@
       "timestamp": 1797171853,
       "categories": [
         "human_industrial"
-      ],
-      "is_critical": true
-    },
-    {
-      "id": "05a9588a2e062cde9c593c2e6f7968e3",
-      "title": "کوهرنگ بار دیگر سردترین منطقه کشور شناخته شد | افزایش دما نسبت به روز قبل محسوس است",
-      "link": "https://www.hamshahrionline.ir/news/1094116/%DA%A9%D9%88%D9%87%D8%B1%D9%86%DA%AF-%D8%A8%D8%A7%D8%B1-%D8%AF%DB%8C%DA%AF%D8%B1-%D8%B3%D8%B1%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D9%86%D8%B7%D9%82%D9%87-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B4%D9%86%D8%A7%D8%AE%D8%AA%D9%87-%D8%B4%D8%AF-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AF%D9%85%D8%A7-%D9%86%D8%B3%D8%A8%D8%AA",
-      "summary": "در روز یکشنبه ۲۲ آذرماه یک شهر در استان چهارمحال و بختیاری به عنوان سردترین منطقه کشور شناخته شد.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۲ ۱۰:۵۵",
-      "timestamp": 1797159335,
-      "categories": [
-        "climate_soil"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "a97985b3ecc00a3a6ce8d7c5b6b4f4a0",
-      "title": "ثبت گوزن زرد دز با دوربین‌های تله‌ای",
-      "link": "https://www.hamshahrionline.ir/news/1092998/%D8%AB%D8%A8%D8%AA-%DA%AF%D9%88%D8%B2%D9%86-%D8%B2%D8%B1%D8%AF-%D8%AF%D8%B2-%D8%A8%D8%A7-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D8%AA%D9%84%D9%87-%D8%A7%DB%8C",
-      "summary": "پس از سال‌ها رهاسازی گوزن زرد ایرانی در پارک ملی دز، پایش نظام‌مند این گونه با نصب ۱۵دوربین تله‌ای آغاز شده است. نخستین تصاویر این دوربین‌ها حضور یک گوزن ماده بدون تگ را ثبت کرده‌اند؛ گوزنی که به گفته مجریان پروژه، در همین زیستگاه متولد شده و رشد کرده است.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۲ ۱۰:۱۶",
-      "timestamp": 1797156982,
-      "categories": [
-        "biodiversity"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "a8f3078a915619f27285a28175d1348f",
-      "title": "استقرار هوای پاک در چهارگوشه ایران | بازگشت آلودگی به مشهد و تداوم گرد و غبار در یاسوج",
-      "link": "https://www.hamshahrionline.ir/news/1093899/%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D9%87%D9%88%D8%A7%DB%8C-%D9%BE%D8%A7%DA%A9-%D8%AF%D8%B1-%DA%86%D9%87%D8%A7%D8%B1%DA%AF%D9%88%D8%B4%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D8%A8%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%D9%88",
-      "summary": "هوای پاک و قابل قبول در شبانه‌روز گذشته بخش‌های بیشتری از ایران را دربر گرفت، اما گردوغبار در جنوب غرب کشور و آلودگی صنعتی در چند نقطه، شرایط ناسالم و خطرناک ایجاد کرد.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۲ ۱۰:۱۶",
-      "timestamp": 1797156976,
-      "categories": [
-        "climate_soil"
       ],
       "is_critical": true
     },
