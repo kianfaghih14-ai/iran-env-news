@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۸ ۱۲:۵۹",
-  "generated_at": 1797685165,
+  "last_updated": "۱۴۰۵/۰۹/۲۸ ۱۴:۴۶",
+  "generated_at": 1797691605,
   "statistics": {
-    "total_count": 22,
-    "critical_count": 3,
-    "last24h_count": 9,
-    "top_category_24h": "💧 آب و تالاب (6 خبر)",
+    "total_count": 21,
+    "critical_count": 4,
+    "last24h_count": 8,
+    "top_category_24h": "💧 آب و تالاب (4 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 12
+        "count": 10
       },
       {
         "id": "human_industrial",
@@ -24,7 +24,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 6
+        "count": 7
       },
       {
         "id": "biodiversity",
@@ -42,7 +42,7 @@
         "icon": "🌡️",
         "color": "#d97706",
         "bg": "#fffbeb",
-        "count": 2
+        "count": 3
       },
       {
         "id": "governance",
@@ -57,13 +57,8 @@
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 14,
+        "count": 15,
         "color": "#33691e"
-      },
-      {
-        "name": "خبرآنلاین",
-        "count": 3,
-        "color": "#006064"
       },
       {
         "name": "ایرنا",
@@ -71,8 +66,13 @@
         "color": "#1565C0"
       },
       {
-        "name": "ایسنا",
+        "name": "خبرآنلاین",
         "count": 2,
+        "color": "#006064"
+      },
+      {
+        "name": "ایسنا",
+        "count": 1,
         "color": "#1a6b3a"
       }
     ]
@@ -120,6 +120,21 @@
     }
   ],
   "news": [
+    {
+      "id": "fd7de645c0fe070e169732708b3cbee7",
+      "title": "سلماس در صدر شهرهای آلوده | پیش بینی افزایش آلودگی هوا در کلانشهرها",
+      "link": "https://www.hamshahrionline.ir/news/1096015/%D8%B3%D9%84%D9%85%D8%A7%D8%B3-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1%D9%87%D8%A7%DB%8C-%D8%A2%D9%84%D9%88%D8%AF%D9%87-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7-%D8%AF%D8%B1-%DA%A9%D9%84%D8%A7%D9%86%D8%B4%D9%87%D8%B1%D9%87%D8%A7",
+      "summary": "بخش‌های گسترده‌ای از ایران در شبانه‌ روز گذشته هوای پاک تا قابل قبول را تجربه کردند. با این حال چند کانون صنعتی و گردوغبار همچنان در وضعیت ناسالم قرار داشتند و سلماس در استان آذربایجان غربی با ثبت شاخص خطرناک ۳۵۹ آلوده‌ترین شهر ایران شد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۲۸ ۱۳:۰۶",
+      "timestamp": 1797685582,
+      "categories": [
+        "human_industrial",
+        "climate_soil"
+      ],
+      "is_critical": true
+    },
     {
       "id": "2365087e7bed9586ed877a4d1f681a02",
       "title": "دختران هم محیط‌بان می‌ شوند؟ | گرایش‌ های جدید محیط‌ زیستی به دانشگاه می ‌آیند",
@@ -206,20 +221,6 @@
       "is_critical": false
     },
     {
-      "id": "43ea5988cf992ac66f476bec59275510",
-      "title": "سرلشکر وحیدی: رحلت آیت‌الله خرازی ضایعه‌ای سنگین برای جبهه فرهنگی انقلاب اسلامی است",
-      "link": "https://www.isna.ir/news/1405092818884/%D8%B3%D8%B1%D9%84%D8%B4%DA%A9%D8%B1-%D9%88%D8%AD%DB%8C%D8%AF%DB%8C-%D8%B1%D8%AD%D9%84%D8%AA-%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D8%AE%D8%B1%D8%A7%D8%B2%DB%8C-%D8%B6%D8%A7%DB%8C%D8%B9%D9%87-%D8%A7%DB%8C-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%A8%D9%87%D9%87-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C",
-      "summary": "فرمانده کل سپاه پاسداران انقلاب اسلامی در پی رحلت آیت‌الله حاج سید محسن خرازی با صدور پیامی عنوان کرد: رحلت جانکاه حضرت آیت‌الله حاج سید محسن خرازی، فقیه بصیر و عالم خدمتگزار، ضایعه‌ای سنگین برای حوزه علمیه قم و جبهه فرهنگی انقلاب اسلامی است.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۰۹/۲۷ ۲۰:۴۹",
-      "timestamp": 1797626992,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
       "id": "60710ddbad3093fe19152d75d9978227",
       "title": "عضو کمیسیون اقتصادی: سوابق «بورد» نشان‌دهنده توان مدیریتی و تصمیم‌گیری اوست",
       "link": "https://www.irna.ir/news/86350895/%D8%B9%D8%B6%D9%88-%DA%A9%D9%85%DB%8C%D8%B3%DB%8C%D9%88%D9%86-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%B3%D9%88%D8%A7%D8%A8%D9%82-%D8%A8%D9%88%D8%B1%D8%AF-%D9%86%D8%B4%D8%A7%D9%86-%D8%AF%D9%87%D9%86%D8%AF%D9%87-%D8%AA%D9%88%D8%A7%D9%86-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA%DB%8C-%D9%88-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%DA%AF%DB%8C%D8%B1%DB%8C",
@@ -230,20 +231,6 @@
       "timestamp": 1797612000,
       "categories": [
         "human_industrial"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "23f640ed2520450e416cb69f66127e5d",
-      "title": "قیمت آپارتمان در تهران ۱۰ سال پیش؛ خانه ۵۵ متری در پیروزی فقط ۱۴۳ میلیون تومان!",
-      "link": "https://www.khabaronline.ir/news/2316314/%D9%82%DB%8C%D9%85%D8%AA-%D8%A2%D9%BE%D8%A7%D8%B1%D8%AA%D9%85%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%DB%B1%DB%B0-%D8%B3%D8%A7%D9%84-%D9%BE%DB%8C%D8%B4-%D8%AE%D8%A7%D9%86%D9%87-%DB%B5%DB%B5-%D9%85%D8%AA%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%81%D9%82%D8%B7",
-      "summary": "قیمت آپارتمان نوساز در تهران سال ۹۵ از حدود متری سه میلیون تومان شروع می‌شد. در محله‌هایی مثل ولنجک و سعادت‌آباد این عدد به متری ۱۱ تا ۱۲ میلیون تومان می‌رسد",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۰۹/۲۷ ۱۵:۰۵",
-      "timestamp": 1797606343,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
