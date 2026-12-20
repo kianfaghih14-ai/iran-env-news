@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۹ ۱۰:۴۶",
-  "generated_at": 1797763610,
+  "last_updated": "۱۴۰۵/۰۹/۲۹ ۱۳:۰۲",
+  "generated_at": 1797771743,
   "statistics": {
-    "total_count": 24,
-    "critical_count": 4,
-    "last24h_count": 10,
-    "top_category_24h": "💧 آب و تالاب (7 خبر)",
+    "total_count": 23,
+    "critical_count": 3,
+    "last24h_count": 8,
+    "top_category_24h": "💧 آب و تالاب (5 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 13
+        "count": 12
       },
       {
         "id": "human_industrial",
@@ -57,17 +57,17 @@
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 15,
+        "count": 14,
         "color": "#33691e"
       },
       {
         "name": "ایرنا",
-        "count": 4,
+        "count": 5,
         "color": "#1565C0"
       },
       {
         "name": "ایسنا",
-        "count": 3,
+        "count": 2,
         "color": "#1a6b3a"
       },
       {
@@ -121,6 +121,20 @@
   ],
   "news": [
     {
+      "id": "a44f6b934c87dc3a7df93afcad2330ca",
+      "title": "فیلم تجاوز دشمن آمریکایی - صهیونیستی به تاسیسات عسلویه برای نخستین بار منتشر شد",
+      "link": "https://www.irna.ir/news/86355159/%D9%81%DB%8C%D9%84%D9%85-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87-%D8%AA%D8%A7%D8%B3%DB%8C%D8%B3%D8%A7%D8%AA-%D8%B9%D8%B3%D9%84%D9%88%DB%8C%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86",
+      "summary": "تهران- ایرنا- با گذشت ۹ ماه از تجاوز دشمن آمریکایی - صهیونیستی به تاسیسات گازی و پالایشگاهی عسلویه در جریان جنگ تحمیلی چهل روزه، برای نخستین بار فیلم‌های مربوط به آن در صحن علنی مجلس شورای اسلامی به نمایش درآمد.",
+      "source": "ایرنا",
+      "source_color": "#1565C0",
+      "published": "۱۴۰۵/۰۹/۲۹ ۱۱:۰۱",
+      "timestamp": 1797764513,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": false
+    },
+    {
       "id": "495a1cc3ac6622eb456432f7c82ebb50",
       "title": "سرلشکر ایزدی: روحیه و تفکر بسیجی عامل اصلی پیروزی ایران در نبردهای اخیر بود",
       "link": "https://www.isna.ir/news/1405092920072/%D8%B3%D8%B1%D9%84%D8%B4%DA%A9%D8%B1-%D8%A7%DB%8C%D8%B2%D8%AF%DB%8C-%D8%B1%D9%88%D8%AD%DB%8C%D9%87-%D9%88-%D8%AA%D9%81%DA%A9%D8%B1-%D8%A8%D8%B3%DB%8C%D8%AC%DB%8C-%D8%B9%D8%A7%D9%85%D9%84-%D8%A7%D8%B5%D9%84%DB%8C-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%86%D8%A8%D8%B1%D8%AF%D9%87%D8%A7%DB%8C",
@@ -171,20 +185,6 @@
       "source_color": "#006064",
       "published": "۱۴۰۵/۰۹/۲۹ ۰۷:۲۰",
       "timestamp": 1797751200,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "ddb937319a6e61cf9b5776d8d7575de8",
-      "title": "قوامی: درآمدهای نفتی باید به جای هزینه‌های جاری صرف توسعه کشور شود",
-      "link": "https://www.isna.ir/news/1405092919870/%D9%82%D9%88%D8%A7%D9%85%DB%8C-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF%D9%87%D8%A7%DB%8C-%D9%86%D9%81%D8%AA%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%D8%AC%D8%A7%DB%8C-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D8%AC%D8%A7%D8%B1%DB%8C-%D8%B5%D8%B1%D9%81-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%DA%A9%D8%B4%D9%88%D8%B1",
-      "summary": "عضو کمیسیون برنامه و بودجه مجلس با تاکید بر ضرورت تغییر رویکرد در مدیریت منابع نفتی کشور گفت: پس از گذشت چند دهه از ملی شدن صنعت نفت، باید منافع حاصل از این ثروت ملی به مردم برسد و درآمدهای نفتی به جای تامین هزینه‌های جاری دولت، در مسیر سرمایه‌گذاری، اشتغال‌زایی، توسعه اقتصادی و تامین منافع نسل‌های آینده هزینه شود.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۰۹/۲۹ ۰۶:۵۶",
-      "timestamp": 1797749795,
       "categories": [
         "wetlands_marine"
       ],
@@ -433,20 +433,6 @@
         "climate_soil"
       ],
       "is_critical": false
-    },
-    {
-      "id": "b0eb806784728ee1b6822e3141ff767f",
-      "title": "یاسوج کماکان در شرایط خطرناک | اصفهان با ۱۲ شهر ناسالم آلوده ترین استان شد",
-      "link": "https://www.hamshahrionline.ir/news/1094183/%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%DA%A9%D9%85%D8%A7%DA%A9%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%AE%D8%B7%D8%B1%D9%86%D8%A7%DA%A9-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%A8%D8%A7-%DB%B1%DB%B2-%D8%B4%D9%87%D8%B1-%D9%86%D8%A7%D8%B3%D8%A7%D9%84%D9%85-%D8%A2%D9%84%D9%88%D8%AF%D9%87",
-      "summary": "پایداری هوا در شبانه‌ روز گذشته غلظت آلاینده‌ها را در چند استان و مرکز صنعتی افزایش داد و اصفهان با ثبت هوای ناسالم برای همه در ۱۲ شهر، آلوده‌ترین استان کشور شد اما یاسوج بار دیگر در وضعیت خطرناک قرار گرفت.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۲ ۱۴:۲۴",
-      "timestamp": 1797171853,
-      "categories": [
-        "human_industrial"
-      ],
-      "is_critical": true
     },
     {
       "id": "ce936090c37a9c2de1a2510fd9b7d60e",
