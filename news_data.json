@@ -1,9 +1,9 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۹ ۱۴:۵۸",
-  "generated_at": 1797778720,
+  "last_updated": "۱۴۰۵/۰۹/۲۹ ۱۷:۰۶",
+  "generated_at": 1797786373,
   "statistics": {
-    "total_count": 26,
+    "total_count": 25,
     "critical_count": 4,
     "last24h_count": 10,
     "top_category_24h": "💧 آب و تالاب (7 خبر)",
@@ -24,7 +24,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 7
+        "count": 6
       },
       {
         "id": "climate_soil",
@@ -62,7 +62,7 @@
       },
       {
         "name": "ایرنا",
-        "count": 6,
+        "count": 5,
         "color": "#1565C0"
       },
       {
@@ -303,20 +303,6 @@
       "timestamp": 1797677409,
       "categories": [
         "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "fbece87ed4421ad069e7cf1067e9577d",
-      "title": "حمایت فراکسیون نظارت بر صنعت نفت مجلس از حمید بورد",
-      "link": "https://www.irna.ir/news/86354064/%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D9%81%D8%B1%D8%A7%DA%A9%D8%B3%DB%8C%D9%88%D9%86-%D9%86%D8%B8%D8%A7%D8%B1%D8%AA-%D8%A8%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D8%B2-%D8%AD%D9%85%DB%8C%D8%AF-%D8%A8%D9%88%D8%B1%D8%AF",
-      "summary": "تهران - ایرنا - رئیس فراکسیون نظارت بر صنعت نفت، گاز و پتروشیمی مجلس شورای اسلامی گفت: بورد با برخورداری از تجربه مدیریتی و شناخت میدانی در حوزه‌های مختلف این صنعت، ظرفیت ارزشمندی برای حل چالش‌های موجود محسوب می‌شود.",
-      "source": "ایرنا",
-      "source_color": "#1565C0",
-      "published": "۱۴۰۵/۰۹/۲۸ ۰۹:۵۶",
-      "timestamp": 1797674180,
-      "categories": [
-        "human_industrial"
       ],
       "is_critical": false
     },
