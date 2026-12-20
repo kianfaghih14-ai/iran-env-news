@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۲۹ ۱۸:۵۹",
-  "generated_at": 1797793184,
+  "last_updated": "۱۴۰۵/۰۹/۲۹ ۲۱:۰۵",
+  "generated_at": 1797800710,
   "statistics": {
     "total_count": 25,
     "critical_count": 4,
-    "last24h_count": 10,
-    "top_category_24h": "💧 آب و تالاب (6 خبر)",
+    "last24h_count": 9,
+    "top_category_24h": "💧 آب و تالاب (5 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -67,13 +67,8 @@
       },
       {
         "name": "ایسنا",
-        "count": 3,
+        "count": 4,
         "color": "#1a6b3a"
-      },
-      {
-        "name": "خبرآنلاین",
-        "count": 1,
-        "color": "#006064"
       }
     ]
   },
@@ -120,6 +115,20 @@
     }
   ],
   "news": [
+    {
+      "id": "49d26ff3aa9a39e067559b47c138edbf",
+      "title": "کنایه سخنگوی سپاه به حضور ناو هواپیمابر آمریکا در دریای عرب",
+      "link": "https://www.isna.ir/news/1405092920486/%DA%A9%D9%86%D8%A7%DB%8C%D9%87-%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87-%D8%A8%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D9%86%D8%A7%D9%88-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7%D8%A8%D8%B1-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C-%D8%B9%D8%B1%D8%A8",
+      "summary": "سخنگوی سپاه پاسداران در واکنش به انتشار تصویری از ناو هواپیمابر «جورج اچ. دبلیو. بوش» در دریای عرب توسط سنتکام عنوان کرد: ناو جفری اپستین در میانه دریای عرب به دنبال یک جزیره جدید می‌گردد!",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۲۹ ۲۰:۰۶",
+      "timestamp": 1797797189,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "9d5ec4c9888180a5bf77a1b978606111",
       "title": "انفجار ۲ نفتکش متخلف در تنگه هرمز/ نیروی دریایی سپاه: هشدارهای دریایی تشریفاتی نیستند",
@@ -229,20 +238,6 @@
       "timestamp": 1797752232,
       "categories": [
         "climate_soil"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "a15eeb81b804aa1761b2133f29a515df",
-      "title": "آخرین تغییرات در لایحه بودجه ۱۴۰۶/ حداقل حقوق کارمندان به ۳۳.۶ میلیون تومان می‌رسد",
-      "link": "https://www.khabaronline.ir/news/2316942/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D8%AF%D8%B1-%D9%84%D8%A7%DB%8C%D8%AD%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%AD%D8%AF%D8%A7%D9%82%D9%84-%D8%AD%D9%82%D9%88%D9%82-%DA%A9%D8%A7%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D8%A8%D9%87-%DB%B3%DB%B3-%DB%B6",
-      "summary": "بر اساس آخرین تغییرات در لایحه بودجه ۱۴۰۶ حداقل حقوق کارکنان در بودجه ۱۴۰۶ به ۳۳.۶ میلیون تومان می‌رسد.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۰۹/۲۹ ۰۷:۲۰",
-      "timestamp": 1797751200,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
