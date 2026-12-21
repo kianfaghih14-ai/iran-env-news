@@ -1,11 +1,11 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۳۰ ۱۵:۰۳",
-  "generated_at": 1797865406,
+  "last_updated": "۱۴۰۵/۰۹/۳۰ ۱۶:۵۹",
+  "generated_at": 1797872393,
   "statistics": {
-    "total_count": 29,
-    "critical_count": 3,
-    "last24h_count": 13,
+    "total_count": 32,
+    "critical_count": 4,
+    "last24h_count": 16,
     "top_category_24h": "💧 آب و تالاب (8 خبر)",
     "category_distribution": [
       {
@@ -24,6 +24,15 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
+        "count": 8
+      },
+      {
+        "id": "governance",
+        "label": "حکمرانی، حقوقی و محیط‌بانی",
+        "short": "حکمرانی",
+        "icon": "⚖️",
+        "color": "#7c3aed",
+        "bg": "#f5f3ff",
         "count": 6
       },
       {
@@ -33,15 +42,6 @@
         "icon": "🌡️",
         "color": "#d97706",
         "bg": "#fffbeb",
-        "count": 5
-      },
-      {
-        "id": "governance",
-        "label": "حکمرانی، حقوقی و محیط‌بانی",
-        "short": "حکمرانی",
-        "icon": "⚖️",
-        "color": "#7c3aed",
-        "bg": "#f5f3ff",
         "count": 5
       },
       {
@@ -57,12 +57,12 @@
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 13,
+        "count": 15,
         "color": "#33691e"
       },
       {
         "name": "ایرنا",
-        "count": 6,
+        "count": 7,
         "color": "#1565C0"
       },
       {
@@ -120,6 +120,48 @@
     }
   ],
   "news": [
+    {
+      "id": "d3c247423d2c84b67225c498060a82c5",
+      "title": "آسمان کلانشهرها خاکستری شد | ریگان کرمان در شرایط خطرناک",
+      "link": "https://www.hamshahrionline.ir/news/1096820/%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%DA%A9%D9%84%D8%A7%D9%86%D8%B4%D9%87%D8%B1%D9%87%D8%A7-%D8%AE%D8%A7%DA%A9%D8%B3%D8%AA%D8%B1%DB%8C-%D8%B4%D8%AF-%D8%B1%DB%8C%DA%AF%D8%A7%D9%86-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%AE%D8%B7%D8%B1%D9%86%D8%A7%DA%A9",
+      "summary": "همانطور که پیش‌بینی می‌شد، با خروج سامانه بارشی از کشور کیفیت هوا در بسیاری از مناطق کاهش یافت و آلودگی در کلانشهرها، مراکز جمعیتی و مناطق صنعتی افزایش پیدا کرد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۳۰ ۱۶:۲۶",
+      "timestamp": 1797870372,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": true
+    },
+    {
+      "id": "ad6f994b68c63daf2da27cd95a5bddc5",
+      "title": "سهم یلدا در حفاظت از طبیعت",
+      "link": "https://www.hamshahrionline.ir/news/1096825/%D8%B3%D9%87%D9%85-%DB%8C%D9%84%D8%AF%D8%A7-%D8%AF%D8%B1-%D8%AD%D9%81%D8%A7%D8%B8%D8%AA-%D8%A7%D8%B2-%D8%B7%D8%A8%DB%8C%D8%B9%D8%AA",
+      "summary": "شب یلدا فرصتی برای بازنگری در الگوی مصرف و توجه بیشتر به مسئولیت‌های محیط‌ زیستی است. انتخاب‌های آگاهانه در خرید، مصرف آب و انرژی و مدیریت پسماند می‌تواند به برگزاری آیینی سنتی با کمترین آسیب به طبیعت کمک کند.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۰۹/۳۰ ۱۶:۲۶",
+      "timestamp": 1797870362,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "a250db8a0197460c3f1fd32d5cfbdca9",
+      "title": "سوالات از وزیران نیرو و جهادکشاورزی در کمیسیون کشاورزی بررسی شد",
+      "link": "https://www.irna.ir/news/86356320/%D8%B3%D9%88%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D8%B2-%D9%88%D8%B2%DB%8C%D8%B1%D8%A7%D9%86-%D9%86%DB%8C%D8%B1%D9%88-%D9%88-%D8%AC%D9%87%D8%A7%D8%AF%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C-%D8%AF%D8%B1-%DA%A9%D9%85%DB%8C%D8%B3%DB%8C%D9%88%D9%86-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C",
+      "summary": "تهران - ایرنا - نایب رئیس کمیسیون کشاورزی، آب، منابع طبیعی و محیط زیست مجلس شورای اسلامی از بررسی سوالات نمایندگان از وزیران نیرو و جهاد کشاورزی در این کمیسیون خبر داد.",
+      "source": "ایرنا",
+      "source_color": "#1565C0",
+      "published": "۱۴۰۵/۰۹/۳۰ ۱۵:۲۴",
+      "timestamp": 1797866650,
+      "categories": [
+        "governance"
+      ],
+      "is_critical": false
+    },
     {
       "id": "14e4b959efb7d58be4d2cd16b88a87c6",
       "title": "آخرین تحولات خلیج فارس و عراق در کمیسیون امنیت ملی مجلس بررسی شد",
