@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۳۰ ۰۱:۴۱",
-  "generated_at": 1797817296,
+  "last_updated": "۱۴۰۵/۰۹/۳۰ ۰۳:۰۳",
+  "generated_at": 1797822227,
   "statistics": {
-    "total_count": 25,
+    "total_count": 24,
     "critical_count": 4,
-    "last24h_count": 9,
-    "top_category_24h": "💧 آب و تالاب (5 خبر)",
+    "last24h_count": 8,
+    "top_category_24h": "💧 آب و تالاب (4 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 13
+        "count": 12
       },
       {
         "id": "human_industrial",
@@ -67,7 +67,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 4,
+        "count": 3,
         "color": "#1a6b3a"
       }
     ]
@@ -210,20 +210,6 @@
       "timestamp": 1797764513,
       "categories": [
         "human_industrial"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "495a1cc3ac6622eb456432f7c82ebb50",
-      "title": "سرلشکر ایزدی: روحیه و تفکر بسیجی عامل اصلی پیروزی ایران در نبردهای اخیر بود",
-      "link": "https://www.isna.ir/news/1405092920072/%D8%B3%D8%B1%D9%84%D8%B4%DA%A9%D8%B1-%D8%A7%DB%8C%D8%B2%D8%AF%DB%8C-%D8%B1%D9%88%D8%AD%DB%8C%D9%87-%D9%88-%D8%AA%D9%81%DA%A9%D8%B1-%D8%A8%D8%B3%DB%8C%D8%AC%DB%8C-%D8%B9%D8%A7%D9%85%D9%84-%D8%A7%D8%B5%D9%84%DB%8C-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%86%D8%A8%D8%B1%D8%AF%D9%87%D8%A7%DB%8C",
-      "summary": "جانشین فرمانده کل سپاه پاسداران انقلاب اسلامی با تاکید بر اینکه تقابل جمهوری اسلامی ایران با جبهه استکبار، تقابل اراده‌ها و تفکرهاست، گفت: آنچه دشمن را در معادلات منطقه‌ای با شکست مواجه کرد، صرفاً توان موشکی و پهپادی نبود، بلکه اراده، ایمان و روحیه بسیجی رزمندگان بود.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۰۹/۲۹ ۰۹:۱۵",
-      "timestamp": 1797758154,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
