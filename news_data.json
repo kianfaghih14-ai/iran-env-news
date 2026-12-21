@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۰۹/۳۰ ۱۳:۱۸",
-  "generated_at": 1797859095,
+  "last_updated": "۱۴۰۵/۰۹/۳۰ ۱۵:۰۳",
+  "generated_at": 1797865406,
   "statistics": {
-    "total_count": 26,
-    "critical_count": 4,
-    "last24h_count": 10,
-    "top_category_24h": "💧 آب و تالاب (5 خبر)",
+    "total_count": 29,
+    "critical_count": 3,
+    "last24h_count": 13,
+    "top_category_24h": "💧 آب و تالاب (8 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 12
+        "count": 15
       },
       {
         "id": "human_industrial",
@@ -24,7 +24,16 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 7
+        "count": 6
+      },
+      {
+        "id": "climate_soil",
+        "label": "تغییر اقلیم، خاک و مخاطرات",
+        "short": "اقلیم و خاک",
+        "icon": "🌡️",
+        "color": "#d97706",
+        "bg": "#fffbeb",
+        "count": 5
       },
       {
         "id": "governance",
@@ -34,15 +43,6 @@
         "color": "#7c3aed",
         "bg": "#f5f3ff",
         "count": 5
-      },
-      {
-        "id": "climate_soil",
-        "label": "تغییر اقلیم، خاک و مخاطرات",
-        "short": "اقلیم و خاک",
-        "icon": "🌡️",
-        "color": "#d97706",
-        "bg": "#fffbeb",
-        "count": 4
       },
       {
         "id": "biodiversity",
@@ -57,22 +57,22 @@
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 14,
+        "count": 13,
         "color": "#33691e"
       },
       {
         "name": "ایرنا",
-        "count": 5,
+        "count": 6,
         "color": "#1565C0"
       },
       {
         "name": "خبرآنلاین",
-        "count": 4,
+        "count": 6,
         "color": "#006064"
       },
       {
         "name": "ایسنا",
-        "count": 3,
+        "count": 4,
         "color": "#1a6b3a"
       }
     ]
@@ -120,6 +120,62 @@
     }
   ],
   "news": [
+    {
+      "id": "14e4b959efb7d58be4d2cd16b88a87c6",
+      "title": "آخرین تحولات خلیج فارس و عراق در کمیسیون امنیت ملی مجلس بررسی شد",
+      "link": "https://www.irna.ir/news/86356297/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%AE%D9%84%DB%8C%D8%AC-%D9%81%D8%A7%D8%B1%D8%B3-%D9%88-%D8%B9%D8%B1%D8%A7%D9%82-%D8%AF%D8%B1-%DA%A9%D9%85%DB%8C%D8%B3%DB%8C%D9%88%D9%86-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D9%85%D9%84%DB%8C-%D9%85%D8%AC%D9%84%D8%B3-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C",
+      "summary": "تهران - ایرنا- سخنگوی کمیسیون امنیت ملی و سیاست خارجی مجلس شورای اسلامی از بررسی مناسبات دوجانبه تهران و دهلی‌نو، جایگاه ایران در بریکس و آخرین تحولات منطقه و عراق با حضور مسئولان مربوطه در این کمیسیون خبر داد.",
+      "source": "ایرنا",
+      "source_color": "#1565C0",
+      "published": "۱۴۰۵/۰۹/۳۰ ۱۴:۴۹",
+      "timestamp": 1797864598,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "363cd7b01094e599ab946d9c4c6fa5c4",
+      "title": "مدیرعامل مانا انرژی: توسعه بازار برق سبز زمینه‌ساز افزایش سرمایه‌گذاری در انرژی‌های تجدیدپذیر است",
+      "link": "https://www.khabaronline.ir/news/2317669/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%A7%D9%86%D8%A7-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A8%D8%B1%D9%82-%D8%B3%D8%A8%D8%B2-%D8%B2%D9%85%DB%8C%D9%86%D9%87-%D8%B3%D8%A7%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C",
+      "summary": "هدف‌گذاری برای احداث ۱۰ هزار مگاوات نیروگاه خورشیدی طی سه سال آینده، برنامه‌ای است که مانا انرژی پس از عبور از ظرفیت یک گیگاواتی دنبال می‌کند.",
+      "source": "خبرآنلاین",
+      "source_color": "#006064",
+      "published": "۱۴۰۵/۰۹/۳۰ ۱۴:۱۴",
+      "timestamp": 1797862468,
+      "categories": [
+        "climate_soil"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "85b52a149c6a8144d0cf4dd8929a865f",
+      "title": "ویدیو/ بادامچیان: طرفداران اعدام «ظریف» اقلیت بی‌اثرند",
+      "link": "https://www.isna.ir/news/1405093020916/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%A8%D8%A7%D8%AF%D8%A7%D9%85%DA%86%DB%8C%D8%A7%D9%86-%D8%B7%D8%B1%D9%81%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B9%D8%AF%D8%A7%D9%85-%D8%B8%D8%B1%DB%8C%D9%81-%D8%A7%D9%82%D9%84%DB%8C%D8%AA-%D8%A8%DB%8C-%D8%A7%D8%AB%D8%B1%D9%86%D8%AF",
+      "summary": "اسدالله بادامچیان، رئیس شورای مرکزی حزب موتلفه درباره افرادی که شعارهایی برای اعدام برخی مسئولان پیشین همچون محمدجواد ظریف مطرح می‌کنند، گفت: مگر کسانی که می‌گویند ظریف را باید اعدام کرد چند نفرند؟ این که نظر نظام و گستره ملت و ارزش‌گرایان نیست. متقابلاً هم برخی می‌گویند اصولگرایان پدر کشور را درآوردند و باید از کشور اخراجشان کرد اما هردوی این طیف‌ها، اقلیتی بی‌اثرند.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۰۹/۳۰ ۱۴:۰۰",
+      "timestamp": 1797861600,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "4db082011a78f4c6f5b438706d3dc3ff",
+      "title": "ریزش قیمت خودرو اوج گرفت؛ سمند ۷۰ میلیون تومان ارزان شد و ۳ میلیارد و ۲۱۰ میلیون تومان فروش رفت/ قیمت خودرو امروز ۳۰ آذرماه ۱۴۰۵ + جدول",
+      "link": "https://www.khabaronline.ir/news/2317303/%D8%B1%DB%8C%D8%B2%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%A7%D9%88%D8%AC-%DA%AF%D8%B1%D9%81%D8%AA-%D8%B3%D9%85%D9%86%D8%AF-%DB%B7%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%A7%D8%B1%D8%B2%D8%A7%D9%86-%D8%B4%D8%AF-%D9%88-%DB%B3-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF",
+      "summary": "ریزش قیمت خودرو اوج گرفت؛ به طوری که قیمت سورن پلاس دوگانه‌سوز کپسول بزرگ نسبت به روز گذشته ۷۰ میلیون تومان ارزان شد و سه میلیارد و ۲۱۰ میلیون تومان بفروش می‌رسد.",
+      "source": "خبرآنلاین",
+      "source_color": "#006064",
+      "published": "۱۴۰۵/۰۹/۳۰ ۱۳:۳۱",
+      "timestamp": 1797859860,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "f585db53fb536166ca03508aacbdee57",
       "title": "سخنگوی سپاه: به‌زودی محاصره دریایی دشمنان را می‌شکنیم/ هیچ نگرانی بابت ذخایر موشکی ندریم",
@@ -460,20 +516,6 @@
         "governance"
       ],
       "is_critical": false
-    },
-    {
-      "id": "a8a5c4ea365033b8b478cc3f1178ca2c",
-      "title": "تمرکز آلودگی هوا در کلانشهرها | یاسوج و گچساران از وضعیت خطرناک خارج شدند",
-      "link": "https://www.hamshahrionline.ir/news/1094668/%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7-%D8%AF%D8%B1-%DA%A9%D9%84%D8%A7%D9%86%D8%B4%D9%87%D8%B1%D9%87%D8%A7-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D9%88-%DA%AF%DA%86%D8%B3%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AE%D8%B7%D8%B1%D9%86%D8%A7%DA%A9",
-      "summary": "پایداری هوا در شبانه‌روز گذشته غلظت آلاینده‌ها را در چند استان و مرکز صنعتی افزایش داد و اصفهان با ثبت ۱۷ شهر ناسالم برای همه گروه‌های سنی، آلوده‌ترین استان کشور شد.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۳ ۱۸:۵۹",
-      "timestamp": 1797274768,
-      "categories": [
-        "human_industrial"
-      ],
-      "is_critical": true
     },
     {
       "id": "ce936090c37a9c2de1a2510fd9b7d60e",
