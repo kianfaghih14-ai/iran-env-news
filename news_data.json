@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۱ ۰۹:۰۱",
-  "generated_at": 1797930106,
+  "last_updated": "۱۴۰۵/۱۰/۰۱ ۱۰:۵۹",
+  "generated_at": 1797937141,
   "statistics": {
-    "total_count": 30,
+    "total_count": 28,
     "critical_count": 5,
-    "last24h_count": 12,
-    "top_category_24h": "💧 آب و تالاب (8 خبر)",
+    "last24h_count": 11,
+    "top_category_24h": "💧 آب و تالاب (7 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 15
+        "count": 14
       },
       {
         "id": "human_industrial",
@@ -42,7 +42,7 @@
         "icon": "⚖️",
         "color": "#7c3aed",
         "bg": "#f5f3ff",
-        "count": 5
+        "count": 4
       },
       {
         "id": "biodiversity",
@@ -51,13 +51,13 @@
         "icon": "🐆",
         "color": "#059669",
         "bg": "#ecfdf5",
-        "count": 3
+        "count": 2
       }
     ],
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 15,
+        "count": 14,
         "color": "#33691e"
       },
       {
@@ -67,7 +67,7 @@
       },
       {
         "name": "خبرآنلاین",
-        "count": 5,
+        "count": 4,
         "color": "#006064"
       },
       {
@@ -270,20 +270,6 @@
       "source_color": "#1a6b3a",
       "published": "۱۴۰۵/۰۹/۳۰ ۱۲:۵۳",
       "timestamp": 1797857624,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "9df6e9ae8fb9bc76a65bfe3ef4fda9ce",
-      "title": "جدیدترین وضعیت سدهای کشور/ ۵۲ درصد مخازن سدها خالی است",
-      "link": "https://www.khabaronline.ir/news/2317541/%D8%AC%D8%AF%DB%8C%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%B3%D8%AF%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%DB%B5%DB%B2-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%85%D8%AE%D8%A7%D8%B2%D9%86-%D8%B3%D8%AF%D9%87%D8%A7-%D8%AE%D8%A7%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA",
-      "summary": "آخرین آمارها نشان می‌دهد ۵۲ درصد ظرفیت مخازن سدهای کشور خالی است و به نسبت سال گذشته ورود آب به سدها ۱۲۵ درصد افزایش یافته است.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۰۹/۳۰ ۱۲:۰۰",
-      "timestamp": 1797854400,
       "categories": [
         "wetlands_marine"
       ],
@@ -514,21 +500,6 @@
       "timestamp": 1797332153,
       "categories": [
         "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "59a5cacd982495535dc8353639263bad",
-      "title": "تلخ و شیرین طبیعت در قاب دوربین | مستند ساز برگزیده : زاگرس زودتر از تصور می‌میرد",
-      "link": "https://www.hamshahrionline.ir/news/1094599/%D8%AA%D9%84%D8%AE-%D9%88-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86-%D8%B7%D8%A8%DB%8C%D8%B9%D8%AA-%D8%AF%D8%B1-%D9%82%D8%A7%D8%A8-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%B3%D8%A7%D8%B2-%D8%A8%D8%B1%DA%AF%D8%B2%DB%8C%D8%AF%D9%87-%D8%B2%D8%A7%DA%AF%D8%B1%D8%B3-%D8%B2%D9%88%D8%AF%D8%AA%D8%B1",
-      "summary": "مستند ساز برگزیده و دارنده نشان درجه یک هنری کشور با اشاره به چالش‌های مستندسازی حیات وحش در ایران از تخریب جنگل ‌ها و تهدید گونه‌ های جانوری در کشور انتقاد کرد.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۴ ۱۰:۵۵",
-      "timestamp": 1797332132,
-      "categories": [
-        "biodiversity",
-        "governance"
       ],
       "is_critical": false
     },
