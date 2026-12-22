@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۱ ۰۳:۰۲",
-  "generated_at": 1797908558,
+  "last_updated": "۱۴۰۵/۱۰/۰۱ ۰۵:۰۲",
+  "generated_at": 1797915745,
   "statistics": {
-    "total_count": 31,
+    "total_count": 30,
     "critical_count": 5,
-    "last24h_count": 14,
-    "top_category_24h": "💧 آب و تالاب (9 خبر)",
+    "last24h_count": 13,
+    "top_category_24h": "💧 آب و تالاب (8 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 16
+        "count": 15
       },
       {
         "id": "human_industrial",
@@ -67,7 +67,7 @@
       },
       {
         "name": "خبرآنلاین",
-        "count": 6,
+        "count": 5,
         "color": "#006064"
       },
       {
@@ -284,20 +284,6 @@
       "source_color": "#006064",
       "published": "۱۴۰۵/۰۹/۳۰ ۱۰:۳۰",
       "timestamp": 1797849000,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "0969355211b7554c046af0619d5d223e",
-      "title": "تصمیم جدید دولت برای بازنشستگان/ حقوق بازنشستگان دولت در سال ۱۴۰۶ به ۳۰ میلیون تومان می‌رسد",
-      "link": "https://www.khabaronline.ir/news/2317420/%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D9%88%D9%84%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86-%D8%AD%D9%82%D9%88%D9%82-%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86-%D8%AF%D9%88%D9%84%D8%AA-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84",
-      "summary": "در چارچوب لایحه بودجه ۱۴۰۶، افزایش متوسط ۶۰ درصدی حقوق بازنشستگان پیش‌بینی شده است.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۰۹/۳۰ ۰۸:۱۹",
-      "timestamp": 1797841140,
       "categories": [
         "wetlands_marine"
       ],
