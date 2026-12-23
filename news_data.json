@@ -1,11 +1,11 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۲ ۰۷:۲۲",
-  "generated_at": 1798010572,
+  "last_updated": "۱۴۰۵/۱۰/۰۲ ۰۹:۰۲",
+  "generated_at": 1798016521,
   "statistics": {
-    "total_count": 33,
+    "total_count": 34,
     "critical_count": 5,
-    "last24h_count": 14,
+    "last24h_count": 16,
     "top_category_24h": "💧 آب و تالاب (9 خبر)",
     "category_distribution": [
       {
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 16
+        "count": 15
       },
       {
         "id": "human_industrial",
@@ -33,7 +33,7 @@
         "icon": "⚖️",
         "color": "#7c3aed",
         "bg": "#f5f3ff",
-        "count": 6
+        "count": 7
       },
       {
         "id": "climate_soil",
@@ -42,7 +42,7 @@
         "icon": "🌡️",
         "color": "#d97706",
         "bg": "#fffbeb",
-        "count": 5
+        "count": 6
       },
       {
         "id": "biodiversity",
@@ -61,14 +61,14 @@
         "color": "#33691e"
       },
       {
+        "name": "ایرنا",
+        "count": 8,
+        "color": "#1565C0"
+      },
+      {
         "name": "ایسنا",
         "count": 8,
         "color": "#1a6b3a"
-      },
-      {
-        "name": "ایرنا",
-        "count": 7,
-        "color": "#1565C0"
       },
       {
         "name": "خبرآنلاین",
@@ -120,6 +120,48 @@
     }
   ],
   "news": [
+    {
+      "id": "5b1e0592834ec0437aa606537da873d4",
+      "title": "پیام تبریک رئیس سازمان حفاظت محیط‌زیست به مناسبت ولادت حضرت علی(ع) و روز پدر",
+      "link": "https://www.irna.ir/news/86357298/%D9%BE%DB%8C%D8%A7%D9%85-%D8%AA%D8%A8%D8%B1%DB%8C%DA%A9-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%AD%D9%81%D8%A7%D8%B8%D8%AA-%D9%85%D8%AD%DB%8C%D8%B7-%D8%B2%DB%8C%D8%B3%D8%AA-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D9%88%D9%84%D8%A7%D8%AF%D8%AA-%D8%B9%D9%84%DB%8C-%D8%B9",
+      "summary": "تهران - ایرنا - معاون رئیس‌جمهور و رئیس سازمان حفاظت محیط‌زیست در پیامی فرارسیدن سالروز ولادت باسعادت حضرت علی(ع) و روز پدر و مرد را تبریک گفت.",
+      "source": "ایرنا",
+      "source_color": "#1565C0",
+      "published": "۱۴۰۵/۱۰/۰۲ ۰۷:۴۰",
+      "timestamp": 1798011638,
+      "categories": [
+        "governance"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "fea1dad2f9494878e0907ab28804c94e",
+      "title": "آیت‌الله دری نجف‌آبادی: مبارزه با فساد و حمایت از محرومان از اصول اساسی حکومت علوی است",
+      "link": "https://www.isna.ir/news/1405100200557/%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D8%AF%D8%B1%DB%8C-%D9%86%D8%AC%D9%81-%D8%A2%D8%A8%D8%A7%D8%AF%DB%8C-%D9%85%D8%A8%D8%A7%D8%B1%D8%B2%D9%87-%D8%A8%D8%A7-%D9%81%D8%B3%D8%A7%D8%AF-%D9%88-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D9%85%D8%AD%D8%B1%D9%88%D9%85%D8%A7%D9%86-%D8%A7%D8%B2",
+      "summary": "نماینده ولی‌فقیه در استان مرکزی با تاکید بر ضرورت الگوگیری از سیره امیرالمومنین(ع)، گفت: برخورد قاطع با مفسدان، صیانت از بیت‌المال و حمایت از مظلومان و محرومان، از مهم‌ترین شاخصه‌های مدیریت علوی است.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۲ ۰۷:۳۰",
+      "timestamp": 1798011012,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "2c0dea33cb99083aa6b02857900b4453",
+      "title": "تفاهم‌نامه ۳ هزار مگاواتی توسعه برق خورشیدی؛ ظرفیت مانا انرژی برای کاهش ناترازی برق",
+      "link": "https://www.khabaronline.ir/news/2318162/%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%86%D8%A7%D9%85%D9%87-%DB%B3-%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%DA%AF%D8%A7%D9%88%D8%A7%D8%AA%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%A8%D8%B1%D9%82-%D8%AE%D9%88%D8%B1%D8%B4%DB%8C%D8%AF%DB%8C-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%85%D8%A7%D9%86%D8%A7-%D8%A7%D9%86%D8%B1%DA%98%DB%8C",
+      "summary": "استفاده از پشت‌بام ساختمان‌ها برای تولید برق، یکی از مسیرهای توسعه انرژی خورشیدی در کشور است؛ مسیری که علاوه بر افزایش ظرفیت تولید، می‌تواند زمینه سرمایه‌گذاری بخش خصوصی و کاهش فشار بر شبکه برق را فراهم کند.",
+      "source": "خبرآنلاین",
+      "source_color": "#006064",
+      "published": "۱۴۰۵/۱۰/۰۲ ۰۷:۲۶",
+      "timestamp": 1798010779,
+      "categories": [
+        "climate_soil"
+      ],
+      "is_critical": false
+    },
     {
       "id": "1a03e23fd255888d32ccc867bc69e018",
       "title": "ریل‌گذاری دولت برای پایان کپرنشینی و توسعه اشتغال در دورافتاده‌ترین روستاهای جازموریان",
@@ -298,34 +340,6 @@
       "source_color": "#006064",
       "published": "۱۴۰۵/۱۰/۰۱ ۱۲:۱۰",
       "timestamp": 1797941400,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "11e18678a5f23e8d367c995b52a2edbb",
-      "title": "قیمت گوشت مرغ امروز سه‌شنبه ۱ دی ۱۴۰۵ / سینه مرغ کیلویی ۶۷۸ هزار تومان شد + جدول",
-      "link": "https://www.khabaronline.ir/news/2317756/%D9%82%DB%8C%D9%85%D8%AA-%DA%AF%D9%88%D8%B4%D8%AA-%D9%85%D8%B1%D8%BA-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%B3%DB%8C%D9%86%D9%87-%D9%85%D8%B1%D8%BA-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%DB%B6%DB%B7%DB%B8-%D9%87%D8%B2%D8%A7%D8%B1",
-      "summary": "تازه‌ترین قیمت گوشت مرغ در بازار ۱ دی‌ماه ۱۴۰۵ اعلام شد و «سینه مرغ با استخوان» به ازای هر کیلوگرم با قیمت ۶۷۸ هزار تومان به فروش می‌رسد.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۱۰/۰۱ ۰۸:۵۰",
-      "timestamp": 1797929434,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "63d652847cdbf0b3e0c7bd803417945d",
-      "title": "انهدام یک فروند پهپاد «MQ-1» بر فراز خلیج فارس توسط نیروی زمینی ارتش",
-      "link": "https://www.isna.ir/news/1405093021228/%D8%A7%D9%86%D9%87%D8%AF%D8%A7%D9%85-%DB%8C%DA%A9-%D9%81%D8%B1%D9%88%D9%86%D8%AF-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF-MQ-1-%D8%A8%D8%B1-%D9%81%D8%B1%D8%A7%D8%B2-%D8%AE%D9%84%DB%8C%D8%AC-%D9%81%D8%A7%D8%B1%D8%B3-%D8%AA%D9%88%D8%B3%D8%B7-%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D8%B2%D9%85%DB%8C%D9%86%DB%8C",
-      "summary": "یک فروند پهپاد «MQ-1» توسط سامانه‌های نوین پدافند هوایی نیروی زمینی ارتش در شرق تنگه هرمز منهدم شد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۰۹/۳۰ ۲۰:۱۰",
-      "timestamp": 1797883854,
       "categories": [
         "wetlands_marine"
       ],
