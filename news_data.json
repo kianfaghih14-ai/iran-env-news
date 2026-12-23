@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۲ ۱۳:۱۵",
-  "generated_at": 1798031711,
+  "last_updated": "۱۴۰۵/۱۰/۰۲ ۱۵:۰۴",
+  "generated_at": 1798038293,
   "statistics": {
     "total_count": 33,
     "critical_count": 6,
-    "last24h_count": 18,
-    "top_category_24h": "💧 آب و تالاب (10 خبر)",
+    "last24h_count": 17,
+    "top_category_24h": "💧 آب و تالاب (9 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "89b840293e012c4904831261eee5d54e",
+      "title": "ارتش: یک کشتی گازبر متخلف در شرق تنگه هرمز دچار آتش سوزی شد",
+      "link": "https://www.isna.ir/news/1405100200781/%D8%A7%D8%B1%D8%AA%D8%B4-%DB%8C%DA%A9-%DA%A9%D8%B4%D8%AA%DB%8C-%DA%AF%D8%A7%D8%B2%D8%A8%D8%B1-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AF%D8%B1-%D8%B4%D8%B1%D9%82-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D8%AF%DA%86%D8%A7%D8%B1-%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%D8%B4%D8%AF",
+      "summary": "نیروی دریایی ارتش از برخورد یک کشتی متخلف حامل گاز به مین دریایی در انتهای شرق تنگه هرمز (ورودی دریای عمان) خبر داد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۲ ۱۴:۴۴",
+      "timestamp": 1798037043,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "f51e709d00b5316de30d664057a159d0",
       "title": "هزینه حمل نفت ۱۰ برابر شد",
@@ -354,20 +368,6 @@
       "source_color": "#33691e",
       "published": "۱۴۰۵/۱۰/۰۱ ۱۴:۰۶",
       "timestamp": 1797948362,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "ba76bf3efe7b64b88b572f80a5d9e3aa",
-      "title": "ویدیو/ بادامچیان: پزشکیان نه اصلاح‌طلب است نه اصول‌گرا",
-      "link": "https://www.isna.ir/news/1405100100309/%D9%88%DB%8C%D8%AF%DB%8C%D9%88-%D8%A8%D8%A7%D8%AF%D8%A7%D9%85%DA%86%DB%8C%D8%A7%D9%86-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D9%86%D9%87-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%D8%B7%D9%84%D8%A8-%D8%A7%D8%B3%D8%AA-%D9%86%D9%87-%D8%A7%D8%B5%D9%88%D9%84-%DA%AF%D8%B1%D8%A7",
-      "summary": "اسدالله بادامچیان، رئیس شورای مرکزی حزب موتلفه، با تاکید بر اینکه ما دولت را تضعیف نمی‌کنیم، از ارائه طرحی اقتصادی برای حل مسائل کشور به پزشکیان خبر داد و گفت: پزشکیان نه اصلاح‌طلب است نه اصول‌گرا، او خود واقعی‌اش و آدمی سالم و خوب است.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۱ ۱۴:۰۰",
-      "timestamp": 1797948000,
       "categories": [
         "wetlands_marine"
       ],
