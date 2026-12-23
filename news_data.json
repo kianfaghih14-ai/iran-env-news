@@ -1,11 +1,11 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۲ ۱۱:۰۰",
-  "generated_at": 1798023600,
+  "last_updated": "۱۴۰۵/۱۰/۰۲ ۱۳:۱۵",
+  "generated_at": 1798031711,
   "statistics": {
     "total_count": 33,
-    "critical_count": 5,
-    "last24h_count": 17,
+    "critical_count": 6,
+    "last24h_count": 18,
     "top_category_24h": "💧 آب و تالاب (10 خبر)",
     "category_distribution": [
       {
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 16
+        "count": 15
       },
       {
         "id": "human_industrial",
@@ -24,7 +24,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 6
+        "count": 7
       },
       {
         "id": "climate_soil",
@@ -120,6 +120,34 @@
     }
   ],
   "news": [
+    {
+      "id": "f51e709d00b5316de30d664057a159d0",
+      "title": "هزینه حمل نفت ۱۰ برابر شد",
+      "link": "https://www.khabaronline.ir/news/2318216/%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%AD%D9%85%D9%84-%D9%86%D9%81%D8%AA-%DB%B1%DB%B0-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%B4%D8%AF",
+      "summary": "رویترز گزارش داد،‌ هزینه حمل نفت با نفتکش‌های غول‌پیکر از خلیج فارس به چین همچنان حدود ۱۰ برابر میانگین سال قبل است و با افزایش ناامنی در مسیرهای انتقال انرژی، حتی در سال ۲۰۲۷ نیز از هزینه تامین نفت کنار نخواهد رفت.",
+      "source": "خبرآنلاین",
+      "source_color": "#006064",
+      "published": "۱۴۰۵/۱۰/۰۲ ۱۲:۱۲",
+      "timestamp": 1798027929,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "f145e4c0e032b485d11a5c8ae2391afc",
+      "title": "گچساران در وضعیت خطرناک؛ تهران در موقیعت ناسالم | آلودگی هوا در کلان‌شهرها تشدید شد",
+      "link": "https://www.hamshahrionline.ir/news/1097087/%DA%AF%DA%86%D8%B3%D8%A7%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AE%D8%B7%D8%B1%D9%86%D8%A7%DA%A9-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%85%D9%88%D9%82%DB%8C%D8%B9%D8%AA-%D9%86%D8%A7%D8%B3%D8%A7%D9%84%D9%85-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7",
+      "summary": "پایداری هوا و تجمع آلاینده‌ها، کیفیت هوا را در شبانه‌روز گذشته در بسیاری از کلانشهرها و مراکز جمعیتی کاهش داد. همچنین گچساران در استان کهگیلویه و بویراحمد نیز با ثبت شاخص ۵۰۰ در وضعیت خطرناک قرار گرفت و آلوده‌ترین شهر کشور شد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۱۰/۰۲ ۱۱:۱۲",
+      "timestamp": 1798024355,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": true
+    },
     {
       "id": "59e311e318474d15dfe3b21b7476b2ef",
       "title": "شکار سیزدهمین پهپاد MQM-170 آمریکایی در جنوب قشم",
@@ -346,20 +374,6 @@
       "is_critical": false
     },
     {
-      "id": "0f1d2d90d298122e82fe60cd2e11418f",
-      "title": "افزایش ۱۵ میلیون تومانی حقوق حداقل‌بگیران/ حداقل حقوق به بیش از ۳۳ میلیون تومان می‌رسد",
-      "link": "https://www.khabaronline.ir/news/2317819/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B1%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D8%AD%D9%82%D9%88%D9%82-%D8%AD%D8%AF%D8%A7%D9%82%D9%84-%D8%A8%DA%AF%DB%8C%D8%B1%D8%A7%D9%86-%D8%AD%D8%AF%D8%A7%D9%82%D9%84-%D8%AD%D9%82%D9%88%D9%82-%D8%A8%D9%87-%D8%A8%DB%8C%D8%B4",
-      "summary": "با اعلام رئیس سازمان برنامه و بودجه مبنی بر احتمال افزایش ۸۰ درصدی حقوق اقشار کم‌درآمد، حداقل حقوق کارکنان دولت در سال ۱۴۰۶ می‌تواند به بیش از ۳۳ میلیون تومان برسد.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۱۰/۰۱ ۱۲:۱۰",
-      "timestamp": 1797941400,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
       "id": "d3c247423d2c84b67225c498060a82c5",
       "title": "آسمان کلانشهرها خاکستری شد | ریگان کرمان در شرایط خطرناک",
       "link": "https://www.hamshahrionline.ir/news/1096820/%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%DA%A9%D9%84%D8%A7%D9%86%D8%B4%D9%87%D8%B1%D9%87%D8%A7-%D8%AE%D8%A7%DA%A9%D8%B3%D8%AA%D8%B1%DB%8C-%D8%B4%D8%AF-%D8%B1%DB%8C%DA%AF%D8%A7%D9%86-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%AE%D8%B7%D8%B1%D9%86%D8%A7%DA%A9",
@@ -556,20 +570,6 @@
       "categories": [
         "wetlands_marine",
         "climate_soil"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "4ebc2ec39b3af36eddf48e3efc980f1b",
-      "title": "هشدار نارنجی برای ۳۰ استان؛ سرمای شدید و بارش برف در راه است",
-      "link": "https://www.hamshahrionline.ir/news/1095052/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%B3%DB%B0-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%88-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA",
-      "summary": "با صدور هشدار سطح نارنجی هواشناسی، بارش برف و باران و کاهش ۱۰ تا ۱۵ درجه‌ای دما از ۲۵ آذر تا چهارم دی‌ماه در ۳۰ استان پیش‌بینی شده است. هم‌زمان راهداران برای جلوگیری از انسداد جاده‌ها در محورهای برف‌گیر مستقر شده‌اند.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۴ ۱۹:۲۳",
-      "timestamp": 1797362628,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
