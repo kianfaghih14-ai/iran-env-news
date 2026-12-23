@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۲ ۰۹:۰۲",
-  "generated_at": 1798016521,
+  "last_updated": "۱۴۰۵/۱۰/۰۲ ۱۱:۰۰",
+  "generated_at": 1798023600,
   "statistics": {
-    "total_count": 34,
+    "total_count": 33,
     "critical_count": 5,
-    "last24h_count": 16,
-    "top_category_24h": "💧 آب و تالاب (9 خبر)",
+    "last24h_count": 17,
+    "top_category_24h": "💧 آب و تالاب (10 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 15
+        "count": 16
       },
       {
         "id": "human_industrial",
@@ -24,16 +24,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 7
-      },
-      {
-        "id": "governance",
-        "label": "حکمرانی، حقوقی و محیط‌بانی",
-        "short": "حکمرانی",
-        "icon": "⚖️",
-        "color": "#7c3aed",
-        "bg": "#f5f3ff",
-        "count": 7
+        "count": 6
       },
       {
         "id": "climate_soil",
@@ -42,6 +33,15 @@
         "icon": "🌡️",
         "color": "#d97706",
         "bg": "#fffbeb",
+        "count": 6
+      },
+      {
+        "id": "governance",
+        "label": "حکمرانی، حقوقی و محیط‌بانی",
+        "short": "حکمرانی",
+        "icon": "⚖️",
+        "color": "#7c3aed",
+        "bg": "#f5f3ff",
         "count": 6
       },
       {
@@ -57,18 +57,18 @@
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 15,
+        "count": 14,
         "color": "#33691e"
       },
       {
-        "name": "ایرنا",
-        "count": 8,
-        "color": "#1565C0"
+        "name": "ایسنا",
+        "count": 9,
+        "color": "#1a6b3a"
       },
       {
-        "name": "ایسنا",
-        "count": 8,
-        "color": "#1a6b3a"
+        "name": "ایرنا",
+        "count": 7,
+        "color": "#1565C0"
       },
       {
         "name": "خبرآنلاین",
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "59e311e318474d15dfe3b21b7476b2ef",
+      "title": "شکار سیزدهمین پهپاد MQM-170 آمریکایی در جنوب قشم",
+      "link": "https://www.isna.ir/news/1405100200638/%D8%B4%DA%A9%D8%A7%D8%B1-%D8%B3%DB%8C%D8%B2%D8%AF%D9%87%D9%85%DB%8C%D9%86-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF-MQM-170-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AC%D9%86%D9%88%D8%A8-%D9%82%D8%B4%D9%85",
+      "summary": "روابط عمومی سپاه پاسداران انقلاب اسلامی از شکار سیزدهمین پهپاد MQM-170 آمریکایی در جنوب قشم خبر داد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۲ ۰۹:۰۹",
+      "timestamp": 1798016946,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "5b1e0592834ec0437aa606537da873d4",
       "title": "پیام تبریک رئیس سازمان حفاظت محیط‌زیست به مناسبت ولادت حضرت علی(ع) و روز پدر",
@@ -417,20 +431,6 @@
       "is_critical": false
     },
     {
-      "id": "d97ef5d37361b01520c5255f70a2ffce",
-      "title": "تاکید بر تقویت مناسبات دوجانبه و صیانت از ثبات و همگرایی منطقه‌ای",
-      "link": "https://www.irna.ir/news/86355465/%D8%AA%D8%A7%DA%A9%DB%8C%D8%AF-%D8%A8%D8%B1-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA-%D8%AF%D9%88%D8%AC%D8%A7%D9%86%D8%A8%D9%87-%D9%88-%D8%B5%DB%8C%D8%A7%D9%86%D8%AA-%D8%A7%D8%B2-%D8%AB%D8%A8%D8%A7%D8%AA-%D9%88-%D9%87%D9%85%DA%AF%D8%B1%D8%A7%DB%8C%DB%8C-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%A7%DB%8C",
-      "summary": "تهران- ایرنا- روسای جمهوری اسلامی ایران و آذربایجان ضمن تاکید بر ضرورت صیانت و تقویت مناسبات دوستانه و برادرانه تهران و باکو، بر هوشیاری در برابر تحرکات تفرقه‌افکنانه، تسریع در اجرای طرح‌های مشترک و توسعه همکاری‌های دوجانبه تاکید کردند.",
-      "source": "ایرنا",
-      "source_color": "#1565C0",
-      "published": "۱۴۰۵/۰۹/۲۹ ۱۷:۱۸",
-      "timestamp": 1797787102,
-      "categories": [
-        "governance"
-      ],
-      "is_critical": false
-    },
-    {
       "id": "b564d2f4d9015b12a1545239ec34a084",
       "title": "هوای خطرناک در شهر شمالی | پیش بینی افزایش آلودگی هوا کلانشهرها",
       "link": "https://www.hamshahrionline.ir/news/1096401/%D9%87%D9%88%D8%A7%DB%8C-%D8%AE%D8%B7%D8%B1%D9%86%D8%A7%DA%A9-%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1-%D8%B4%D9%85%D8%A7%D9%84%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7-%DA%A9%D9%84%D8%A7%D9%86%D8%B4%D9%87%D8%B1%D9%87%D8%A7",
@@ -570,20 +570,6 @@
       "timestamp": 1797362628,
       "categories": [
         "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "72d676957b6b8fe82d27247aa3271053",
-      "title": "تهران در صدر مناطق آلوده | بازگشت گرد و غبار به یاسوج و گچساران",
-      "link": "https://www.hamshahrionline.ir/news/1095030/%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A2%D9%84%D9%88%D8%AF%D9%87-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%DA%AF%D8%B1%D8%AF-%D9%88-%D8%BA%D8%A8%D8%A7%D8%B1-%D8%A8%D9%87-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D9%88-%DA%AF%DA%86%D8%B3%D8%A7%D8%B1%D8%A7%D9%86",
-      "summary": "آلودگی هوا در شبانه‌روز گذشته بیشتر در کلانشهرها و مراکز جمعیتی متمرکز بود و تهران آلوده‌ترین پهنه کشور شد.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۴ ۱۷:۲۰",
-      "timestamp": 1797355227,
-      "categories": [
-        "human_industrial"
       ],
       "is_critical": false
     },
