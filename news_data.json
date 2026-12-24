@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۳ ۰۵:۰۴",
-  "generated_at": 1798088691,
+  "last_updated": "۱۴۰۵/۱۰/۰۳ ۰۷:۲۲",
+  "generated_at": 1798096956,
   "statistics": {
-    "total_count": 35,
+    "total_count": 37,
     "critical_count": 8,
-    "last24h_count": 15,
-    "top_category_24h": "💧 آب و تالاب (10 خبر)",
+    "last24h_count": 17,
+    "top_category_24h": "💧 آب و تالاب (11 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 17
+        "count": 19
       },
       {
         "id": "human_industrial",
@@ -27,15 +27,6 @@
         "count": 7
       },
       {
-        "id": "climate_soil",
-        "label": "تغییر اقلیم، خاک و مخاطرات",
-        "short": "اقلیم و خاک",
-        "icon": "🌡️",
-        "color": "#d97706",
-        "bg": "#fffbeb",
-        "count": 6
-      },
-      {
         "id": "governance",
         "label": "حکمرانی، حقوقی و محیط‌بانی",
         "short": "حکمرانی",
@@ -45,13 +36,22 @@
         "count": 6
       },
       {
+        "id": "climate_soil",
+        "label": "تغییر اقلیم، خاک و مخاطرات",
+        "short": "اقلیم و خاک",
+        "icon": "🌡️",
+        "color": "#d97706",
+        "bg": "#fffbeb",
+        "count": 5
+      },
+      {
         "id": "biodiversity",
         "label": "تنوع زیستی و حیات وحش",
         "short": "حیات وحش",
         "icon": "🐆",
         "color": "#059669",
         "bg": "#ecfdf5",
-        "count": 3
+        "count": 4
       }
     ],
     "source_distribution": [
@@ -61,14 +61,14 @@
         "color": "#33691e"
       },
       {
+        "name": "ایسنا",
+        "count": 10,
+        "color": "#1a6b3a"
+      },
+      {
         "name": "ایرنا",
         "count": 8,
         "color": "#1565C0"
-      },
-      {
-        "name": "ایسنا",
-        "count": 8,
-        "color": "#1a6b3a"
       },
       {
         "name": "خبرآنلاین",
@@ -120,6 +120,48 @@
     }
   ],
   "news": [
+    {
+      "id": "24755f6fc500b6b638ed5628e4bac657",
+      "title": "انهدام چهارمین شناور بدون سرنشین آمریکایی در تنگه هرمز",
+      "link": "https://www.isna.ir/news/1405100300967/%D8%A7%D9%86%D9%87%D8%AF%D8%A7%D9%85-%DA%86%D9%87%D8%A7%D8%B1%D9%85%DB%8C%D9%86-%D8%B4%D9%86%D8%A7%D9%88%D8%B1-%D8%A8%D8%AF%D9%88%D9%86-%D8%B3%D8%B1%D9%86%D8%B4%DB%8C%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2",
+      "summary": "روابط عمومی نیروی دریایی سپاه پاسداران انقلاب اسلامی از انهدام چهارمین شناور بدون سرنشین آمریکایی در تنگه هرمز خبر داد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۳ ۰۶:۵۶",
+      "timestamp": 1798095384,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "3c64db4a2fd437132bbb10ea336d90b1",
+      "title": "انهدام شصتمین پهپاد MQ-9 آمریکایی در جنوب جاسک",
+      "link": "https://www.isna.ir/news/1405100300947/%D8%A7%D9%86%D9%87%D8%AF%D8%A7%D9%85-%D8%B4%D8%B5%D8%AA%D9%85%DB%8C%D9%86-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF-MQ-9-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AC%D9%86%D9%88%D8%A8-%D8%AC%D8%A7%D8%B3%DA%A9",
+      "summary": "سپاه پاسداران از انهدام شصتمین پهپاد MQ-9 آمریکایی در جنوب جاسک در آغاز یک روز پر خسارت دیگر برای ارتش آمریکا خبر داد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۳ ۰۶:۲۷",
+      "timestamp": 1798093622,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "43f069b7cb2a502ca7b40ae84662b571",
+      "title": "پیگیری توسعه زنجیره ارزش اقتصادی گیاهان دارویی، دام سبک و خرما در روستاهای استان کرمان",
+      "link": "https://www.isna.ir/news/1405100300917/%D9%BE%DB%8C%DA%AF%DB%8C%D8%B1%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%A7%D8%B1%D8%B2%D8%B4-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%DA%AF%DB%8C%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%A7%D8%B1%D9%88%DB%8C%DB%8C-%D8%AF%D8%A7%D9%85-%D8%B3%D8%A8%DA%A9-%D9%88-%D8%AE%D8%B1%D9%85%D8%A7",
+      "summary": "معاون رئیس‌جمهور در امور توسعه روستایی و مناطق محروم کشور، از برنامه‌ریزی برای توسعه چهار زنجیره ارزش اقتصادی در روستاهای استان کرمان خبر داد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۳ ۰۵:۳۸",
+      "timestamp": 1798090696,
+      "categories": [
+        "biodiversity"
+      ],
+      "is_critical": false
+    },
     {
       "id": "3e6b371fcdff4c2ccafe8438825f3085",
       "title": "پزشکیان و معمای صداهای بلند و ناکوک؛ سرمایه اجتماعی زیر چتر وفاق",
@@ -341,20 +383,6 @@
       "timestamp": 1797973559,
       "categories": [
         "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "fee887ed386263b86e535c7416e432b0",
-      "title": "برگزیدگان موسیقی جوان معرفی شدند/ وزیر ارشاد از نقش موسیقی در هویت ایرانی گفت",
-      "link": "https://www.isna.ir/news/1405100100431/%D8%A8%D8%B1%DA%AF%D8%B2%DB%8C%D8%AF%DA%AF%D8%A7%D9%86-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%AC%D9%88%D8%A7%D9%86-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF-%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D8%B1%D8%B4%D8%A7%D8%AF-%D8%A7%D8%B2-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%AF%D8%B1-%D9%87%D9%88%DB%8C%D8%AA",
-      "summary": "برگزیدگان نوزدهمین جشنواره ملی موسیقی جوان درحالی معرفی شدند که وزیر ارشاد گفت مشارکت زنان در عرصه موسیقی و رقابت در این دوره به تعادل بیشتری نزدیک شده است. سیدعباس صالحی در اختتامیه این مراسم همچنین یادآور شد: موسیقی برای ایرانیان صرفاً وسیله‌ای برای سرگرمی نبوده، بلکه همواره در حفظ و صیانت از هویت ایرانی نقش داشته است.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۱ ۱۹:۴۶",
-      "timestamp": 1797968770,
-      "categories": [
-        "climate_soil"
       ],
       "is_critical": false
     },
