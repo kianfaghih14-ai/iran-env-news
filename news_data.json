@@ -1,11 +1,11 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۳ ۱۱:۰۲",
-  "generated_at": 1798110163,
+  "last_updated": "۱۴۰۵/۱۰/۰۳ ۱۳:۱۳",
+  "generated_at": 1798117997,
   "statistics": {
     "total_count": 36,
     "critical_count": 8,
-    "last24h_count": 14,
+    "last24h_count": 13,
     "top_category_24h": "💧 آب و تالاب (10 خبر)",
     "category_distribution": [
       {
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 18
+        "count": 19
       },
       {
         "id": "human_industrial",
@@ -36,21 +36,21 @@
         "count": 6
       },
       {
-        "id": "climate_soil",
-        "label": "تغییر اقلیم، خاک و مخاطرات",
-        "short": "اقلیم و خاک",
-        "icon": "🌡️",
-        "color": "#d97706",
-        "bg": "#fffbeb",
-        "count": 5
-      },
-      {
         "id": "biodiversity",
         "label": "تنوع زیستی و حیات وحش",
         "short": "حیات وحش",
         "icon": "🐆",
         "color": "#059669",
         "bg": "#ecfdf5",
+        "count": 4
+      },
+      {
+        "id": "climate_soil",
+        "label": "تغییر اقلیم، خاک و مخاطرات",
+        "short": "اقلیم و خاک",
+        "icon": "🌡️",
+        "color": "#d97706",
+        "bg": "#fffbeb",
         "count": 4
       }
     ],
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "b98c6a92f91d5111d99d41fe56b74bb9",
+      "title": "دستمزد در ترکیه ۳۰ درصد افزایش یافت/ کف حقوق در سال ۲۰۲۷ به ۷۱۰ دلار می‌رسد",
+      "link": "https://www.khabaronline.ir/news/2318582/%D8%AF%D8%B3%D8%AA%D9%85%D8%B2%D8%AF-%D8%AF%D8%B1-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%DB%B3%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA-%DA%A9%D9%81-%D8%AD%D9%82%D9%88%D9%82-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B2%DB%B7-%D8%A8%D9%87-%DB%B7%DB%B1%DB%B0",
+      "summary": "وزیر کار و تامین اجتماعی ترکیه از افزایش حدود ۳۰ درصدی حداقل دستمزد خالص در این کشور خبر داد؛ بر این اساس، کف حقوق ماهانه از ژانویه ۲۰۲۷ به ۳۶ هزار و ۵۲۱ لیر (معادل حدود ۷۱۰ دلار) خواهد رسید.",
+      "source": "خبرآنلاین",
+      "source_color": "#006064",
+      "published": "۱۴۰۵/۱۰/۰۳ ۱۳:۰۰",
+      "timestamp": 1798117200,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "75e9058bf640115872fcd7c878adc66d",
       "title": "سپاه پاسداران اعلام کرد: انفجار سه نفتکش متخلف در شرق و غرب تنگه هرمز",
@@ -341,20 +355,6 @@
       "timestamp": 1798011638,
       "categories": [
         "governance"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "2c0dea33cb99083aa6b02857900b4453",
-      "title": "تفاهم‌نامه ۳ هزار مگاواتی توسعه برق خورشیدی؛ ظرفیت مانا انرژی برای کاهش ناترازی برق",
-      "link": "https://www.khabaronline.ir/news/2318162/%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%86%D8%A7%D9%85%D9%87-%DB%B3-%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%DA%AF%D8%A7%D9%88%D8%A7%D8%AA%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%A8%D8%B1%D9%82-%D8%AE%D9%88%D8%B1%D8%B4%DB%8C%D8%AF%DB%8C-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%85%D8%A7%D9%86%D8%A7-%D8%A7%D9%86%D8%B1%DA%98%DB%8C",
-      "summary": "استفاده از پشت‌بام ساختمان‌ها برای تولید برق، یکی از مسیرهای توسعه انرژی خورشیدی در کشور است؛ مسیری که علاوه بر افزایش ظرفیت تولید، می‌تواند زمینه سرمایه‌گذاری بخش خصوصی و کاهش فشار بر شبکه برق را فراهم کند.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۱۰/۰۲ ۰۷:۲۶",
-      "timestamp": 1798010779,
-      "categories": [
-        "climate_soil"
       ],
       "is_critical": false
     },
