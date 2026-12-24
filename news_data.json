@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۳ ۰۹:۰۳",
-  "generated_at": 1798102997,
+  "last_updated": "۱۴۰۵/۱۰/۰۳ ۱۱:۰۲",
+  "generated_at": 1798110163,
   "statistics": {
-    "total_count": 37,
+    "total_count": 36,
     "critical_count": 8,
-    "last24h_count": 15,
-    "top_category_24h": "💧 آب و تالاب (11 خبر)",
+    "last24h_count": 14,
+    "top_category_24h": "💧 آب و تالاب (10 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 19
+        "count": 18
       },
       {
         "id": "human_industrial",
@@ -62,7 +62,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 10,
+        "count": 9,
         "color": "#1a6b3a"
       },
       {
@@ -341,20 +341,6 @@
       "timestamp": 1798011638,
       "categories": [
         "governance"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "fea1dad2f9494878e0907ab28804c94e",
-      "title": "آیت‌الله دری نجف‌آبادی: مبارزه با فساد و حمایت از محرومان از اصول اساسی حکومت علوی است",
-      "link": "https://www.isna.ir/news/1405100200557/%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D8%AF%D8%B1%DB%8C-%D9%86%D8%AC%D9%81-%D8%A2%D8%A8%D8%A7%D8%AF%DB%8C-%D9%85%D8%A8%D8%A7%D8%B1%D8%B2%D9%87-%D8%A8%D8%A7-%D9%81%D8%B3%D8%A7%D8%AF-%D9%88-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D9%85%D8%AD%D8%B1%D9%88%D9%85%D8%A7%D9%86-%D8%A7%D8%B2",
-      "summary": "نماینده ولی‌فقیه در استان مرکزی با تاکید بر ضرورت الگوگیری از سیره امیرالمومنین(ع)، گفت: برخورد قاطع با مفسدان، صیانت از بیت‌المال و حمایت از مظلومان و محرومان، از مهم‌ترین شاخصه‌های مدیریت علوی است.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۲ ۰۷:۳۰",
-      "timestamp": 1798011012,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
