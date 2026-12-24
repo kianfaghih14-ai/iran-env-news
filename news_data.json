@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۳ ۱۵:۰۱",
-  "generated_at": 1798124494,
+  "last_updated": "۱۴۰۵/۱۰/۰۳ ۱۷:۰۰",
+  "generated_at": 1798131648,
   "statistics": {
     "total_count": 37,
     "critical_count": 8,
-    "last24h_count": 14,
-    "top_category_24h": "💧 آب و تالاب (11 خبر)",
+    "last24h_count": 13,
+    "top_category_24h": "💧 آب و تالاب (9 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 20
+        "count": 19
       },
       {
         "id": "human_industrial",
@@ -33,7 +33,7 @@
         "icon": "⚖️",
         "color": "#7c3aed",
         "bg": "#f5f3ff",
-        "count": 6
+        "count": 7
       },
       {
         "id": "biodiversity",
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "858dc8fab197a50dd697d8b10c0b7404",
+      "title": "بهترین و بدترین اقتصادهای ۲۰۲۶ از نگاه اکونومیست/ ایسلند در قعر جدول/یونان از آلمان و فرانسه سبقت گرفت",
+      "link": "https://www.khabaronline.ir/news/2318602/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%88-%D8%A8%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%DB%B2%DB%B0%DB%B2%DB%B6-%D8%A7%D8%B2-%D9%86%DA%AF%D8%A7%D9%87-%D8%A7%DA%A9%D9%88%D9%86%D9%88%D9%85%DB%8C%D8%B3%D8%AA-%D8%A7%DB%8C%D8%B3%D9%84%D9%86%D8%AF-%D8%AF%D8%B1-%D9%82%D8%B9%D8%B1",
+      "summary": "اسلوونی در رتبه‌بندی ۳۸ اقتصاد جهان از نگاه اکونومیست صدرنشین شد؛ کره‌جنوبی و پرتغال در رتبه‌های بعدی قرار گرفتند و آلمان و فرانسه به انتهای جدول نزدیک شدند.",
+      "source": "خبرآنلاین",
+      "source_color": "#006064",
+      "published": "۱۴۰۵/۱۰/۰۳ ۱۵:۰۰",
+      "timestamp": 1798124400,
+      "categories": [
+        "governance"
+      ],
+      "is_critical": false
+    },
     {
       "id": "c2ef0236be5b44ca68f5d2f86be2ebc2",
       "title": "پزشکیان:دیپلماسی در سایه تهدید و تحریم به نتیجه نمی‌رسد",
@@ -325,20 +339,6 @@
       "source_color": "#1a6b3a",
       "published": "۱۴۰۵/۱۰/۰۲ ۱۴:۴۴",
       "timestamp": 1798037043,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "f51e709d00b5316de30d664057a159d0",
-      "title": "هزینه حمل نفت ۱۰ برابر شد",
-      "link": "https://www.khabaronline.ir/news/2318216/%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%AD%D9%85%D9%84-%D9%86%D9%81%D8%AA-%DB%B1%DB%B0-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%B4%D8%AF",
-      "summary": "رویترز گزارش داد،‌ هزینه حمل نفت با نفتکش‌های غول‌پیکر از خلیج فارس به چین همچنان حدود ۱۰ برابر میانگین سال قبل است و با افزایش ناامنی در مسیرهای انتقال انرژی، حتی در سال ۲۰۲۷ نیز از هزینه تامین نفت کنار نخواهد رفت.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۱۰/۰۲ ۱۲:۱۲",
-      "timestamp": 1798027929,
       "categories": [
         "wetlands_marine"
       ],
