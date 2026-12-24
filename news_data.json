@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۳ ۱۳:۱۳",
-  "generated_at": 1798117997,
+  "last_updated": "۱۴۰۵/۱۰/۰۳ ۱۵:۰۱",
+  "generated_at": 1798124494,
   "statistics": {
-    "total_count": 36,
+    "total_count": 37,
     "critical_count": 8,
-    "last24h_count": 13,
-    "top_category_24h": "💧 آب و تالاب (10 خبر)",
+    "last24h_count": 14,
+    "top_category_24h": "💧 آب و تالاب (11 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 19
+        "count": 20
       },
       {
         "id": "human_industrial",
@@ -61,14 +61,14 @@
         "color": "#33691e"
       },
       {
+        "name": "ایرنا",
+        "count": 9,
+        "color": "#1565C0"
+      },
+      {
         "name": "ایسنا",
         "count": 9,
         "color": "#1a6b3a"
-      },
-      {
-        "name": "ایرنا",
-        "count": 8,
-        "color": "#1565C0"
       },
       {
         "name": "خبرآنلاین",
@@ -120,6 +120,34 @@
     }
   ],
   "news": [
+    {
+      "id": "c2ef0236be5b44ca68f5d2f86be2ebc2",
+      "title": "پزشکیان:دیپلماسی در سایه تهدید و تحریم به نتیجه نمی‌رسد",
+      "link": "https://www.irna.ir/news/86358241/%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%AF%DB%8C%D9%BE%D9%84%D9%85%D8%A7%D8%B3%DB%8C-%D8%AF%D8%B1-%D8%B3%D8%A7%DB%8C%D9%87-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D9%88-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D8%A8%D9%87-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D9%86%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF",
+      "summary": "تهران- ایرنا- رئیس‌جمهور با تشریح مواضع جمهوری اسلامی ایران در قبال تحولات اخیر منطقه، تاکید کرد: ایران هیچ‌گاه به دنبال جنگ نبوده و دیپلماسی را بهترین مسیر حل‌وفصل مسائل می‌داند، اما تحقق این مسیر نیازمند پایان دادن به سیاست‌های مبتنی بر زور، تهدید، تحریم و فشار و بازسازی اعتماد است.",
+      "source": "ایرنا",
+      "source_color": "#1565C0",
+      "published": "۱۴۰۵/۱۰/۰۳ ۱۴:۴۱",
+      "timestamp": 1798123317,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "9956ee38b97b38399aa2e2c508decf27",
+      "title": "پزشکیان: دیپلماسی در سایه تهدید و تحریم به نتیجه نمی‌رسد",
+      "link": "https://www.isna.ir/news/1405100301181/%DA%AF%D9%81%D8%AA-%D9%88%DA%AF%D9%88%DB%8C-%D8%AA%D9%84%D9%81%D9%86%DB%8C-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D9%88-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%87",
+      "summary": "مسعود پزشکیان و امانوئل مکرون عصر امروز ( پنجشنبه ۳ دی‌) در گفت‌وگویی تلفنی، ضمن مرور آخرین وضعیت روابط دوجانبه، درباره طیف گسترده‌ای از موضوعات و مسائل منطقه‌ای و بین‌المللی تبادل نظر کردند.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۳ ۱۳:۱۱",
+      "timestamp": 1798117906,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "b98c6a92f91d5111d99d41fe56b74bb9",
       "title": "دستمزد در ترکیه ۳۰ درصد افزایش یافت/ کف حقوق در سال ۲۰۲۷ به ۷۱۰ دلار می‌رسد",
@@ -329,20 +357,6 @@
         "human_industrial"
       ],
       "is_critical": true
-    },
-    {
-      "id": "59e311e318474d15dfe3b21b7476b2ef",
-      "title": "شکار سیزدهمین پهپاد MQM-170 آمریکایی در جنوب قشم",
-      "link": "https://www.isna.ir/news/1405100200638/%D8%B4%DA%A9%D8%A7%D8%B1-%D8%B3%DB%8C%D8%B2%D8%AF%D9%87%D9%85%DB%8C%D9%86-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF-MQM-170-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AC%D9%86%D9%88%D8%A8-%D9%82%D8%B4%D9%85",
-      "summary": "روابط عمومی سپاه پاسداران انقلاب اسلامی از شکار سیزدهمین پهپاد MQM-170 آمریکایی در جنوب قشم خبر داد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۲ ۰۹:۰۹",
-      "timestamp": 1798016946,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
     },
     {
       "id": "5b1e0592834ec0437aa606537da873d4",
