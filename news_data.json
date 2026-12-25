@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۴ ۰۳:۰۲",
-  "generated_at": 1798167722,
+  "last_updated": "۱۴۰۵/۱۰/۰۴ ۰۵:۰۸",
+  "generated_at": 1798175297,
   "statistics": {
-    "total_count": 36,
+    "total_count": 38,
     "critical_count": 6,
     "last24h_count": 11,
-    "top_category_24h": "💧 آب و تالاب (6 خبر)",
+    "top_category_24h": "💧 آب و تالاب (8 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 17
+        "count": 19
       },
       {
         "id": "human_industrial",
@@ -36,6 +36,15 @@
         "count": 7
       },
       {
+        "id": "climate_soil",
+        "label": "تغییر اقلیم، خاک و مخاطرات",
+        "short": "اقلیم و خاک",
+        "icon": "🌡️",
+        "color": "#d97706",
+        "bg": "#fffbeb",
+        "count": 5
+      },
+      {
         "id": "biodiversity",
         "label": "تنوع زیستی و حیات وحش",
         "short": "حیات وحش",
@@ -43,21 +52,12 @@
         "color": "#059669",
         "bg": "#ecfdf5",
         "count": 4
-      },
-      {
-        "id": "climate_soil",
-        "label": "تغییر اقلیم، خاک و مخاطرات",
-        "short": "اقلیم و خاک",
-        "icon": "🌡️",
-        "color": "#d97706",
-        "bg": "#fffbeb",
-        "count": 4
       }
     ],
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 16,
+        "count": 17,
         "color": "#33691e"
       },
       {
@@ -72,7 +72,7 @@
       },
       {
         "name": "خبرآنلاین",
-        "count": 2,
+        "count": 3,
         "color": "#006064"
       }
     ]
@@ -120,6 +120,35 @@
     }
   ],
   "news": [
+    {
+      "id": "fe7385b42ae77e1e74ace4c389554254",
+      "title": "سامانه سودانی نزدیک ایران شد | بارندگی خوبی در راه است | زمان ورود سامانه بارشی جدید به کشور",
+      "link": "https://www.hamshahrionline.ir/news/1097443/%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%B3%D9%88%D8%AF%D8%A7%D9%86%DB%8C-%D9%86%D8%B2%D8%AF%DB%8C%DA%A9-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B4%D8%AF-%D8%A8%D8%A7%D8%B1%D9%86%D8%AF%DA%AF%DB%8C-%D8%AE%D9%88%D8%A8%DB%8C-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA-%D8%B2%D9%85%D8%A7%D9%86",
+      "summary": "۴ روز دیگر بارندگی خوبی برای غرب و جنوب غرب کشور در راه است و احتمال سیلابی شدن رودخانه ها بالا رفته است.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۱۰/۰۴ ۰۴:۰۷",
+      "timestamp": 1798171625,
+      "categories": [
+        "wetlands_marine",
+        "climate_soil"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "408b58cd824d3bf797bf8bab3dc2366d",
+      "title": "از تنگه هرمز تا قلب بازارهای مالی آمریکا / چرا نجات پول ژاپن برای واشنگتن گران تمام می‌شود؟",
+      "link": "https://www.khabaronline.ir/live/2316719/%D8%A7%D8%B2-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D8%AA%D8%A7-%D9%82%D9%84%D8%A8-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%DA%86%D8%B1%D8%A7-%D9%86%D8%AC%D8%A7%D8%AA-%D9%BE%D9%88%D9%84-%DA%98%D8%A7%D9%BE%D9%86",
+      "summary": "انسداد تنگه هرمز و اختلال در عرضه انرژی، اقتصاد ژاپن را با مجموعه‌ای از فشارها روبه‌رو کرده است؛ از افت ۶۲ درصدی واردات نفت خام و افزایش ۸۳ درصدی قیمت نفت وارداتی گرفته تا سقوط ارزش ین و بالا رفتن نرخ بهره. گزارش مرکز پژوهش‌های مجلس نشان می‌دهد پیامدهای این تحولات می‌تواند از مسیر بازار اوراق قرضه و معاملات مالی مبتنی بر ین به اقتصاد آمریکا نیز منتقل شود.",
+      "source": "خبرآنلاین",
+      "source_color": "#006064",
+      "published": "۱۴۰۵/۱۰/۰۴ ۰۳:۴۵",
+      "timestamp": 1798170300,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "97517469886d63d59f8622f4a294eee5",
       "title": "آلودگی هوا در کلانشهرها تشدید شد | اصفهان و تهران در صدر مناطق آلوده کشور",
