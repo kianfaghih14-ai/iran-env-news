@@ -1,11 +1,11 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۴ ۱۴:۵۶",
-  "generated_at": 1798210599,
+  "last_updated": "۱۴۰۵/۱۰/۰۴ ۱۶:۵۵",
+  "generated_at": 1798217752,
   "statistics": {
-    "total_count": 31,
+    "total_count": 29,
     "critical_count": 6,
-    "last24h_count": 7,
+    "last24h_count": 6,
     "top_category_24h": "💧 آب و تالاب (4 خبر)",
     "category_distribution": [
       {
@@ -15,16 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 14
-      },
-      {
-        "id": "governance",
-        "label": "حکمرانی، حقوقی و محیط‌بانی",
-        "short": "حکمرانی",
-        "icon": "⚖️",
-        "color": "#7c3aed",
-        "bg": "#f5f3ff",
-        "count": 7
+        "count": 13
       },
       {
         "id": "human_industrial",
@@ -33,6 +24,15 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
+        "count": 6
+      },
+      {
+        "id": "governance",
+        "label": "حکمرانی، حقوقی و محیط‌بانی",
+        "short": "حکمرانی",
+        "icon": "⚖️",
+        "color": "#7c3aed",
+        "bg": "#f5f3ff",
         "count": 6
       },
       {
@@ -67,12 +67,12 @@
       },
       {
         "name": "ایسنا",
-        "count": 4,
+        "count": 3,
         "color": "#1a6b3a"
       },
       {
         "name": "خبرآنلاین",
-        "count": 3,
+        "count": 2,
         "color": "#006064"
       }
     ]
@@ -206,20 +206,6 @@
       "is_critical": false
     },
     {
-      "id": "858dc8fab197a50dd697d8b10c0b7404",
-      "title": "بهترین و بدترین اقتصادهای ۲۰۲۶ از نگاه اکونومیست/ ایسلند در قعر جدول/یونان از آلمان و فرانسه سبقت گرفت",
-      "link": "https://www.khabaronline.ir/news/2318602/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%88-%D8%A8%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%DB%B2%DB%B0%DB%B2%DB%B6-%D8%A7%D8%B2-%D9%86%DA%AF%D8%A7%D9%87-%D8%A7%DA%A9%D9%88%D9%86%D9%88%D9%85%DB%8C%D8%B3%D8%AA-%D8%A7%DB%8C%D8%B3%D9%84%D9%86%D8%AF-%D8%AF%D8%B1-%D9%82%D8%B9%D8%B1",
-      "summary": "اسلوونی در رتبه‌بندی ۳۸ اقتصاد جهان از نگاه اکونومیست صدرنشین شد؛ کره‌جنوبی و پرتغال در رتبه‌های بعدی قرار گرفتند و آلمان و فرانسه به انتهای جدول نزدیک شدند.",
-      "source": "خبرآنلاین",
-      "source_color": "#006064",
-      "published": "۱۴۰۵/۱۰/۰۳ ۱۵:۰۰",
-      "timestamp": 1798124400,
-      "categories": [
-        "governance"
-      ],
-      "is_critical": false
-    },
-    {
       "id": "c2ef0236be5b44ca68f5d2f86be2ebc2",
       "title": "پزشکیان:دیپلماسی در سایه تهدید و تحریم به نتیجه نمی‌رسد",
       "link": "https://www.irna.ir/news/86358241/%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%AF%DB%8C%D9%BE%D9%84%D9%85%D8%A7%D8%B3%DB%8C-%D8%AF%D8%B1-%D8%B3%D8%A7%DB%8C%D9%87-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D9%88-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D8%A8%D9%87-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D9%86%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF",
@@ -256,20 +242,6 @@
       "source_color": "#1a6b3a",
       "published": "۱۴۰۵/۱۰/۰۳ ۰۸:۳۷",
       "timestamp": 1798101434,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "24755f6fc500b6b638ed5628e4bac657",
-      "title": "انهدام چهارمین شناور بدون سرنشین آمریکایی در تنگه هرمز",
-      "link": "https://www.isna.ir/news/1405100300967/%D8%A7%D9%86%D9%87%D8%AF%D8%A7%D9%85-%DA%86%D9%87%D8%A7%D8%B1%D9%85%DB%8C%D9%86-%D8%B4%D9%86%D8%A7%D9%88%D8%B1-%D8%A8%D8%AF%D9%88%D9%86-%D8%B3%D8%B1%D9%86%D8%B4%DB%8C%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2",
-      "summary": "روابط عمومی نیروی دریایی سپاه پاسداران انقلاب اسلامی از انهدام چهارمین شناور بدون سرنشین آمریکایی در تنگه هرمز خبر داد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۳ ۰۶:۵۶",
-      "timestamp": 1798095384,
       "categories": [
         "wetlands_marine"
       ],
