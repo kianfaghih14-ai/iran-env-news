@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۴ ۱۰:۵۸",
-  "generated_at": 1798196296,
+  "last_updated": "۱۴۰۵/۱۰/۰۴ ۱۳:۰۳",
+  "generated_at": 1798203800,
   "statistics": {
-    "total_count": 38,
-    "critical_count": 7,
-    "last24h_count": 10,
-    "top_category_24h": "💧 آب و تالاب (7 خبر)",
+    "total_count": 34,
+    "critical_count": 6,
+    "last24h_count": 9,
+    "top_category_24h": "💧 آب و تالاب (6 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,16 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 19
-      },
-      {
-        "id": "human_industrial",
-        "label": "محیط زیست انسانی و صنعت",
-        "short": "هوا و صنعت",
-        "icon": "🏭",
-        "color": "#6366f1",
-        "bg": "#eef2ff",
-        "count": 7
+        "count": 16
       },
       {
         "id": "governance",
@@ -34,6 +25,15 @@
         "color": "#7c3aed",
         "bg": "#f5f3ff",
         "count": 7
+      },
+      {
+        "id": "human_industrial",
+        "label": "محیط زیست انسانی و صنعت",
+        "short": "هوا و صنعت",
+        "icon": "🏭",
+        "color": "#6366f1",
+        "bg": "#eef2ff",
+        "count": 6
       },
       {
         "id": "biodiversity",
@@ -51,13 +51,13 @@
         "icon": "🌡️",
         "color": "#d97706",
         "bg": "#fffbeb",
-        "count": 5
+        "count": 4
       }
     ],
     "source_distribution": [
       {
         "name": "همشهری",
-        "count": 17,
+        "count": 15,
         "color": "#33691e"
       },
       {
@@ -67,7 +67,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 8,
+        "count": 6,
         "color": "#1a6b3a"
       },
       {
@@ -346,34 +346,6 @@
       "is_critical": false
     },
     {
-      "id": "db5d855d2088413731580a060718fe09",
-      "title": "نیروی دریایی سپاه: چهارمین نفتکش متخلف گرفتار آتش شد",
-      "link": "https://www.isna.ir/news/1405100200835/%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87-%DA%86%D9%87%D8%A7%D8%B1%D9%85%DB%8C%D9%86-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%DA%AF%D8%B1%D9%81%D8%AA%D8%A7%D8%B1-%D8%A2%D8%AA%D8%B4-%D8%B4%D8%AF",
-      "summary": "نیروی دریایی سپاه پاسداران انقلاب اسلامی اعلام کرد: شمار نفتکش‌های متخلف گرفتار انفجار در تنگه هرمز به چهار فروند رسید.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۲ ۱۷:۰۸",
-      "timestamp": 1798045712,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "ad5fbcbb304cbf21ef9dc9dd99fc9a2e",
-      "title": "تبریک فرمانده نیروی هوافضای سپاه به پدران ایرانی",
-      "link": "https://www.isna.ir/news/1405100200801/%D8%AA%D8%A8%D8%B1%DB%8C%DA%A9-%D9%81%D8%B1%D9%85%D8%A7%D9%86%D8%AF%D9%87-%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D9%87%D9%88%D8%A7%D9%81%D8%B6%D8%A7%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87-%D8%A8%D9%87-%D9%BE%D8%AF%D8%B1%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C",
-      "summary": "فرمانده نیروی هوافضای سپاه پاسداران انقلاب اسلامی با صدور پیامی میلاد حضرت علی (ع) وروز پدر را به تمامی مردان ایرانی تبریک گفت و یاد پدران آسمانی و شهدا را گرامی داشت.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۲ ۱۵:۲۸",
-      "timestamp": 1798039694,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
       "id": "f145e4c0e032b485d11a5c8ae2391afc",
       "title": "گچساران در وضعیت خطرناک؛ تهران در موقیعت ناسالم | آلودگی هوا در کلان‌شهرها تشدید شد",
       "link": "https://www.hamshahrionline.ir/news/1097087/%DA%AF%DA%86%D8%B3%D8%A7%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AE%D8%B7%D8%B1%D9%86%D8%A7%DA%A9-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%85%D9%88%D9%82%DB%8C%D8%B9%D8%AA-%D9%86%D8%A7%D8%B3%D8%A7%D9%84%D9%85-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7",
@@ -611,35 +583,6 @@
       "timestamp": 1797499166,
       "categories": [
         "biodiversity"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "86d59202962a43b48c0abf0feb3bc276",
-      "title": "تهران همچنان صدرنشین آلودگی هوا | هوای یاسوج و گچساران پاک شد",
-      "link": "https://www.hamshahrionline.ir/news/1095400/%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%87%D9%85%DA%86%D9%86%D8%A7%D9%86-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7-%D9%87%D9%88%D8%A7%DB%8C-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D9%88-%DA%AF%DA%86%D8%B3%D8%A7%D8%B1%D8%A7%D9%86-%D9%BE%D8%A7%DA%A9-%D8%B4%D8%AF",
-      "summary": "آلودگی هوا در شبانه‌روز گذشته همچنان در تهران متمرکز بود و پایتخت مانند روز قبل شرایط ناسالم برای همه گروه‌های سنی را تجربه کرد. در مقابل، یاسوج و گچساران پس از چند روز نوسان آلودگی در محدوده خطرناک و بسیار ناسالم، با بهبود چشمگیر کیفیت هوا به شرایط پاک رسیدند.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۵ ۱۶:۴۸",
-      "timestamp": 1797439721,
-      "categories": [
-        "human_industrial"
-      ],
-      "is_critical": true
-    },
-    {
-      "id": "31fc9ccd0bb723c06ba137c6736146f3",
-      "title": "هشدار برای ۳۰ استان صادر شد ؛ برف و باران شدید در راه است",
-      "link": "https://www.hamshahrionline.ir/news/1095323/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%B3%DB%B0-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B4%D8%AF-%D8%A8%D8%B1%D9%81-%D9%88-%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA",
-      "summary": "سازمان هواشناسی با صدور هشدار نارنجی در ۳۰ استان از بارش برف و باران شدید، سیلاب، کولاک و انسداد راه‌ها خبر داد.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۵ ۱۲:۵۲",
-      "timestamp": 1797425566,
-      "categories": [
-        "wetlands_marine",
-        "climate_soil"
       ],
       "is_critical": false
     },
