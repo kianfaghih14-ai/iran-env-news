@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۵ ۱۴:۴۷",
-  "generated_at": 1798296471,
+  "last_updated": "۱۴۰۵/۱۰/۰۵ ۱۶:۴۹",
+  "generated_at": 1798303779,
   "statistics": {
     "total_count": 27,
     "critical_count": 4,
-    "last24h_count": 6,
-    "top_category_24h": "💧 آب و تالاب (4 خبر)",
+    "last24h_count": 9,
+    "top_category_24h": "💧 آب و تالاب (5 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 11
+        "count": 10
       },
       {
         "id": "human_industrial",
@@ -24,16 +24,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 8
-      },
-      {
-        "id": "governance",
-        "label": "حکمرانی، حقوقی و محیط‌بانی",
-        "short": "حکمرانی",
-        "icon": "⚖️",
-        "color": "#7c3aed",
-        "bg": "#f5f3ff",
-        "count": 5
+        "count": 9
       },
       {
         "id": "climate_soil",
@@ -42,6 +33,15 @@
         "icon": "🌡️",
         "color": "#d97706",
         "bg": "#fffbeb",
+        "count": 5
+      },
+      {
+        "id": "governance",
+        "label": "حکمرانی، حقوقی و محیط‌بانی",
+        "short": "حکمرانی",
+        "icon": "⚖️",
+        "color": "#7c3aed",
+        "bg": "#f5f3ff",
         "count": 4
       },
       {
@@ -62,12 +62,12 @@
       },
       {
         "name": "ایرنا",
-        "count": 7,
+        "count": 6,
         "color": "#1565C0"
       },
       {
         "name": "ایسنا",
-        "count": 4,
+        "count": 5,
         "color": "#1a6b3a"
       }
     ]
@@ -115,6 +115,48 @@
     }
   ],
   "news": [
+    {
+      "id": "5d0c4e470773c574e5a707c89eba672a",
+      "title": "تهران در صدر استان‌ های آلوده | تداوم آلودگی هوای کلانشهرها برای پنجمین روز پیاپی",
+      "link": "https://www.hamshahrionline.ir/news/1097924/%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%A2%D9%84%D9%88%D8%AF%D9%87-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7%DB%8C-%DA%A9%D9%84%D8%A7%D9%86%D8%B4%D9%87%D8%B1%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C",
+      "summary": "پایداری هوا، نبود وزش باد و فعالیت نداشتن سامانه‌های بارشی، آلودگی را برای پنجمین روز پیاپی در شهرها و مراکز جمعیتی کشور تشدید کرد و استان تهران با ۱۸ منطقه ناسالم در صدر مناطق آلوده قرار گرفت و شازند نیز به مرز وضعیت بسیار ناسالم رسید.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۱۰/۰۵ ۱۵:۴۸",
+      "timestamp": 1798300093,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "3ab97eb399b31d96d8bfda8bb383ce01",
+      "title": "رئیس‌جمهور: توسعه نامتناسب کشت در اراضی به تنش‌های آبی دامن زده است",
+      "link": "https://www.isna.ir/news/1405100502400/%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%86%D8%A7%D9%85%D8%AA%D9%86%D8%A7%D8%B3%D8%A8-%DA%A9%D8%B4%D8%AA-%D8%AF%D8%B1-%D8%A7%D8%B1%D8%A7%D8%B6%DB%8C-%D8%A8%D9%87-%D8%AA%D9%86%D8%B4-%D9%87%D8%A7%DB%8C-%D8%A2%D8%A8%DB%8C-%D8%AF%D8%A7%D9%85%D9%86-%D8%B2%D8%AF%D9%87",
+      "summary": "رئیس‌جمهور با اشاره به پیامدهای برداشت نادرست از منابع آب، استفاده غیراصولی از منابع خاک و توسعه نامتناسب کشت در اراضی گفت: تداوم این شیوه‌ها در سال‌های گذشته به بروز تنش‌های آبی، خشکی زاینده‌رود و پدیده فرونشست زمین در مناطقی از کشور، از جمله استان‌های اصفهان و لرستان، دامن زده است.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۵ ۱۵:۴۷",
+      "timestamp": 1798300034,
+      "categories": [
+        "climate_soil"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "b1ace59a0426edda1921dd3a80ea55cf",
+      "title": "پوستر دومین دوره نشان سبز و پایدار گردشگری ایران رونمایی شد | هتل‌ ها، راهنمایان و بوم‌ گردی‌ ها زیر ذره‌بین پایداری",
+      "link": "https://www.hamshahrionline.ir/news/1097934/%D9%BE%D9%88%D8%B3%D8%AA%D8%B1-%D8%AF%D9%88%D9%85%DB%8C%D9%86-%D8%AF%D9%88%D8%B1%D9%87-%D9%86%D8%B4%D8%A7%D9%86-%D8%B3%D8%A8%D8%B2-%D9%88-%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1-%DA%AF%D8%B1%D8%AF%D8%B4%DA%AF%D8%B1%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D8%B4%D8%AF",
+      "summary": "در نخستین روز هفته جاری، پوستر دومین دوره نشان سبز و پایدار گردشگری ایران با حضور معاون گردشگری وزارت میراث فرهنگی، گردشگری و صنایع دستی و جمعی از مدیران و فعالان حرفه‌ای این صنعت، در سالن خلیج فارس معاونت گردشگری رونمایی شد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۱۰/۰۵ ۱۵:۲۲",
+      "timestamp": 1798298547,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "1d6939201b4cdae360fc30f9738a6a02",
       "title": "سخنگوی ارتش: توافق در کوتاه مدت منتفی است/ دشمن در تلاش برای ایجاد فتنه جدید در کشور است",
@@ -299,20 +341,6 @@
       "is_critical": true
     },
     {
-      "id": "5b1e0592834ec0437aa606537da873d4",
-      "title": "پیام تبریک رئیس سازمان حفاظت محیط‌زیست به مناسبت ولادت حضرت علی(ع) و روز پدر",
-      "link": "https://www.irna.ir/news/86357298/%D9%BE%DB%8C%D8%A7%D9%85-%D8%AA%D8%A8%D8%B1%DB%8C%DA%A9-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%AD%D9%81%D8%A7%D8%B8%D8%AA-%D9%85%D8%AD%DB%8C%D8%B7-%D8%B2%DB%8C%D8%B3%D8%AA-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D9%88%D9%84%D8%A7%D8%AF%D8%AA-%D8%B9%D9%84%DB%8C-%D8%B9",
-      "summary": "تهران - ایرنا - معاون رئیس‌جمهور و رئیس سازمان حفاظت محیط‌زیست در پیامی فرارسیدن سالروز ولادت باسعادت حضرت علی(ع) و روز پدر و مرد را تبریک گفت.",
-      "source": "ایرنا",
-      "source_color": "#1565C0",
-      "published": "۱۴۰۵/۱۰/۰۲ ۰۷:۴۰",
-      "timestamp": 1798011638,
-      "categories": [
-        "governance"
-      ],
-      "is_critical": false
-    },
-    {
       "id": "5545d2f7e038764592d97c312bd1d841",
       "title": "دوربین‌های این جاده حتما جریمه می‌کنند | دیدن یوزپلنگ ها کنار جاده خوشحالی دارد؟",
       "link": "https://www.hamshahrionline.ir/news/1097043/%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D9%86-%D8%AC%D8%A7%D8%AF%D9%87-%D8%AD%D8%AA%D9%85%D8%A7-%D8%AC%D8%B1%DB%8C%D9%85%D9%87-%D9%85%DB%8C-%DA%A9%D9%86%D9%86%D8%AF-%D8%AF%DB%8C%D8%AF%D9%86-%DB%8C%D9%88%D8%B2%D9%BE%D9%84%D9%86%DA%AF-%D9%87%D8%A7-%DA%A9%D9%86%D8%A7%D8%B1",
@@ -452,34 +480,6 @@
       "categories": [
         "biodiversity",
         "governance"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "6f9a9991ffbd70ac47dafabb37bae7da",
-      "title": "حفر ۵۵۰ هزار چاه غیر مجاز در کشور | مسدود سازی سیم ‌کارت و حساب بانکی متخلفان آب | دو استان صدرنشین در چاه‌ غیرمجاز",
-      "link": "https://www.hamshahrionline.ir/news/1095621/%D8%AD%D9%81%D8%B1-%DB%B5%DB%B5%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%DA%86%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1-%D9%85%D8%AC%D8%A7%D8%B2-%D8%AF%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D9%85%D8%B3%D8%AF%D9%88%D8%AF-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B3%DB%8C%D9%85-%DA%A9%D8%A7%D8%B1%D8%AA-%D9%88-%D8%AD%D8%B3%D8%A7%D8%A8",
-      "summary": "بررسی‌ها نشان می‌دهد تعداد چاه‌های غیرمجاز در دوره‌های مختلف آماربرداری روند افزایشی داشته است.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۸ ۱۰:۵۰",
-      "timestamp": 1797677409,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "a6dde84e4553960d1dc17907344abe0e",
-      "title": "خبر خوش از دریاچه ارومیه | افزایش ۷۹ سانتی‌ متری تراز آب با بارندگی های اخیر",
-      "link": "https://www.hamshahrionline.ir/news/1095536/%D8%AE%D8%A8%D8%B1-%D8%AE%D9%88%D8%B4-%D8%A7%D8%B2-%D8%AF%D8%B1%DB%8C%D8%A7%DA%86%D9%87-%D8%A7%D8%B1%D9%88%D9%85%DB%8C%D9%87-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B7%DB%B9-%D8%B3%D8%A7%D9%86%D8%AA%DB%8C-%D9%85%D8%AA%D8%B1%DB%8C-%D8%AA%D8%B1%D8%A7%D8%B2-%D8%A2%D8%A8-%D8%A8%D8%A7-%D8%A8%D8%A7%D8%B1%D9%86%D8%AF%DA%AF%DB%8C",
-      "summary": "بارندگی هفته‌های اخیر در آذربایجان غربی، دریاچه ارومیه را پر آب کرد؛ در حال حاضر تراز دریاچه ارومیه به ۱۲۷۰ متر و ۶۱ سانتی‌متر رسیده است که نسبت به مدت مشابه سال گذشته ۷۹ سانتی‌متر افزایش یافته.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۷ ۰۸:۳۱",
-      "timestamp": 1797582703,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
