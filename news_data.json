@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۵ ۱۳:۰۱",
-  "generated_at": 1798290071,
+  "last_updated": "۱۴۰۵/۱۰/۰۵ ۱۴:۴۷",
+  "generated_at": 1798296471,
   "statistics": {
-    "total_count": 28,
+    "total_count": 27,
     "critical_count": 4,
-    "last24h_count": 7,
-    "top_category_24h": "💧 آب و تالاب (5 خبر)",
+    "last24h_count": 6,
+    "top_category_24h": "💧 آب و تالاب (4 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 12
+        "count": 11
       },
       {
         "id": "human_industrial",
@@ -67,7 +67,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 5,
+        "count": 4,
         "color": "#1a6b3a"
       }
     ]
@@ -168,20 +168,6 @@
       "timestamp": 1798279440,
       "categories": [
         "human_industrial"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "3651f7edf52df8fb25c728a504fab918",
-      "title": "روایتی از ۳۰۰ شب پاسداری از وطن",
-      "link": "https://www.isna.ir/news/1405100501849/%D8%B1%D9%88%D8%A7%DB%8C%D8%AA%DB%8C-%D8%A7%D8%B2-%DB%B3%DB%B0%DB%B0-%D8%B4%D8%A8-%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%88%D8%B7%D9%86",
-      "summary": "۳۰۰ شب از نخستین روزهایی که مردم حضور در میدان را آغاز کردند می‌گذرد؛ ۳۰۰ شب که برای هرکدام از حاضران می‌تواند روایت متفاوتی از انگیزه، امید، نگرانی و همراهی داشته باشد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۵ ۰۵:۵۶",
-      "timestamp": 1798264592,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
