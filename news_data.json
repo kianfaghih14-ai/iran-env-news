@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۵ ۱۶:۴۹",
-  "generated_at": 1798303779,
+  "last_updated": "۱۴۰۵/۱۰/۰۵ ۱۸:۵۶",
+  "generated_at": 1798311405,
   "statistics": {
-    "total_count": 27,
+    "total_count": 25,
     "critical_count": 4,
-    "last24h_count": 9,
-    "top_category_24h": "💧 آب و تالاب (5 خبر)",
+    "last24h_count": 5,
+    "top_category_24h": "💧 آب و تالاب (3 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 10
+        "count": 9
       },
       {
         "id": "human_industrial",
@@ -24,7 +24,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 9
+        "count": 8
       },
       {
         "id": "climate_soil",
@@ -67,7 +67,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 5,
+        "count": 3,
         "color": "#1a6b3a"
       }
     ]
@@ -182,34 +182,6 @@
       "timestamp": 1798283875,
       "categories": [
         "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "c0621b023a231e764704cd76e61e3f88",
-      "title": "پیوند ملت، پشتیبانی بی‌بدیل در عقبه و خط‌شکنان بیدار در سنگر معادله‌ای شکست ناپذیر است",
-      "link": "https://www.isna.ir/news/1405100502218/%D8%B3%D8%B1%D8%AF%D8%A7%D8%B1-%DA%A9%D8%B1%D9%85%DB%8C-%D9%BE%DB%8C%D9%88%D9%86%D8%AF-%D9%85%D9%84%D8%AA-%D8%A8%D8%B5%DB%8C%D8%B1-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D8%A8%DB%8C-%D8%A8%D8%AF%DB%8C%D9%84-%D9%88-%D8%AE%D8%B7-%D8%B4%DA%A9%D9%86%D8%A7%D9%86-%D8%A8%DB%8C%D8%AF%D8%A7%D8%B1",
-      "summary": "فرمانده نیروی زمینی سپاه پاسداران انقلاب اسلامی در پیامی خطاب به مردم مازندران، با تجلیل از حضور حماسه‌ساز و ایستادگی ۳۰۰ روزه مردم دیار علویان در میادین دفاع از کیان ایران اسلامی و بر سر عهد خونخواهی قائد شهید امت، گفت: پیوند ناگسستنی ملتی بصیر در میدان، پشتیبانی بی‌بدیل در عقبه و خط‌شکنانی بیدار در سنگر معادله‌ای شکست‌ناپذیر است که به یاری خداوند، بشارت نصرت قطعی الهی را در پی دارد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۵ ۱۰:۴۸",
-      "timestamp": 1798282083,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "fefbd23a9b38ffd1183c0f122f8a8a9a",
-      "title": "عضو کمیسیون صنایع: توسعه حمل‌ونقل عمومی و انتقال صنایع آلاینده راهکار کاهش آلودگی هواست",
-      "link": "https://www.isna.ir/news/1405100502003/%D8%B9%D8%B6%D9%88-%DA%A9%D9%85%DB%8C%D8%B3%DB%8C%D9%88%D9%86-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%AD%D9%85%D9%84-%D9%88%D9%86%D9%82%D9%84-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D9%88-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%A2%D9%84%D8%A7%DB%8C%D9%86%D8%AF%D9%87",
-      "summary": "یک عضو کمیسیون صنایع و معادن مجلس با تاکید بر ضرورت مقابله با آلودگی هوای تهران، گفت: توسعه حمل‌ونقل عمومی و کاهش آلایندگی خودروها در کنار انتقال صنایع انرژی‌بر و آلاینده از اطراف پایتخت، از راهکارهای کاهش آلودگی هوا است.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۵ ۱۰:۰۴",
-      "timestamp": 1798279440,
-      "categories": [
-        "human_industrial"
       ],
       "is_critical": false
     },
