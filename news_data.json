@@ -1,10 +1,10 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۵ ۰۷:۱۱",
-  "generated_at": 1798269104,
+  "last_updated": "۱۴۰۵/۱۰/۰۵ ۰۸:۵۶",
+  "generated_at": 1798275367,
   "statistics": {
-    "total_count": 29,
-    "critical_count": 6,
+    "total_count": 28,
+    "critical_count": 5,
     "last24h_count": 5,
     "top_category_24h": "💧 آب و تالاب (3 خبر)",
     "category_distribution": [
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 13
+        "count": 12
       },
       {
         "id": "human_industrial",
@@ -66,14 +66,14 @@
         "color": "#1565C0"
       },
       {
-        "name": "ایسنا",
-        "count": 2,
-        "color": "#1a6b3a"
-      },
-      {
         "name": "خبرآنلاین",
         "count": 2,
         "color": "#006064"
+      },
+      {
+        "name": "ایسنا",
+        "count": 1,
+        "color": "#1a6b3a"
       }
     ]
   },
@@ -189,20 +189,6 @@
         "biodiversity"
       ],
       "is_critical": false
-    },
-    {
-      "id": "275fa4469d1acd36fa926c31e5c8e5ae",
-      "title": "پیام تبریک سپاه به مردم آمریکا",
-      "link": "https://www.isna.ir/news/1405100401393/%D9%BE%DB%8C%D8%A7%D9%85-%D8%AA%D8%A8%D8%B1%DB%8C%DA%A9-%D8%B3%D9%BE%D8%A7%D9%87-%D8%A8%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7",
-      "summary": "سپاه پاسداران انقلاب اسلامی ضمن تبریک فرا رسیدن سال نو میلادی به مردم آمریکا تاکید کرد:پیام روشن آرای شما این بود که از عاملان بمباران یک مدرسه ابتدایی در میناب ایران را که به شهادت کودکان معصوم ایرانی انجامید، و نیز مسئولان حمله بی‌دلیل به یک ورزشگاه در لامرد ایران بیزارید.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۴ ۰۶:۵۶",
-      "timestamp": 1798181761,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": true
     },
     {
       "id": "fe7385b42ae77e1e74ace4c389554254",
