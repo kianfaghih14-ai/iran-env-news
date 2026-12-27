@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۶ ۱۴:۴۷",
-  "generated_at": 1798382862,
+  "last_updated": "۱۴۰۵/۱۰/۰۶ ۱۶:۴۹",
+  "generated_at": 1798390145,
   "statistics": {
     "total_count": 39,
     "critical_count": 7,
-    "last24h_count": 8,
-    "top_category_24h": "💧 آب و تالاب (5 خبر)",
+    "last24h_count": 7,
+    "top_category_24h": "💧 آب و تالاب (3 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 12
+        "count": 11
       },
       {
         "id": "human_industrial",
@@ -66,14 +66,14 @@
         "color": "#78350f"
       },
       {
-        "name": "ایسنا",
+        "name": "ایرنا",
         "count": 4,
-        "color": "#1a6b3a"
+        "color": "#1565C0"
       },
       {
-        "name": "ایرنا",
+        "name": "ایسنا",
         "count": 3,
-        "color": "#1565C0"
+        "color": "#1a6b3a"
       }
     ]
   },
@@ -121,6 +121,34 @@
   ],
   "news": [
     {
+      "id": "c7c56db351ff199d5ec3bf9fffc161f6",
+      "title": "زاگرس چشم‌ انتظار بلوط‌ های تازه | ۴۰۰ نفر از مردم سرپل ‌ذهاب برای حفظ زاگرس بلوط کاشتند",
+      "link": "https://www.hamshahrionline.ir/news/1098298/%D8%B2%D8%A7%DA%AF%D8%B1%D8%B3-%DA%86%D8%B4%D9%85-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%A8%D9%84%D9%88%D8%B7-%D9%87%D8%A7%DB%8C-%D8%AA%D8%A7%D8%B2%D9%87-%DB%B4%DB%B0%DB%B0-%D9%86%D9%81%D8%B1-%D8%A7%D8%B2-%D9%85%D8%B1%D8%AF%D9%85-%D8%B3%D8%B1%D9%BE%D9%84-%D8%B0%D9%87%D8%A7%D8%A8",
+      "summary": "حدود ۴۰۰ نفر از مردم سرپل ‌ذهاب در حرکتی خودجوش گرد هم آمدند و برای حفاظت از جنگل‌های زاگرس بذر بلوط کاشتند.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۱۰/۰۶ ۱۶:۱۸",
+      "timestamp": 1798388310,
+      "categories": [
+        "climate_soil"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "e6d08b682f110702c178863754a1e574",
+      "title": "مصوبه دولت برای جایگزینی مازوت کم‌گوگرد در استان‌های اصفهان و مرکزی",
+      "link": "https://www.irna.ir/news/86360775/%D9%85%D8%B5%D9%88%D8%A8%D9%87-%D8%AF%D9%88%D9%84%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86%DB%8C-%D9%85%D8%A7%D8%B2%D9%88%D8%AA-%DA%A9%D9%85-%DA%AF%D9%88%DA%AF%D8%B1%D8%AF-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D9%88",
+      "summary": "تهران- ایرنا- هیات وزیران با هدف کاهش آلایندگی هوا و کنترل انتشار آلاینده‌ها، استفاده از مازوت کم‌گوگرد به‌جای مازوت معمولی را در استان‌های اصفهان و مرکزی به تصویب رساند.",
+      "source": "ایرنا",
+      "source_color": "#1565C0",
+      "published": "۱۴۰۵/۱۰/۰۶ ۱۴:۴۶",
+      "timestamp": 1798382784,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": true
+    },
+    {
       "id": "05803e938515a57a37abbe04190c664c",
       "title": "بیانیه جبهه ایستادگی ایران اسلامی به مناسبت ۳۰۰ شب تجمع حماسی مردم",
       "link": "https://www.isna.ir/news/1405100603188/%D8%A8%DB%8C%D8%A7%D9%86%DB%8C%D9%87-%D8%AC%D8%A8%D9%87%D9%87-%D8%A7%DB%8C%D8%B3%D8%AA%D8%A7%D8%AF%DA%AF%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%DB%B3%DB%B0%DB%B0-%D8%B4%D8%A8-%D8%AA%D8%AC%D9%85%D8%B9-%D8%AD%D9%85%D8%A7%D8%B3%DB%8C",
@@ -159,20 +187,6 @@
       "timestamp": 1798375555,
       "categories": [
         "governance"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "f1bfd27da6547e65328768fba7a1576c",
-      "title": "انفجار دو نفتکش متخلف در شمال جزیره غنم و غرب تنگه هرمز",
-      "link": "https://www.isna.ir/news/1405100602956/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D9%88-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AF%D8%B1-%D8%B4%D9%85%D8%A7%D9%84-%D8%AC%D8%B2%DB%8C%D8%B1%D9%87-%D8%BA%D9%86%D9%85-%D9%88-%D8%BA%D8%B1%D8%A8-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2",
-      "summary": "نیروی دریایی سپاه پاسداران انقلاب اسلامی از انفجار دو نفتکش متخلف در شمال جزیره غنم و غرب تنگه هرمز خبر داد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۶ ۰۹:۵۶",
-      "timestamp": 1798365400,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
@@ -413,21 +427,6 @@
       "timestamp": 1797778280,
       "categories": [
         "human_industrial"
-      ],
-      "is_critical": true
-    },
-    {
-      "id": "fd7de645c0fe070e169732708b3cbee7",
-      "title": "سلماس در صدر شهرهای آلوده | پیش بینی افزایش آلودگی هوا در کلانشهرها",
-      "link": "https://www.hamshahrionline.ir/news/1096015/%D8%B3%D9%84%D9%85%D8%A7%D8%B3-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1%D9%87%D8%A7%DB%8C-%D8%A2%D9%84%D9%88%D8%AF%D9%87-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7-%D8%AF%D8%B1-%DA%A9%D9%84%D8%A7%D9%86%D8%B4%D9%87%D8%B1%D9%87%D8%A7",
-      "summary": "بخش‌های گسترده‌ای از ایران در شبانه‌ روز گذشته هوای پاک تا قابل قبول را تجربه کردند. با این حال چند کانون صنعتی و گردوغبار همچنان در وضعیت ناسالم قرار داشتند و سلماس در استان آذربایجان غربی با ثبت شاخص خطرناک ۳۵۹ آلوده‌ترین شهر ایران شد.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۸ ۱۳:۰۶",
-      "timestamp": 1797685582,
-      "categories": [
-        "human_industrial",
-        "climate_soil"
       ],
       "is_critical": true
     },
