@@ -1,9 +1,9 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۶ ۰۳:۰۰",
-  "generated_at": 1798340448,
+  "last_updated": "۱۴۰۵/۱۰/۰۶ ۰۵:۰۱",
+  "generated_at": 1798347708,
   "statistics": {
-    "total_count": 25,
+    "total_count": 24,
     "critical_count": 4,
     "last24h_count": 5,
     "top_category_24h": "💧 آب و تالاب (3 خبر)",
@@ -42,7 +42,7 @@
         "icon": "⚖️",
         "color": "#7c3aed",
         "bg": "#f5f3ff",
-        "count": 4
+        "count": 3
       },
       {
         "id": "biodiversity",
@@ -51,7 +51,7 @@
         "icon": "🐆",
         "color": "#059669",
         "bg": "#ecfdf5",
-        "count": 3
+        "count": 2
       }
     ],
     "source_distribution": [
@@ -67,7 +67,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 3,
+        "count": 2,
         "color": "#1a6b3a"
       }
     ]
@@ -115,6 +115,20 @@
     }
   ],
   "news": [
+    {
+      "id": "84b52666d6dd3b39cf57c6fb69215988",
+      "title": "باران به سرعت به ایران بازگشت  | به زودی ؛ دوره بارشی شدید در کشور | نخستین موج فردا از راه می رسد",
+      "link": "https://www.hamshahrionline.ir/news/1098024/%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%B3%D8%B1%D8%B9%D8%AA-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A8%D9%87-%D8%B2%D9%88%D8%AF%DB%8C-%D8%AF%D9%88%D8%B1%D9%87-%D8%A8%D8%A7%D8%B1%D8%B4%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1",
+      "summary": "سامانه‌های هواشناسی از دوره بارشی شدید در ایران با تمرکز بارش‌ها بر رشته‌کوه زاگرس خبر می‌دهند.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۱۰/۰۶ ۰۴:۰۵",
+      "timestamp": 1798344356,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "5d0c4e470773c574e5a707c89eba672a",
       "title": "تهران در صدر استان‌ های آلوده | تداوم آلودگی هوای کلانشهرها برای پنجمین روز پیاپی",
@@ -166,20 +180,6 @@
       "source_color": "#1a6b3a",
       "published": "۱۴۰۵/۱۰/۰۵ ۱۱:۱۸",
       "timestamp": 1798283936,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "699b70dcdc6035609e395c18747e6882",
-      "title": "سردار محبی: تاکنون خنثی‌سازی بیش از ۲۲۸ اقدام به هواپیماربایی با موفقیت انجام شده است",
-      "link": "https://www.isna.ir/news/1405100502252/%D8%B3%D8%B1%D8%AF%D8%A7%D8%B1-%D9%85%D8%AD%D8%A8%DB%8C-%D8%AA%D8%A7%DA%A9%D9%86%D9%88%D9%86-%D8%AE%D9%86%D8%AB%DB%8C-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B2%DB%B2%DB%B8-%D8%A7%D9%82%D8%AF%D8%A7%D9%85-%D8%A8%D9%87-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7%D8%B1%D8%A8%D8%A7%DB%8C%DB%8C",
-      "summary": "سخنگوی سپاه پاسداران اعلام کرد: از سال ۱۳۶۳ تاکنون، بیش از ۲۲۸ اقدام به هواپیماربایی ثبت شده که بیش از ۲۰۰ مورد در زمین و پیش از ورود به فرودگاه یا قبل از ورود به هواپیما کشف و خنثی و ۲۸ مورد دیگر در حین پرواز با وجود درگیری‌ها، مهار و خنثی شد تا دستاورد بی‌نظیر در تاریخ ثبت شود.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۵ ۱۱:۱۷",
-      "timestamp": 1798283875,
       "categories": [
         "wetlands_marine"
       ],
@@ -439,21 +439,6 @@
         "climate_soil"
       ],
       "is_critical": true
-    },
-    {
-      "id": "2365087e7bed9586ed877a4d1f681a02",
-      "title": "دختران هم محیط‌بان می‌ شوند؟ | گرایش‌ های جدید محیط‌ زیستی به دانشگاه می ‌آیند",
-      "link": "https://www.hamshahrionline.ir/news/1095617/%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86-%D9%87%D9%85-%D9%85%D8%AD%DB%8C%D8%B7-%D8%A8%D8%A7%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF-%DA%AF%D8%B1%D8%A7%DB%8C%D8%B4-%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%85%D8%AD%DB%8C%D8%B7-%D8%B2%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87",
-      "summary": "دختران علاقه‌مند به طبیعت می‌توانند از سال آینده در رشته‌های کاردانی محیط ‌زیست با گرایش اکوتوریسم و آموزش محیط‌زیست ادامه تحصیل دهند.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۸ ۱۰:۵۰",
-      "timestamp": 1797677425,
-      "categories": [
-        "biodiversity",
-        "governance"
-      ],
-      "is_critical": false
     },
     {
       "id": "ce936090c37a9c2de1a2510fd9b7d60e",
