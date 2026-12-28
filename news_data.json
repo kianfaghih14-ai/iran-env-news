@@ -1,11 +1,11 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۷ ۰۳:۰۰",
-  "generated_at": 1798426814,
+  "last_updated": "۱۴۰۵/۱۰/۰۷ ۰۵:۲۰",
+  "generated_at": 1798435258,
   "statistics": {
-    "total_count": 39,
+    "total_count": 38,
     "critical_count": 7,
-    "last24h_count": 7,
+    "last24h_count": 6,
     "top_category_24h": "💧 آب و تالاب (3 خبر)",
     "category_distribution": [
       {
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 11
+        "count": 12
       },
       {
         "id": "human_industrial",
@@ -24,25 +24,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 10
-      },
-      {
-        "id": "governance",
-        "label": "حکمرانی، حقوقی و محیط‌بانی",
-        "short": "حکمرانی",
-        "icon": "⚖️",
-        "color": "#7c3aed",
-        "bg": "#f5f3ff",
         "count": 9
-      },
-      {
-        "id": "biodiversity",
-        "label": "تنوع زیستی و حیات وحش",
-        "short": "حیات وحش",
-        "icon": "🐆",
-        "color": "#059669",
-        "bg": "#ecfdf5",
-        "count": 7
       },
       {
         "id": "climate_soil",
@@ -51,6 +33,24 @@
         "icon": "🌡️",
         "color": "#d97706",
         "bg": "#fffbeb",
+        "count": 8
+      },
+      {
+        "id": "governance",
+        "label": "حکمرانی، حقوقی و محیط‌بانی",
+        "short": "حکمرانی",
+        "icon": "⚖️",
+        "color": "#7c3aed",
+        "bg": "#f5f3ff",
+        "count": 8
+      },
+      {
+        "id": "biodiversity",
+        "label": "تنوع زیستی و حیات وحش",
+        "short": "حیات وحش",
+        "icon": "🐆",
+        "color": "#059669",
+        "bg": "#ecfdf5",
         "count": 7
       }
     ],
@@ -72,7 +72,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 3,
+        "count": 2,
         "color": "#1a6b3a"
       }
     ]
@@ -120,6 +120,21 @@
     }
   ],
   "news": [
+    {
+      "id": "e94498c139fe9aacf2228a99e249a6ac",
+      "title": "آماده‌باش در ۱۶ استان ؛‌ بارش شدید برف و کولاک | استانهای در معرض سامانه بارشی قوی",
+      "link": "https://www.hamshahrionline.ir/news/1098379/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D8%AF%D8%B1-%DB%B1%DB%B6-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%A8%D8%B1%D9%81-%D9%88-%DA%A9%D9%88%D9%84%D8%A7%DA%A9-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1",
+      "summary": "سخنگوی سازمان مدیریت بحران کشور اعلام کرد: با تشدید فعالیت سامانه‌های بارشی از دوشنبه تا پنج‌شنبه، تمهیدات لازم برای مقابله با مخاطراتی همچون سیلاب، آب‌گرفتگی، بارش شدید برف و کولاک، انسداد راه‌ها و اختلال در شبکه‌های خدمات‌رسان در دستور کار قرار گرفته است.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۱۰/۰۷ ۰۳:۵۷",
+      "timestamp": 1798430267,
+      "categories": [
+        "wetlands_marine",
+        "climate_soil"
+      ],
+      "is_critical": true
+    },
     {
       "id": "c7c56db351ff199d5ec3bf9fffc161f6",
       "title": "زاگرس چشم‌ انتظار بلوط‌ های تازه | ۴۰۰ نفر از مردم سرپل ‌ذهاب برای حفظ زاگرس بلوط کاشتند",
@@ -175,20 +190,6 @@
         "human_industrial"
       ],
       "is_critical": true
-    },
-    {
-      "id": "aaf902f320b9cceb5c17395c7bb891e2",
-      "title": "۳ عضو کمیسیون کشاورزی مجلس در کمیسیون تلفیق بودجه ۱۴۰۶ انتخاب شدند",
-      "link": "https://www.isna.ir/news/1405100603126/%DB%B3-%D8%B9%D8%B6%D9%88-%DA%A9%D9%85%DB%8C%D8%B3%DB%8C%D9%88%D9%86-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C-%D9%85%D8%AC%D9%84%D8%B3-%D8%AF%D8%B1-%DA%A9%D9%85%DB%8C%D8%B3%DB%8C%D9%88%D9%86-%D8%AA%D9%84%D9%81%DB%8C%D9%82-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8",
-      "summary": "کمیسیون کشاورزی، آب، منابع طبیعی و محیط زیست مجلس شورای اسلامی، سه عضو خود برای حضور در کمیسیون تلفیق بودجه سال ۱۴۰۶ را انتخاب کرد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۶ ۱۲:۴۵",
-      "timestamp": 1798375555,
-      "categories": [
-        "governance"
-      ],
-      "is_critical": false
     },
     {
       "id": "d3b21177cf7852b2a9b805cf4259ab90",
@@ -415,20 +416,6 @@
         "governance"
       ],
       "is_critical": false
-    },
-    {
-      "id": "b564d2f4d9015b12a1545239ec34a084",
-      "title": "هوای خطرناک در شهر شمالی | پیش بینی افزایش آلودگی هوا کلانشهرها",
-      "link": "https://www.hamshahrionline.ir/news/1096401/%D9%87%D9%88%D8%A7%DB%8C-%D8%AE%D8%B7%D8%B1%D9%86%D8%A7%DA%A9-%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1-%D8%B4%D9%85%D8%A7%D9%84%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7-%DA%A9%D9%84%D8%A7%D9%86%D8%B4%D9%87%D8%B1%D9%87%D8%A7",
-      "summary": "بخش‌های گسترده‌ای از ایران در شبانه‌روز گذشته هوای پاک تا قابل قبول داشتند و آلودگی هوا در بیشتر مناطق فروکش کرد. با این حال، رودبار در استان گیلان با ثبت شاخص خطرناک ۳۶۸، آلوده‌ترین شهر کشور شد و چند نقطه دیگر نیز شرایط ناسالم را تجربه کردند.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۰۹/۲۹ ۱۴:۵۱",
-      "timestamp": 1797778280,
-      "categories": [
-        "human_industrial"
-      ],
-      "is_critical": true
     },
     {
       "id": "ce936090c37a9c2de1a2510fd9b7d60e",
