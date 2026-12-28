@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۷ ۰۷:۴۱",
-  "generated_at": 1798443714,
+  "last_updated": "۱۴۰۵/۱۰/۰۷ ۰۹:۱۶",
+  "generated_at": 1798449368,
   "statistics": {
-    "total_count": 37,
+    "total_count": 38,
     "critical_count": 6,
-    "last24h_count": 4,
-    "top_category_24h": "💧 آب و تالاب (2 خبر)",
+    "last24h_count": 5,
+    "top_category_24h": "💧 آب و تالاب (3 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 12
+        "count": 13
       },
       {
         "id": "human_industrial",
@@ -72,7 +72,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 1,
+        "count": 2,
         "color": "#1a6b3a"
       }
     ]
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "7cc68e47ce6a24bd8a120000b0b5a77e",
+      "title": "تلاش می‌شود سهم فرهنگیان از افزایش حقوق در بودجه ۱۴۰۶ به ۸۰ درصد برسد",
+      "link": "https://www.isna.ir/news/1405100703668/%D8%AA%D9%84%D8%A7%D8%B4-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D8%B3%D9%87%D9%85-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AD%D9%82%D9%88%D9%82-%D8%AF%D8%B1-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%A8%D9%87-%DB%B8%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF",
+      "summary": "نایب رئیس کمیسیون آموزش و تحقیقات مجلس شورای اسلامی با تاکید بر ضرورت بهبود وضعیت معیشتی فرهنگیان، از تلاش برای افزایش حقوق ۸۰ درصدی فرهنگیان در بودجه ۱۴۰۶ خبر داد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۷ ۰۸:۳۷",
+      "timestamp": 1798447068,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "b41e2fe6fa9e59b872400fbf94ef7b44",
       "title": "سردار موسوی: دشمن در اخلال امنیت صنعت هوانوردی ایران ناکام مانده است",
