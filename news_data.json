@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۷ ۰۵:۲۰",
-  "generated_at": 1798435258,
+  "last_updated": "۱۴۰۵/۱۰/۰۷ ۰۷:۴۱",
+  "generated_at": 1798443714,
   "statistics": {
-    "total_count": 38,
-    "critical_count": 7,
-    "last24h_count": 6,
-    "top_category_24h": "💧 آب و تالاب (3 خبر)",
+    "total_count": 37,
+    "critical_count": 6,
+    "last24h_count": 4,
+    "top_category_24h": "💧 آب و تالاب (2 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -24,7 +24,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 9
+        "count": 8
       },
       {
         "id": "climate_soil",
@@ -72,7 +72,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 2,
+        "count": 1,
         "color": "#1a6b3a"
       }
     ]
@@ -121,6 +121,20 @@
   ],
   "news": [
     {
+      "id": "b41e2fe6fa9e59b872400fbf94ef7b44",
+      "title": "سردار موسوی: دشمن در اخلال امنیت صنعت هوانوردی ایران ناکام مانده است",
+      "link": "https://www.isna.ir/news/1405100703555/%D8%B3%D8%B1%D8%AF%D8%A7%D8%B1-%D9%85%D9%88%D8%B3%D9%88%DB%8C-%D8%AF%D8%B4%D9%85%D9%86-%D8%AF%D8%B1-%D8%A7%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D8%B5%D9%86%D8%B9%D8%AA-%D9%87%D9%88%D8%A7%D9%86%D9%88%D8%B1%D8%AF%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%86%D8%A7%DA%A9%D8%A7%D9%85-%D9%85%D8%A7%D9%86%D8%AF%D9%87",
+      "summary": "معاون هماهنگ‌کننده سپاه حفاظت و امنیت با اشاره به سابقه حضور سپاه پاسداران در فرودگاه‌های کشور پس از پیروزی انقلاب اسلامی و ناکامی دشمن در ایجاد اختلال در صنعت هوانوردی کشور، گفت: تامین امنیت صنعت هوانوردی مسئولیتی مشارکتی است.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۷ ۰۷:۱۴",
+      "timestamp": 1798442080,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
       "id": "e94498c139fe9aacf2228a99e249a6ac",
       "title": "آماده‌باش در ۱۶ استان ؛‌ بارش شدید برف و کولاک | استانهای در معرض سامانه بارشی قوی",
       "link": "https://www.hamshahrionline.ir/news/1098379/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D8%AF%D8%B1-%DB%B1%DB%B6-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%A8%D8%B1%D9%81-%D9%88-%DA%A9%D9%88%D9%84%D8%A7%DA%A9-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1",
@@ -158,34 +172,6 @@
       "source_color": "#1565C0",
       "published": "۱۴۰۵/۱۰/۰۶ ۱۴:۴۶",
       "timestamp": 1798382784,
-      "categories": [
-        "human_industrial"
-      ],
-      "is_critical": true
-    },
-    {
-      "id": "05803e938515a57a37abbe04190c664c",
-      "title": "بیانیه جبهه ایستادگی ایران اسلامی به مناسبت ۳۰۰ شب تجمع حماسی مردم",
-      "link": "https://www.isna.ir/news/1405100603188/%D8%A8%DB%8C%D8%A7%D9%86%DB%8C%D9%87-%D8%AC%D8%A8%D9%87%D9%87-%D8%A7%DB%8C%D8%B3%D8%AA%D8%A7%D8%AF%DA%AF%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%DB%B3%DB%B0%DB%B0-%D8%B4%D8%A8-%D8%AA%D8%AC%D9%85%D8%B9-%D8%AD%D9%85%D8%A7%D8%B3%DB%8C",
-      "summary": "جبهه ایستادگی ایران اسلامی به مناسبت سیصدمین شب تجمعات حماسی و حضور آگاهانه مردم ایران اسلامی با صدور بیانیه‌ای بر تجدید عهد با ولایت مطلقه فقیه و رهبری انقلاب اسلامی، حمایت از نیروهای مسلح، ایستادگی در برابر سیاست‌های مداخله‌جویانه آمریکا و رژیم صهیونیستی، پاسداری از انسجام ملی و توجه به سرمایه اجتماعی تاکید کرد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۶ ۱۴:۱۰",
-      "timestamp": 1798380658,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "88d85e16961ce177e5f934f3ef437474",
-      "title": "جایگزینی مازوت کم‌گوگرد به‌جای مازوت در استان‌های اصفهان و مرکزی",
-      "link": "https://www.isna.ir/news/1405100603178/%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86%DB%8C-%D9%85%D8%A7%D8%B2%D9%88%D8%AA-%DA%A9%D9%85-%DA%AF%D9%88%DA%AF%D8%B1%D8%AF-%D8%A8%D9%87-%D8%AC%D8%A7%DB%8C-%D9%85%D8%A7%D8%B2%D9%88%D8%AA-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D9%88-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C",
-      "summary": "سخنگوی دولت از تصویب جایگزینی مازوت کم‌گوگرد به‌جای مازوت در استان‌های اصفهان و مرکزی در جلسه امروز هیئت دولت خبر داد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۶ ۱۳:۵۵",
-      "timestamp": 1798379733,
       "categories": [
         "human_industrial"
       ],
