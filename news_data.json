@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۸ ۱۹:۰۶",
-  "generated_at": 1798571171,
+  "last_updated": "۱۴۰۵/۱۰/۰۸ ۲۰:۵۵",
+  "generated_at": 1798577730,
   "statistics": {
     "total_count": 39,
     "critical_count": 5,
-    "last24h_count": 8,
-    "top_category_24h": "💧 آب و تالاب (3 خبر)",
+    "last24h_count": 9,
+    "top_category_24h": "🌡️ اقلیم و خاک (3 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -24,7 +24,7 @@
         "icon": "🌡️",
         "color": "#d97706",
         "bg": "#fffbeb",
-        "count": 10
+        "count": 11
       },
       {
         "id": "governance",
@@ -42,7 +42,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 7
+        "count": 8
       },
       {
         "id": "biodiversity",
@@ -51,7 +51,7 @@
         "icon": "🐆",
         "color": "#059669",
         "bg": "#ecfdf5",
-        "count": 7
+        "count": 6
       }
     ],
     "source_distribution": [
@@ -120,6 +120,21 @@
     }
   ],
   "news": [
+    {
+      "id": "b429a3bd7d5e744422a0bf3e126963ed",
+      "title": "کاهش نسبی آلودگی هوا در کشور | گچساران در گرد و غبار فرو رفت",
+      "link": "https://www.hamshahrionline.ir/news/1099079/%DA%A9%D8%A7%D9%87%D8%B4-%D9%86%D8%B3%D8%A8%DB%8C-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7-%D8%AF%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%DA%AF%DA%86%D8%B3%D8%A7%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%DA%AF%D8%B1%D8%AF-%D9%88-%D8%BA%D8%A8%D8%A7%D8%B1-%D9%81%D8%B1%D9%88-%D8%B1%D9%81%D8%AA",
+      "summary": "طی شبانه روز گذشته از شدت آلودگی هوا در بخش‌هایی از کشور اندکی کاسته شد، اما تهران همچنان هوای ناسالم برای همه گروه‌های سنی داشت. در این میان، گچساران با افزایش گردوغبار و ثبت شاخص ۲۵۳ آلوده‌ترین شهر ایران شد و مشهد نیز با افزایش ایستگاه‌های ناسالم، میانگین ناسالم برای همه را پشت سرگذاشت.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۱۰/۰۸ ۱۹:۱۵",
+      "timestamp": 1798571705,
+      "categories": [
+        "human_industrial",
+        "climate_soil"
+      ],
+      "is_critical": false
+    },
     {
       "id": "d7762911143d674a8a6193094fb241f7",
       "title": "با دستور اژه‌ای به دادستان، شریعتمداری از هلدینگ خلیج فارس کنار گذاشته شد",
@@ -429,20 +444,6 @@
         "human_industrial"
       ],
       "is_critical": true
-    },
-    {
-      "id": "5545d2f7e038764592d97c312bd1d841",
-      "title": "دوربین‌های این جاده حتما جریمه می‌کنند | دیدن یوزپلنگ ها کنار جاده خوشحالی دارد؟",
-      "link": "https://www.hamshahrionline.ir/news/1097043/%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D9%86-%D8%AC%D8%A7%D8%AF%D9%87-%D8%AD%D8%AA%D9%85%D8%A7-%D8%AC%D8%B1%DB%8C%D9%85%D9%87-%D9%85%DB%8C-%DA%A9%D9%86%D9%86%D8%AF-%D8%AF%DB%8C%D8%AF%D9%86-%DB%8C%D9%88%D8%B2%D9%BE%D9%84%D9%86%DA%AF-%D9%87%D8%A7-%DA%A9%D9%86%D8%A7%D8%B1",
-      "summary": "ویدئوی دیده شدن یک یوزپلنگ مادر به همراه سه توله‌اش در حاشیه جاده میامی-عباس‌آباد و ذوق‌زدگی صدرا، کودکی که به آرزوی دیدن یوزپلنگ در طبیعت رسیده بود، این روزها در شبکه‌های اجتماعی دست‌به‌دست می‌شود؛ اما پشت این تصویر خوشحال‌کننده، مخاطراتی برای یوزها نهفته که رفع آنها نیازمند بودجه است.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۱۰/۰۱ ۱۵:۴۷",
-      "timestamp": 1797954426,
-      "categories": [
-        "biodiversity"
-      ],
-      "is_critical": false
     },
     {
       "id": "b992009f30f61b9b4ff976ce955f9b88",
