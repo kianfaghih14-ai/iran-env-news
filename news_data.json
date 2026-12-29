@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۸ ۰۲:۰۱",
-  "generated_at": 1798509691,
+  "last_updated": "۱۴۰۵/۱۰/۰۸ ۰۴:۱۰",
+  "generated_at": 1798517420,
   "statistics": {
-    "total_count": 44,
+    "total_count": 43,
     "critical_count": 6,
-    "last24h_count": 12,
-    "top_category_24h": "💧 آب و تالاب (5 خبر)",
+    "last24h_count": 10,
+    "top_category_24h": "💧 آب و تالاب (4 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -33,7 +33,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 9
+        "count": 8
       },
       {
         "id": "governance",
@@ -42,7 +42,7 @@
         "icon": "⚖️",
         "color": "#7c3aed",
         "bg": "#f5f3ff",
-        "count": 9
+        "count": 8
       },
       {
         "id": "biodiversity",
@@ -67,7 +67,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 8,
+        "count": 7,
         "color": "#1a6b3a"
       },
       {
@@ -257,21 +257,6 @@
       "timestamp": 1798460989,
       "categories": [
         "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "4a5710b9767abf9c03a308eb49ae9e97",
-      "title": "درخواست نماینده مجلس برای تعیین سهم گرمسار از عوارض آلایندگی صنایع تهران",
-      "link": "https://www.isna.ir/news/1405100703879/%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA-%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D9%85%D8%AC%D9%84%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D8%B3%D9%87%D9%85-%DA%AF%D8%B1%D9%85%D8%B3%D8%A7%D8%B1-%D8%A7%D8%B2-%D8%B9%D9%88%D8%A7%D8%B1%D8%B6-%D8%A2%D9%84%D8%A7%DB%8C%D9%86%D8%AF%DA%AF%DB%8C",
-      "summary": "نماینده مردم گرمسار و آرادان در مجلس شورای اسلامی از مکاتبه با رئیس سازمان حفاظت محیط زیست کشور برای بررسی تاثیر صنایع آلاینده استان تهران بر کیفیت هوای گرمسار و تعیین سهم این شهرستان از عوارض آلایندگی خبر داد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۷ ۱۱:۴۶",
-      "timestamp": 1798458418,
-      "categories": [
-        "human_industrial",
-        "governance"
       ],
       "is_critical": false
     },
