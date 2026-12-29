@@ -1,11 +1,11 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۸ ۱۱:۰۱",
-  "generated_at": 1798542063,
+  "last_updated": "۱۴۰۵/۱۰/۰۸ ۱۳:۱۰",
+  "generated_at": 1798549846,
   "statistics": {
-    "total_count": 35,
+    "total_count": 36,
     "critical_count": 6,
-    "last24h_count": 5,
+    "last24h_count": 6,
     "top_category_24h": "🌡️ اقلیم و خاک (2 خبر)",
     "category_distribution": [
       {
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 9
+        "count": 10
       },
       {
         "id": "climate_soil",
@@ -72,7 +72,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 1,
+        "count": 2,
         "color": "#1a6b3a"
       }
     ]
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "72a39f5eadce6fd0478127d8298845b7",
+      "title": "تکذیب نقد نسبت داده شده به فرمانده نیروی دریایی سپاه",
+      "link": "https://www.isna.ir/news/1405100804718/%D8%AA%DA%A9%D8%B0%DB%8C%D8%A8-%D9%86%D9%82%D8%AF-%D9%86%D8%B3%D8%A8%D8%AA-%D8%AF%D8%A7%D8%AF%D9%87-%D8%B4%D8%AF%D9%87-%D8%A8%D9%87-%D9%81%D8%B1%D9%85%D8%A7%D9%86%D8%AF%D9%87-%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87",
+      "summary": "روابط عمومی نیروی دریایی سپاه پاسداران انقلاب اسلامی انتشار برخی مطالب نسبت داده شده به فرمانده این نیرو در یکی از برنامه‌های تلویزیونی صدا و سیما را تکذیب کرد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۸ ۱۱:۴۰",
+      "timestamp": 1798544400,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "ffc116aff815dcfaf72c2a04697adbaa",
       "title": "عبور از ناترازی انرژی نیازمند اصلاح الگوی تولید و مصرف است",
