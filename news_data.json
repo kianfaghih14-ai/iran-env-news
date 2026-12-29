@@ -1,22 +1,13 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۸ ۱۵:۰۰",
-  "generated_at": 1798556414,
+  "last_updated": "۱۴۰۵/۱۰/۰۸ ۱۷:۰۰",
+  "generated_at": 1798563616,
   "statistics": {
-    "total_count": 37,
-    "critical_count": 6,
+    "total_count": 38,
+    "critical_count": 5,
     "last24h_count": 7,
-    "top_category_24h": "🌡️ اقلیم و خاک (3 خبر)",
+    "top_category_24h": "⚖️ حکمرانی (2 خبر)",
     "category_distribution": [
-      {
-        "id": "wetlands_marine",
-        "label": "تالاب‌ها، دریا و منابع آب",
-        "short": "آب و تالاب",
-        "icon": "💧",
-        "color": "#0284c7",
-        "bg": "#e0f2fe",
-        "count": 10
-      },
       {
         "id": "climate_soil",
         "label": "تغییر اقلیم، خاک و مخاطرات",
@@ -33,6 +24,15 @@
         "icon": "⚖️",
         "color": "#7c3aed",
         "bg": "#f5f3ff",
+        "count": 10
+      },
+      {
+        "id": "wetlands_marine",
+        "label": "تالاب‌ها، دریا و منابع آب",
+        "short": "آب و تالاب",
+        "icon": "💧",
+        "color": "#0284c7",
+        "bg": "#e0f2fe",
         "count": 9
       },
       {
@@ -51,7 +51,7 @@
         "icon": "🐆",
         "color": "#059669",
         "bg": "#ecfdf5",
-        "count": 6
+        "count": 7
       }
     ],
     "source_distribution": [
@@ -66,14 +66,14 @@
         "color": "#78350f"
       },
       {
+        "name": "ایسنا",
+        "count": 3,
+        "color": "#1a6b3a"
+      },
+      {
         "name": "ایرنا",
         "count": 3,
         "color": "#1565C0"
-      },
-      {
-        "name": "ایسنا",
-        "count": 2,
-        "color": "#1a6b3a"
       }
     ]
   },
@@ -120,6 +120,48 @@
     }
   ],
   "news": [
+    {
+      "id": "fb4bcc65f0f11dd4f8a615008a3605b6",
+      "title": "مخبر: خام‌فروشی نفت باید متوقف شود",
+      "link": "https://www.isna.ir/news/1405100804911/%D9%85%D8%AE%D8%A8%D8%B1-%D8%AE%D8%A7%D9%85-%D9%81%D8%B1%D9%88%D8%B4%DB%8C-%D9%86%D9%81%D8%AA-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%85%D8%AA%D9%88%D9%82%D9%81-%D8%B4%D9%88%D8%AF",
+      "summary": "مشاور و دستیار مقام معظم رهبری با تاکید بر اینکه خام‌فروشی نفت باید متوقف شود، گفت: جهش صنعت پتروشیمی یکی از محورهای اصلی ارزآوری کشور است.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۸ ۱۶:۵۲",
+      "timestamp": 1798563135,
+      "categories": [
+        "human_industrial"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "769f1d48d81d5e1ce8e80f6067c74317",
+      "title": "چراغ سبز کمیسیون اقتصادی مجلس به تحول ساختاری سازمان حسابرسی",
+      "link": "https://www.irna.ir/news/86362926/%DA%86%D8%B1%D8%A7%D8%BA-%D8%B3%D8%A8%D8%B2-%DA%A9%D9%85%DB%8C%D8%B3%DB%8C%D9%88%D9%86-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D9%85%D8%AC%D9%84%D8%B3-%D8%A8%D9%87-%D8%AA%D8%AD%D9%88%D9%84-%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%AD%D8%B3%D8%A7%D8%A8%D8%B1%D8%B3%DB%8C",
+      "summary": "تهران- ایرنا- نشست مشترک رئیس و اعضای کمیسیون اقتصادی مجلس شورای اسلامی با مدیرعامل و اعضای هیئت‌عامل سازمان حسابرسی، با محوریت بررسی عملکرد، ظرفیت‌ها، چالش‌های ساختاری، الزامات قانونی و راهکارهای تقویت جایگاه سازمان حسابرسی در نظام اقتصادی و نظارتی کشور برگزار شد.",
+      "source": "ایرنا",
+      "source_color": "#1565C0",
+      "published": "۱۴۰۵/۱۰/۰۸ ۱۵:۲۴",
+      "timestamp": 1798557865,
+      "categories": [
+        "governance"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "99dd178d7e28f6d7fb11f293485134d7",
+      "title": "در ایران چند راس گوزن زرد داریم؟ | بازیگوشی گوزن های زرد جلوی دوربین های تله‌",
+      "link": "https://www.hamshahrionline.ir/news/1099030/%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%DA%86%D9%86%D8%AF-%D8%B1%D8%A7%D8%B3-%DA%AF%D9%88%D8%B2%D9%86-%D8%B2%D8%B1%D8%AF-%D8%AF%D8%A7%D8%B1%DB%8C%D9%85-%D8%A8%D8%A7%D8%B2%DB%8C%DA%AF%D9%88%D8%B4%DB%8C-%DA%AF%D9%88%D8%B2%D9%86-%D9%87%D8%A7%DB%8C-%D8%B2%D8%B1%D8%AF-%D8%AC%D9%84%D9%88%DB%8C",
+      "summary": "با گذشت بیش از دو دهه از اجرای برنامه‌های تکثیر و احیای جمعیت گوزن زرد ایرانی، همچنان بخش عمده جمعیت این گونه در مراکز تکثیر و پرورش نگهداری می‌شود. به تازگی نشانه‌های امیدوار کننده‌ای از ثبات نسبی جمعیت در زیستگاه طبیعی رصد شده است.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۱۰/۰۸ ۱۵:۰۹",
+      "timestamp": 1798556947,
+      "categories": [
+        "biodiversity"
+      ],
+      "is_critical": false
+    },
     {
       "id": "b50d366e82b69c1817e62180ebd17c96",
       "title": "سردترین نقطه ایران بیخ گوش پایتخت | دمای زیر سفر در ۲۵ استان",
@@ -246,20 +288,6 @@
         "climate_soil"
       ],
       "is_critical": false
-    },
-    {
-      "id": "e6d08b682f110702c178863754a1e574",
-      "title": "مصوبه دولت برای جایگزینی مازوت کم‌گوگرد در استان‌های اصفهان و مرکزی",
-      "link": "https://www.irna.ir/news/86360775/%D9%85%D8%B5%D9%88%D8%A8%D9%87-%D8%AF%D9%88%D9%84%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86%DB%8C-%D9%85%D8%A7%D8%B2%D9%88%D8%AA-%DA%A9%D9%85-%DA%AF%D9%88%DA%AF%D8%B1%D8%AF-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D9%88",
-      "summary": "تهران- ایرنا- هیات وزیران با هدف کاهش آلایندگی هوا و کنترل انتشار آلاینده‌ها، استفاده از مازوت کم‌گوگرد به‌جای مازوت معمولی را در استان‌های اصفهان و مرکزی به تصویب رساند.",
-      "source": "ایرنا",
-      "source_color": "#1565C0",
-      "published": "۱۴۰۵/۱۰/۰۶ ۱۴:۴۶",
-      "timestamp": 1798382784,
-      "categories": [
-        "human_industrial"
-      ],
-      "is_critical": true
     },
     {
       "id": "84b52666d6dd3b39cf57c6fb69215988",
@@ -399,20 +427,6 @@
       "timestamp": 1797954426,
       "categories": [
         "biodiversity"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "5ac072eab3a4d502294d8d453e8d1166",
-      "title": "سدهای تهران چقدر آب دارند؟ | ۳ سد هنوز زیر میانگین ۱۰ ساله",
-      "link": "https://www.hamshahrionline.ir/news/1097046/%D8%B3%D8%AF%D9%87%D8%A7%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%DA%86%D9%82%D8%AF%D8%B1-%D8%A2%D8%A8-%D8%AF%D8%A7%D8%B1%D9%86%D8%AF-%DB%B3-%D8%B3%D8%AF-%D9%87%D9%86%D9%88%D8%B2-%D8%B2%DB%8C%D8%B1-%D9%85%DB%8C%D8%A7%D9%86%DA%AF%DB%8C%D9%86-%DB%B1%DB%B0-%D8%B3%D8%A7%D9%84%D9%87",
-      "summary": "موجودی مخازن ۵ سد اصلی تامین‌کننده آب تهران در اول دی به ۳۶۰ میلیون مترمکعب رسید که از افزایش ذخایر هر ۵ سد نسبت به سال گذشته حکایت دارد.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۱۰/۰۱ ۱۴:۰۶",
-      "timestamp": 1797948362,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
