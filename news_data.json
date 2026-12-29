@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۸ ۱۳:۱۰",
-  "generated_at": 1798549846,
+  "last_updated": "۱۴۰۵/۱۰/۰۸ ۱۵:۰۰",
+  "generated_at": 1798556414,
   "statistics": {
-    "total_count": 36,
+    "total_count": 37,
     "critical_count": 6,
-    "last24h_count": 6,
-    "top_category_24h": "🌡️ اقلیم و خاک (2 خبر)",
+    "last24h_count": 7,
+    "top_category_24h": "🌡️ اقلیم و خاک (3 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -24,7 +24,7 @@
         "icon": "🌡️",
         "color": "#d97706",
         "bg": "#fffbeb",
-        "count": 9
+        "count": 10
       },
       {
         "id": "governance",
@@ -56,14 +56,14 @@
     ],
     "source_distribution": [
       {
+        "name": "همشهری",
+        "count": 16,
+        "color": "#33691e"
+      },
+      {
         "name": "صداوسیما",
         "count": 16,
         "color": "#78350f"
-      },
-      {
-        "name": "همشهری",
-        "count": 15,
-        "color": "#33691e"
       },
       {
         "name": "ایرنا",
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "b50d366e82b69c1817e62180ebd17c96",
+      "title": "سردترین نقطه ایران بیخ گوش پایتخت | دمای زیر سفر در ۲۵ استان",
+      "link": "https://www.hamshahrionline.ir/news/1098980/%D8%B3%D8%B1%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D9%86%D9%82%D8%B7%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%DB%8C%D8%AE-%DA%AF%D9%88%D8%B4-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D8%AF%D9%85%D8%A7%DB%8C-%D8%B2%DB%8C%D8%B1-%D8%B3%D9%81%D8%B1-%D8%AF%D8%B1-%DB%B2%DB%B5-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86",
+      "summary": "در روز سه شنبه ۸ دی ماه اغلب مناطق کشور با افزایش دما روبرو شدند تا این روند در روزهای اخیر همچنان ادامه داشته باشد. در این روز البته یک شهر در استان تهران برای دومین روز متوالی به عنوان سردترین منطقه کشور شناخته شد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۱۰/۰۸ ۱۳:۴۳",
+      "timestamp": 1798551828,
+      "categories": [
+        "climate_soil"
+      ],
+      "is_critical": false
+    },
     {
       "id": "72a39f5eadce6fd0478127d8298845b7",
       "title": "تکذیب نقد نسبت داده شده به فرمانده نیروی دریایی سپاه",
