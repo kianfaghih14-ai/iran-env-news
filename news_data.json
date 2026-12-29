@@ -1,22 +1,13 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۸ ۰۷:۳۳",
-  "generated_at": 1798529585,
+  "last_updated": "۱۴۰۵/۱۰/۰۸ ۰۹:۰۷",
+  "generated_at": 1798535253,
   "statistics": {
-    "total_count": 40,
+    "total_count": 36,
     "critical_count": 6,
-    "last24h_count": 7,
+    "last24h_count": 5,
     "top_category_24h": "⚖️ حکمرانی (3 خبر)",
     "category_distribution": [
-      {
-        "id": "wetlands_marine",
-        "label": "تالاب‌ها، دریا و منابع آب",
-        "short": "آب و تالاب",
-        "icon": "💧",
-        "color": "#0284c7",
-        "bg": "#e0f2fe",
-        "count": 13
-      },
       {
         "id": "governance",
         "label": "حکمرانی، حقوقی و محیط‌بانی",
@@ -25,6 +16,15 @@
         "color": "#7c3aed",
         "bg": "#f5f3ff",
         "count": 10
+      },
+      {
+        "id": "wetlands_marine",
+        "label": "تالاب‌ها، دریا و منابع آب",
+        "short": "آب و تالاب",
+        "icon": "💧",
+        "color": "#0284c7",
+        "bg": "#e0f2fe",
+        "count": 9
       },
       {
         "id": "human_industrial",
@@ -67,12 +67,12 @@
       },
       {
         "name": "ایسنا",
-        "count": 4,
+        "count": 2,
         "color": "#1a6b3a"
       },
       {
         "name": "ایرنا",
-        "count": 4,
+        "count": 2,
         "color": "#1565C0"
       }
     ]
@@ -149,20 +149,6 @@
       "is_critical": false
     },
     {
-      "id": "39eb0fd55bb095fc9717055303826130",
-      "title": "سردار محبی: زیر سنگینی بار جنگ، ارتباط ترامپ و کابینه فاسدش با واقعیت قطع شده است",
-      "link": "https://www.isna.ir/news/1405100704136/%D8%B3%D8%B1%D8%AF%D8%A7%D8%B1-%D9%85%D8%AD%D8%A8%DB%8C-%D8%B2%DB%8C%D8%B1-%D8%B3%D9%86%DA%AF%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%D8%B1-%D8%AC%D9%86%DA%AF-%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D9%88-%DA%A9%D8%A7%D8%A8%DB%8C%D9%86%D9%87-%D9%81%D8%A7%D8%B3%D8%AF%D8%B4-%D8%A8%D8%A7",
-      "summary": "سخنگوی سپاه پاسداران انقلاب اسلامی در واکنش به اظهارات اخیر رئیس‌جمهور آمریکا عنوان کرد: زیر سنگینی بار جنگ، ارتباط ترامپ و کابینه فاسدش با واقعیت قطع شده است.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۷ ۱۹:۲۳",
-      "timestamp": 1798485827,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
       "id": "47db2fe38593af36cda1706937368541",
       "title": "سقاب‌اصفهانی: ریشه ناکارآمدی مصرف در کشور «اختلال قیمت‌های نسبی انرژی» است",
       "link": "https://www.irna.ir/news/86361878/%D8%B3%D9%82%D8%A7%D8%A8-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86%DB%8C-%D8%B1%DB%8C%D8%B4%D9%87-%D9%86%D8%A7%DA%A9%D8%A7%D8%B1%D8%A2%D9%85%D8%AF%DB%8C-%D9%85%D8%B5%D8%B1%D9%81-%D8%AF%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%84-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7%DB%8C-%D9%86%D8%B3%D8%A8%DB%8C",
@@ -173,20 +159,6 @@
       "timestamp": 1798473765,
       "categories": [
         "governance"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "9e9ec8429eb433eb7ab3c78fc772aa15",
-      "title": "عارف: بر تحریم‌ها مسلط شده‌ایم/ با تشکیل پرونده قضایی برای تولیدکنندگان مخالفیم",
-      "link": "https://www.isna.ir/news/1405100704037/%D8%A8%D8%B1-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D9%87%D8%A7-%D9%85%D8%B3%D9%84%D8%B7-%D8%B4%D8%AF%D9%87-%D8%A7%DB%8C%D9%85-%D8%A8%D8%A7-%D8%AA%D8%B4%DA%A9%DB%8C%D9%84-%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87-%D9%82%D8%B6%D8%A7%DB%8C%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%DA%AF%D8%A7%D9%86",
-      "summary": "معاون اول رئیس‌جمهور با اشاره به مصوبه شورای عالی امنیت ملی برای تشکیل شورای امنیت اقتصادی، تسهیل فعالیت‌های اقتصادی، کاهش بروکراسی و رفع موانع تولید را از اهداف دولت در بهره‌گیری از اختیارات ویژه در شرایط جنگی دانست و تاکید کرد: دولت حامی بخش خصوصی است و با تشکیل پرونده قضایی برای تولیدکنندگان و مسدود کردن حساب‌های آنان به دلیل مشکلات رفع تعهدات ارزی موافق نیست.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۷ ۱۵:۵۶",
-      "timestamp": 1798473371,
-      "categories": [
-        "wetlands_marine"
       ],
       "is_critical": false
     },
@@ -260,20 +232,6 @@
         "human_industrial"
       ],
       "is_critical": true
-    },
-    {
-      "id": "d3b21177cf7852b2a9b805cf4259ab90",
-      "title": "دیدار پزشکیان با خانواده شهید روبرت لازار/ تاکید بر پاسداشت ایثار شهدای ادیان توحیدی",
-      "link": "https://www.irna.ir/news/86360247/%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87-%D8%B4%D9%87%DB%8C%D8%AF-%D8%B1%D9%88%D8%A8%D8%B1%D8%AA-%D9%84%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AA%D8%A7%DA%A9%DB%8C%D8%AF-%D8%A8%D8%B1-%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B4%D8%AA-%D8%A7%DB%8C%D8%AB%D8%A7%D8%B1",
-      "summary": "تهران- ایرنا- همزمان با فرارسیدن سالروز ولادت حضرت عیسی مسیح (ع) و در آستانه آغاز سال نو میلادی، رئیس‌جمهور با حضور در منزل شهید روبرت لازار، از شهدای مسیحی ایران، با مادر و برادر این شهید دیدار و گفت‌وگو کرد.",
-      "source": "ایرنا",
-      "source_color": "#1565C0",
-      "published": "۱۴۰۵/۱۰/۰۶ ۰۷:۲۵",
-      "timestamp": 1798356313,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
     },
     {
       "id": "84b52666d6dd3b39cf57c6fb69215988",
@@ -443,20 +401,6 @@
         "human_industrial"
       ],
       "is_critical": true
-    },
-    {
-      "id": "ce936090c37a9c2de1a2510fd9b7d60e",
-      "title": "انتقادات به وزارت کار بیشتر سلیقه‌ای است/ بخشی از مشکلات کارگران ناشی از شرایط جنگی است",
-      "link": "https://www.irna.ir/news/86345146/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A8%D9%87-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%DA%A9%D8%A7%D8%B1-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%D8%B3%D9%84%DB%8C%D9%82%D9%87-%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA-%D8%A8%D8%AE%D8%B4%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B4%DA%A9%D9%84%D8%A7%D8%AA-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86",
-      "summary": "تهران - ایرنا - وزیر کار دولتهای سازندگی و اصلاحات، بخشی از مشکلات حوزه کار و کارگران را ناشی از پیامدهای جنگ دانست و تاکید کرد: پاره‌ای از انتقاداتی که به وزارت تعاون مطرح می‌شود بیشتر سلیقه‌ای است تا تخصصی و به نظر نمی‌رسد در مقایسه با سایر دستگاه‌ها در اولویت بررسی قرار داشته باشد.",
-      "source": "ایرنا",
-      "source_color": "#1565C0",
-      "published": "۱۴۰۵/۰۹/۲۱ ۰۴:۳۲",
-      "timestamp": 1797049920,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
     },
     {
       "id": "b992009f30f61b9b4ff976ce955f9b88",
