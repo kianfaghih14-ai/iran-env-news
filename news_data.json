@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۹ ۱۳:۰۸",
-  "generated_at": 1798636136,
+  "last_updated": "۱۴۰۵/۱۰/۰۹ ۱۵:۰۱",
+  "generated_at": 1798642878,
   "statistics": {
-    "total_count": 39,
-    "critical_count": 5,
-    "last24h_count": 13,
-    "top_category_24h": "💧 آب و تالاب (7 خبر)",
+    "total_count": 41,
+    "critical_count": 6,
+    "last24h_count": 14,
+    "top_category_24h": "💧 آب و تالاب (8 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 14
+        "count": 15
       },
       {
         "id": "climate_soil",
@@ -33,7 +33,7 @@
         "icon": "⚖️",
         "color": "#7c3aed",
         "bg": "#f5f3ff",
-        "count": 8
+        "count": 9
       },
       {
         "id": "human_industrial",
@@ -67,12 +67,12 @@
       },
       {
         "name": "ایسنا",
-        "count": 5,
+        "count": 6,
         "color": "#1a6b3a"
       },
       {
         "name": "ایرنا",
-        "count": 3,
+        "count": 4,
         "color": "#1565C0"
       }
     ]
@@ -120,6 +120,34 @@
     }
   ],
   "news": [
+    {
+      "id": "661e02e9896dfc6e23d710f09f265e2f",
+      "title": "از سد نمرود تا حقابه حبله‌رود؛ مطالبات مردم گرمسار و آرادان به رئیس قوه قضاییه رسید",
+      "link": "https://www.isna.ir/news/1405100905715/%D8%A7%D8%B2-%D8%B3%D8%AF-%D9%86%D9%85%D8%B1%D9%88%D8%AF-%D8%AA%D8%A7-%D8%AD%D9%82%D8%A7%D8%A8%D9%87-%D8%AD%D8%A8%D9%84%D9%87-%D8%B1%D9%88%D8%AF-%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D9%85%D8%B1%D8%AF%D9%85-%DA%AF%D8%B1%D9%85%D8%B3%D8%A7%D8%B1-%D9%88-%D8%A2%D8%B1%D8%A7%D8%AF%D8%A7%D9%86-%D8%A8%D9%87",
+      "summary": "نماینده مردم گرمسار و آرادان در مجلس شورای اسلامی از پیگیری فوری مطالبات مردم منطقه در حوزه منابع آب به دستور رئیس قوه قضاییه خبر داد و گفت: مقرر شد دلایل اجرا نشدن کامل مصوبات پیشین و موانع تحقق حقوق آبی مردم منطقه بررسی شود.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۹ ۱۳:۳۹",
+      "timestamp": 1798637943,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": true
+    },
+    {
+      "id": "411ea9f92b0944d43e6114d01d6b324d",
+      "title": "نگاهداری: بازآفرینی اقتصادی به معنای ایجاد موتورهای جدید خلق ثروت برای کشور است",
+      "link": "https://www.irna.ir/news/86363851/%D9%86%DA%AF%D8%A7%D9%87%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A2%D9%81%D8%B1%DB%8C%D9%86%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%A8%D9%87-%D9%85%D8%B9%D9%86%D8%A7%DB%8C-%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D9%85%D9%88%D8%AA%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AE%D9%84%D9%82",
+      "summary": "تهران- ایرنا - رئیس مرکز پژوهش های مجلس شورای اسلامی، گفت: باید به جای اتکای صرف به اقتصاد پایه و نفت و گاز، که دشمن نیز می‌تواند به شیوه‌های مختلف برای آن محدودیت ایجاد کند، به سمت اقتصاد دانش‌بنیان و نوآور، سرمایه‌گذاری مولد و استفاده از ظرفیت‌های ژئواکونومیک و ژئوپلیتیک ایران حرکت کنیم.",
+      "source": "ایرنا",
+      "source_color": "#1565C0",
+      "published": "۱۴۰۵/۱۰/۰۹ ۱۳:۱۹",
+      "timestamp": 1798636799,
+      "categories": [
+        "governance"
+      ],
+      "is_critical": false
+    },
     {
       "id": "8f944020c5cf3d58befe2825600f532f",
       "title": "دیدار سرلشکر عبداللهی با خانواده شهید جعفری",
