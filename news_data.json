@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۹ ۱۹:۰۲",
-  "generated_at": 1798657320,
+  "last_updated": "۱۴۰۵/۱۰/۰۹ ۲۰:۵۴",
+  "generated_at": 1798664086,
   "statistics": {
-    "total_count": 39,
+    "total_count": 38,
     "critical_count": 5,
-    "last24h_count": 10,
-    "top_category_24h": "💧 آب و تالاب (6 خبر)",
+    "last24h_count": 9,
+    "top_category_24h": "💧 آب و تالاب (5 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 13
+        "count": 12
       },
       {
         "id": "climate_soil",
@@ -33,16 +33,7 @@
         "icon": "⚖️",
         "color": "#7c3aed",
         "bg": "#f5f3ff",
-        "count": 9
-      },
-      {
-        "id": "human_industrial",
-        "label": "محیط زیست انسانی و صنعت",
-        "short": "هوا و صنعت",
-        "icon": "🏭",
-        "color": "#6366f1",
-        "bg": "#eef2ff",
-        "count": 6
+        "count": 10
       },
       {
         "id": "biodiversity",
@@ -52,6 +43,15 @@
         "color": "#059669",
         "bg": "#ecfdf5",
         "count": 6
+      },
+      {
+        "id": "human_industrial",
+        "label": "محیط زیست انسانی و صنعت",
+        "short": "هوا و صنعت",
+        "icon": "🏭",
+        "color": "#6366f1",
+        "bg": "#eef2ff",
+        "count": 5
       }
     ],
     "source_distribution": [
@@ -66,14 +66,14 @@
         "color": "#33691e"
       },
       {
-        "name": "ایسنا",
-        "count": 4,
-        "color": "#1a6b3a"
-      },
-      {
         "name": "ایرنا",
         "count": 4,
         "color": "#1565C0"
+      },
+      {
+        "name": "ایسنا",
+        "count": 3,
+        "color": "#1a6b3a"
       }
     ]
   },
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "354a013afa412817c443af00e8dccd4f",
+      "title": "بارش ها تا شنبه ادامه دارد",
+      "link": "https://www.hamshahrionline.ir/news/1099413/%D8%A8%D8%A7%D8%B1%D8%B4-%D9%87%D8%A7-%D8%AA%D8%A7-%D8%B4%D9%86%D8%A8%D9%87-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D8%AF%D8%A7%D8%B1%D8%AF",
+      "summary": "سامانه بارشی که از روز سه شنبه وارد کشور شده است، تا روز شنبه ۱۲ دی ماه ادامه خواهد داشت. یک کارشناس آب و هواشناسی از شدت بارش ها در بسیاری از نقاط کشور خبر می دهد.",
+      "source": "همشهری",
+      "source_color": "#33691e",
+      "published": "۱۴۰۵/۱۰/۰۹ ۱۹:۰۴",
+      "timestamp": 1798657444,
+      "categories": [
+        "governance"
+      ],
+      "is_critical": false
+    },
     {
       "id": "e1a33ef4f6d07a718f0b5d6e24fd66a9",
       "title": "مشاور فرمانده کل سپاه: پیشرفت‌های علمی و نظامی کشور با اتکا به توان داخلی حاصل شده است",
@@ -171,20 +185,6 @@
       "source_color": "#1a6b3a",
       "published": "۱۴۰۵/۱۰/۰۹ ۱۲:۵۹",
       "timestamp": 1798635542,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "88734ee594901999ae032a5d267fc817",
-      "title": "سرلشکر وحیدی: ملت‌های آزاده از ملت ایران الگو گرفته‌اند/ دشمن راهی جز پذیرش شکست ندارد",
-      "link": "https://www.isna.ir/news/1405100905617/%D8%B3%D8%B1%D9%84%D8%B4%DA%A9%D8%B1-%D9%88%D8%AD%DB%8C%D8%AF%DB%8C-%D9%85%D9%84%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%DA%AF%D9%88-%DA%AF%D8%B1%D9%81%D8%AA%D9%87-%D8%A7%D9%86%D8%AF-%D8%AF%D8%B4%D9%85%D9%86",
-      "summary": "فرمانده کل سپاه پاسداران انقلاب اسلامی و فرمانده نیروی زمینی سپاه از رزمندگان یگان‌های تحت امر قرارگاه منطقه‌ای کربلا نیروی زمینی سپاه و تیپ‌های مردمی و بسیجیان استان‌های خوزستان، لرستان و کهگیلویه و بویراحمد مستقر در مرز سرکشی و آمادگی رزم آنها را مورد ارزیابی قرار دادند.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۹ ۱۱:۳۵",
-      "timestamp": 1798630536,
       "categories": [
         "wetlands_marine"
       ],
@@ -427,20 +427,6 @@
       "timestamp": 1798219307,
       "categories": [
         "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "e27772054f918689fe630fef41bb0fc8",
-      "title": "تداوم آلودگی هوا در کشور | شازند اراک بسیار ناسالم شد",
-      "link": "https://www.hamshahrionline.ir/news/1097589/%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7-%D8%AF%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B4%D8%A7%D8%B2%D9%86%D8%AF-%D8%A7%D8%B1%D8%A7%DA%A9-%D8%A8%D8%B3%DB%8C%D8%A7%D8%B1-%D9%86%D8%A7%D8%B3%D8%A7%D9%84%D9%85-%D8%B4%D8%AF",
-      "summary": "پایداری هوا و تجمع آلاینده‌ها، آلودگی را در بسیاری از کلان‌شهرها و مراکز جمعیتی کشور تداوم بخشید. تهران در صدر استان‌های آلوده قرار گرفت و شازند با شاخص ۲۲۵ هوای بسیار ناسالم را تجربه کرد.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۱۰/۰۴ ۱۷:۱۹",
-      "timestamp": 1798219168,
-      "categories": [
-        "human_industrial"
       ],
       "is_critical": false
     },
