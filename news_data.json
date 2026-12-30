@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۹ ۱۵:۰۱",
-  "generated_at": 1798642878,
+  "last_updated": "۱۴۰۵/۱۰/۰۹ ۱۶:۵۸",
+  "generated_at": 1798649884,
   "statistics": {
-    "total_count": 41,
-    "critical_count": 6,
-    "last24h_count": 14,
-    "top_category_24h": "💧 آب و تالاب (8 خبر)",
+    "total_count": 39,
+    "critical_count": 5,
+    "last24h_count": 10,
+    "top_category_24h": "💧 آب و تالاب (6 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 15
+        "count": 13
       },
       {
         "id": "climate_soil",
@@ -67,7 +67,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 6,
+        "count": 4,
         "color": "#1a6b3a"
       },
       {
@@ -213,34 +213,6 @@
       "source_color": "#1a6b3a",
       "published": "۱۴۰۵/۱۰/۰۹ ۱۰:۴۵",
       "timestamp": 1798627500,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "db3f8e06bfe58161def3f9245f923102",
-      "title": "نماینده زابل: حقابه هیرمند و احیای هامون باید در اولویت قرار گیرد",
-      "link": "https://www.isna.ir/news/1405100905514/%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D8%B2%D8%A7%D8%A8%D9%84-%D8%AD%D9%82%D8%A7%D8%A8%D9%87-%D9%87%DB%8C%D8%B1%D9%85%D9%86%D8%AF-%D9%88-%D8%A7%D8%AD%DB%8C%D8%A7%DB%8C-%D9%87%D8%A7%D9%85%D9%88%D9%86-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%A7%D9%88%D9%84%D9%88%DB%8C%D8%AA-%D9%82%D8%B1%D8%A7%D8%B1",
-      "summary": "نماینده زابل در مجلس با تاکید بر ضرورت اجرای کامل معاهده ۱۳۵۱ هیرمند و اصلاح سازه انحرافی سد کمال‌خان، خواستار اقدام فوری دستگاه دیپلماسی برای پیشگیری از تهدید تالاب‌های بین‌المللی هامون در پی احداث سد بخش‌آباد شد.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۹ ۱۰:۰۰",
-      "timestamp": 1798624823,
-      "categories": [
-        "wetlands_marine"
-      ],
-      "is_critical": true
-    },
-    {
-      "id": "3d41c6f1e882c53af3d4877f06c7c643",
-      "title": "آملی لاریجانی: پاسداشت ۹ دی در گروی تقویت وحدت و پاسخگویی مسئولان است",
-      "link": "https://www.isna.ir/news/1405100905482/%D8%A2%D9%85%D9%84%DB%8C-%D9%84%D8%A7%D8%B1%DB%8C%D8%AC%D8%A7%D9%86%DB%8C-%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B4%D8%AA-%DB%B9-%D8%AF%DB%8C-%D8%AF%D8%B1-%DA%AF%D8%B1%D9%88%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%88%D8%AD%D8%AF%D8%AA-%D9%88-%D9%BE%D8%A7%D8%B3%D8%AE%DA%AF%D9%88%DB%8C%DB%8C-%D9%85%D8%B3%D8%A6%D9%88%D9%84%D8%A7%D9%86",
-      "summary": "رئیس مجمع تشخیص مصلحت نظام در سالروز ۹ دی تاکید کرد: امروز پاسداشت این حماسه در گروی تقویت وحدت ملی، اعتماد عمومی و پاسخگویی مسئولان به مطالبات مردم است.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۹ ۰۹:۳۲",
-      "timestamp": 1798623162,
       "categories": [
         "wetlands_marine"
       ],
