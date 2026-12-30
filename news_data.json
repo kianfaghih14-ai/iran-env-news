@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۰۹ ۰۵:۰۷",
-  "generated_at": 1798607277,
+  "last_updated": "۱۴۰۵/۱۰/۰۹ ۰۷:۲۱",
+  "generated_at": 1798615283,
   "statistics": {
-    "total_count": 40,
+    "total_count": 42,
     "critical_count": 5,
-    "last24h_count": 10,
-    "top_category_24h": "💧 آب و تالاب (4 خبر)",
+    "last24h_count": 12,
+    "top_category_24h": "💧 آب و تالاب (6 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 12
+        "count": 14
       },
       {
         "id": "climate_soil",
@@ -33,7 +33,7 @@
         "icon": "⚖️",
         "color": "#7c3aed",
         "bg": "#f5f3ff",
-        "count": 9
+        "count": 10
       },
       {
         "id": "human_industrial",
@@ -42,7 +42,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 8
+        "count": 7
       },
       {
         "id": "biodiversity",
@@ -67,7 +67,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 5,
+        "count": 7,
         "color": "#1a6b3a"
       },
       {
@@ -120,6 +120,48 @@
     }
   ],
   "news": [
+    {
+      "id": "56b65abfc76e8cfe068c22693dc1246d",
+      "title": "فراکسیون اهل سنت مجلس: یکی از مهم‌ترین درس‌های نهم دی، ضرورت پاسداری از انسجام ملی است",
+      "link": "https://www.isna.ir/news/1405100905279/%D9%81%D8%B1%D8%A7%DA%A9%D8%B3%DB%8C%D9%88%D9%86-%D8%A7%D9%87%D9%84-%D8%B3%D9%86%D8%AA-%D9%85%D8%AC%D9%84%D8%B3-%DB%8C%DA%A9%DB%8C-%D8%A7%D8%B2-%D9%85%D9%87%D9%85-%D8%AA%D8%B1%DB%8C%D9%86-%D8%AF%D8%B1%D8%B3-%D9%87%D8%A7%DB%8C-%D9%86%D9%87%D9%85-%D8%AF%DB%8C-%D8%B6%D8%B1%D9%88%D8%B1%D8%AA",
+      "summary": "فراکسیون اهل سنت مجلس شورای اسلامی به مناسبت سالروز حماسه ۹ دی بیانیه‌ای صادر کرد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۹ ۰۷:۱۸",
+      "timestamp": 1798615132,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "d99a52cabd946a83e79b792f9fb64675",
+      "title": "نماینده کرج: دستگاه‌های مسئول در اجرای قانون هوای پاک ترک فعل داشته‌اند",
+      "link": "https://www.isna.ir/news/1405100905232/%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%DA%A9%D8%B1%D8%AC-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%D8%B3%D8%A6%D9%88%D9%84-%D8%AF%D8%B1-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%87%D9%88%D8%A7%DB%8C-%D9%BE%D8%A7%DA%A9-%D8%AA%D8%B1%DA%A9-%D9%81%D8%B9%D9%84",
+      "summary": "نماینده مردم کرج، فردیس و اشتهارد در مجلس شورای اسلامی با انتقاد از عملکرد دستگاه‌های مسئول در اجرای قانون هوای پاک، گفت: حدود ۶۰ حکم این قانون اجرا نشده و ۱۲۰ حکم دیگر نیز به صورت ناقص اجرا شده است؛ از این رو مجلس علاوه بر پیگیری ترک فعل دستگاه‌ها، اصلاح قانون و جرم‌انگاری برخی کوتاهی‌ها را دنبال می‌کند.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۹ ۰۶:۴۷",
+      "timestamp": 1798613277,
+      "categories": [
+        "governance"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "c910347eb844e13369e571df0e7ed725",
+      "title": "سخنگوی ارتش: آمریکا می‌خواهد با محاصره و تحریم به اهدافی برسد که در جنگ نتوانست محقق کند",
+      "link": "https://www.isna.ir/news/1405100905207/%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%A7%D8%B1%D8%AA%D8%B4-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D8%A7-%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D9%87-%D9%88-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D8%A8%D9%87-%D8%A7%D9%87%D8%AF%D8%A7%D9%81%DB%8C-%D8%A8%D8%B1%D8%B3%D8%AF",
+      "summary": "سخنگوی ارتش با اشاره به ابعاد جنگ ترکیبی دشمن علیه ایران اسلامی، تاکید کرد: امروز آمریکا در حال جنگ ترکیبی در ابعاد نظامی، سیاسی، اقتصادی، فرهنگی و امنیتی علیه ملت ایران است.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۰۹ ۰۶:۳۶",
+      "timestamp": 1798612588,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "4d12dee28166077d4d47faddd936dbea",
       "title": "جانشین معاونت فرهنگی سپاه: مردم با آگاهی و بصیرت در برابر توطئه‌های دشمن ایستادگی می‌کنند",
@@ -188,20 +230,6 @@
       "timestamp": 1798564368,
       "categories": [
         "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "fb4bcc65f0f11dd4f8a615008a3605b6",
-      "title": "مخبر: خام‌فروشی نفت باید متوقف شود",
-      "link": "https://www.isna.ir/news/1405100804911/%D9%85%D8%AE%D8%A8%D8%B1-%D8%AE%D8%A7%D9%85-%D9%81%D8%B1%D9%88%D8%B4%DB%8C-%D9%86%D9%81%D8%AA-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%85%D8%AA%D9%88%D9%82%D9%81-%D8%B4%D9%88%D8%AF",
-      "summary": "مشاور و دستیار مقام معظم رهبری با تاکید بر اینکه خام‌فروشی نفت باید متوقف شود، گفت: جهش صنعت پتروشیمی یکی از محورهای اصلی ارزآوری کشور است.",
-      "source": "ایسنا",
-      "source_color": "#1a6b3a",
-      "published": "۱۴۰۵/۱۰/۰۸ ۱۶:۵۲",
-      "timestamp": 1798563135,
-      "categories": [
-        "human_industrial"
       ],
       "is_critical": false
     },
