@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۱۰ ۱۳:۰۷",
-  "generated_at": 1798722457,
+  "last_updated": "۱۴۰۵/۱۰/۱۰ ۱۵:۰۱",
+  "generated_at": 1798729303,
   "statistics": {
-    "total_count": 39,
+    "total_count": 42,
     "critical_count": 3,
-    "last24h_count": 7,
-    "top_category_24h": "⚖️ حکمرانی (3 خبر)",
+    "last24h_count": 9,
+    "top_category_24h": "⚖️ حکمرانی (4 خبر)",
     "category_distribution": [
       {
         "id": "governance",
@@ -15,7 +15,7 @@
         "icon": "⚖️",
         "color": "#7c3aed",
         "bg": "#f5f3ff",
-        "count": 11
+        "count": 13
       },
       {
         "id": "wetlands_marine",
@@ -24,7 +24,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 10
+        "count": 11
       },
       {
         "id": "climate_soil",
@@ -67,12 +67,12 @@
       },
       {
         "name": "ایرنا",
-        "count": 6,
+        "count": 8,
         "color": "#1565C0"
       },
       {
         "name": "ایسنا",
-        "count": 2,
+        "count": 3,
         "color": "#1a6b3a"
       }
     ]
@@ -120,6 +120,48 @@
     }
   ],
   "news": [
+    {
+      "id": "1fbbf2a75b8128eb0fbefc27b9097e79",
+      "title": "رئیس‌جمهور: مشارکت مردم و گروه‌های حامی کلید حفظ محیط زیست است",
+      "link": "https://www.irna.ir/news/86364720/%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA-%D9%85%D8%B1%D8%AF%D9%85-%D9%88-%DA%AF%D8%B1%D9%88%D9%87-%D9%87%D8%A7%DB%8C-%D8%AD%D8%A7%D9%85%DB%8C-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AD%D9%81%D8%B8-%D9%85%D8%AD%DB%8C%D8%B7-%D8%B2%DB%8C%D8%B3%D8%AA-%D8%A7%D8%B3%D8%AA",
+      "summary": "رشت- ایرنا- رئیس جمهور با تاکید بر اینکه حفظ محیط زیست و جلوگیری از تخریب طبیعت مورد تاکید دولت است، گفت: دولت در تمام برنامه‌های توسعه‌ای و پیشرفت استان‌ها حفظ طبیعت و محیط زیست را در اولویت برنامه‌های خود قرار داده و در این زمینه هر کمکی لازم باشد انجام خواهیم داد.",
+      "source": "ایرنا",
+      "source_color": "#1565C0",
+      "published": "۱۴۰۵/۱۰/۱۰ ۱۴:۳۹",
+      "timestamp": 1798727987,
+      "categories": [
+        "governance"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "add69c7aa9ccfb6832cbd9c8c6fe70b1",
+      "title": "پزشکیان: حفظ محیط زیست و جلوگیری از تخریب طبیعت مورد تاکید دولت است",
+      "link": "https://www.isna.ir/news/1405101006340/%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%AD%D9%81%D8%B8-%D9%85%D8%AD%DB%8C%D8%B7-%D8%B2%DB%8C%D8%B3%D8%AA-%D9%88-%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%AA%D8%AE%D8%B1%DB%8C%D8%A8-%D8%B7%D8%A8%DB%8C%D8%B9%D8%AA-%D9%85%D9%88%D8%B1%D8%AF-%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%D8%AF%D9%88%D9%84%D8%AA",
+      "summary": "رئیس جمهور با تاکید بر اینکه حفظ محیط زیست و جلوگیری از تخریب طبیعت مورد تاکید دولت است، افزود: دولت در تمام برنامه‌های توسعه‌ای و پیشرفت استان‌ها حفظ طبیعت و محیط زیست را در اولویت برنامه‌های خود قرار داده و در این زمینه هر کمکی لازم باشد انجام خواهیم داد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۱۰ ۱۴:۲۹",
+      "timestamp": 1798727381,
+      "categories": [
+        "governance"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "ee3e26c6395a32ad3aa93529b6ad409c",
+      "title": "سیدضیاء هاشمی: اقتصاد دریامحور باید به تولید ثروت برسد",
+      "link": "https://www.irna.ir/news/86364658/%D8%B3%DB%8C%D8%AF%D8%B6%DB%8C%D8%A7%D8%A1-%D9%87%D8%A7%D8%B4%D9%85%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%AF%D8%B1%DB%8C%D8%A7%D9%85%D8%AD%D9%88%D8%B1-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%AB%D8%B1%D9%88%D8%AA-%D8%A8%D8%B1%D8%B3%D8%AF",
+      "summary": "بندرعباس - ایرنا - معاون فرهنگی و اجتماعی معاون اول رئیس‌ جمهور گفت: همایش‌های تخصصی نباید به طرح دیدگاه و بیان ظرفیت‌ها محدود شود، بلکه باید به پاسخ‌های عملی، ایجاد فرصت‌های شغلی و تبدیل سواحل مکران به کانون توسعه ملی و ثروت بینجامد.",
+      "source": "ایرنا",
+      "source_color": "#1565C0",
+      "published": "۱۴۰۵/۱۰/۱۰ ۱۳:۲۱",
+      "timestamp": 1798723298,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "616ad667d5b1733cb832286ba2c56dba",
       "title": "عارف: ترکیب هیات‌امنای مراکز علمی و آموزشی نباید با تغییر دولت‌ها دگرگون شود",
