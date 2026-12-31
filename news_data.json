@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۱۰ ۲۰:۵۲",
-  "generated_at": 1798750365,
+  "last_updated": "۱۴۰۵/۱۰/۱۰ ۲۲:۴۹",
+  "generated_at": 1798757396,
   "statistics": {
-    "total_count": 44,
+    "total_count": 46,
     "critical_count": 4,
-    "last24h_count": 11,
-    "top_category_24h": "💧 آب و تالاب (5 خبر)",
+    "last24h_count": 13,
+    "top_category_24h": "💧 آب و تالاب (7 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 13
+        "count": 15
       },
       {
         "id": "governance",
@@ -72,7 +72,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 4,
+        "count": 6,
         "color": "#1a6b3a"
       }
     ]
@@ -120,6 +120,34 @@
     }
   ],
   "news": [
+    {
+      "id": "47f913008562eb5dddeea44c74f1a268",
+      "title": "معاون سپاه پاسداران: سردار سلیمانی جان و آبرویش را برای دین خدا و کرامت ملت ایران نثار کرد",
+      "link": "https://www.isna.ir/news/1405101106493/%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D8%B3%D9%BE%D8%A7%D9%87-%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B3%D8%B1%D8%AF%D8%A7%D8%B1-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C-%D8%AC%D8%A7%D9%86-%D9%88-%D8%A2%D8%A8%D8%B1%D9%88%DB%8C%D8%B4-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D9%86-%D8%AE%D8%AF%D8%A7",
+      "summary": "معاون فرهنگی، اجتماعی و رسانه سپاه پاسداران انقلاب اسلامی گفت: سردار حاج قاسم سلیمانی تمام وجود، جان و آبرویش را برای دین خدا و کرامت ملت ایران و مسلمین و بسترسازی ظهور، نثار کرد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۱۰ ۲۲:۲۴",
+      "timestamp": 1798755883,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
+    {
+      "id": "699ca564df2a8962709b18b97fa47f01",
+      "title": "مرام تمدن غرب به بیان سخنگوی سپاه: دروغ را بزرگ بگو، با جزئیات بگو و تکرار کن!",
+      "link": "https://www.isna.ir/news/1405101106488/%D9%85%D8%B1%D8%A7%D9%85-%D8%AA%D9%85%D8%AF%D9%86-%D8%BA%D8%B1%D8%A8-%D8%A8%D9%87-%D8%A8%DB%8C%D8%A7%D9%86-%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87-%D8%AF%D8%B1%D9%88%D8%BA-%D8%B1%D8%A7-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A8%DA%AF%D9%88-%D8%A8%D8%A7-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA",
+      "summary": "سخنگوی سپاه پاسداران انقلاب اسلامی در پیامی در شبکه اجتماعی ایکس (توئیتر) نوشت: «این بار، ما بازی را تمام خواهیم کرد.»",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۱۰ ۲۱:۲۳",
+      "timestamp": 1798752197,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": false
+    },
     {
       "id": "62f5a0a946d14e28dadde31918c8cd4b",
       "title": "«صالحیه» به کمک هوای تهران می‌آید؟ | پروژه ایران و چین برای احیاء تالاب صالحیه",
