@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۱۱ ۲۰:۵۱",
-  "generated_at": 1798836713,
+  "last_updated": "۱۴۰۵/۱۰/۱۱ ۲۲:۴۷",
+  "generated_at": 1798843651,
   "statistics": {
-    "total_count": 44,
-    "critical_count": 5,
-    "last24h_count": 5,
-    "top_category_24h": "💧 آب و تالاب (4 خبر)",
+    "total_count": 45,
+    "critical_count": 6,
+    "last24h_count": 4,
+    "top_category_24h": "💧 آب و تالاب (3 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 15
+        "count": 16
       },
       {
         "id": "governance",
@@ -72,7 +72,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 6,
+        "count": 7,
         "color": "#1a6b3a"
       }
     ]
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "f6d86d7c699d153eddd63e34f4e1ff6d",
+      "title": "پیام نماینده ولی فقیه در سپاه به مناسبت هفتمین سالگرد شهادت حاج قاسم سلیمانی",
+      "link": "https://www.isna.ir/news/1405101206855/%D9%BE%DB%8C%D8%A7%D9%85-%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D9%88%D9%84%DB%8C-%D9%81%D9%82%DB%8C%D9%87-%D8%AF%D8%B1-%D8%B3%D9%BE%D8%A7%D9%87-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D9%87%D9%81%D8%AA%D9%85%DB%8C%D9%86-%D8%B3%D8%A7%D9%84%DA%AF%D8%B1%D8%AF-%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D8%AD%D8%A7%D8%AC",
+      "summary": "در آستانه هفتمین سالگرد شهادت سپهبد شهید حاج قاسم سلیمانی، عبدالله حاجی صادقی، نماینده ولی فقیه در سپاه پاسداران انقلاب اسلامی پیامی را در خصوص این مناسبت صادر کرد.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۱۱ ۲۲:۰۲",
+      "timestamp": 1798840963,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": true
+    },
     {
       "id": "2687b71ef850e428025eb214c81add03",
       "title": "خونخواهی هیچ‌وقت از روی میز ایران کنار نرفته/ سردار عظمایی گفت مردم محکم در خیابان بمانند",
