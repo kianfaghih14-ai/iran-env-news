@@ -1,10 +1,10 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۱۱ ۰۹:۰۰",
-  "generated_at": 1798794017,
+  "last_updated": "۱۴۰۵/۱۰/۱۱ ۱۰:۵۷",
+  "generated_at": 1798801027,
   "statistics": {
-    "total_count": 45,
-    "critical_count": 4,
+    "total_count": 46,
+    "critical_count": 5,
     "last24h_count": 12,
     "top_category_24h": "💧 آب و تالاب (7 خبر)",
     "category_distribution": [
@@ -15,7 +15,7 @@
         "icon": "💧",
         "color": "#0284c7",
         "bg": "#e0f2fe",
-        "count": 14
+        "count": 15
       },
       {
         "id": "governance",
@@ -72,7 +72,7 @@
       },
       {
         "name": "ایسنا",
-        "count": 6,
+        "count": 7,
         "color": "#1a6b3a"
       }
     ]
@@ -120,6 +120,20 @@
     }
   ],
   "news": [
+    {
+      "id": "2ee909402767bb521027705cbc98fe04",
+      "title": "سخنگوی سپاه: ما حافظان تمدن هفت‌هزارساله ایران هستیم",
+      "link": "https://www.isna.ir/news/1405101106651/%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87-%D9%85%D8%A7-%D9%85%DB%8C%D8%B1%D8%A7%D8%AB-%D8%AF%D8%A7%D8%B1-%D8%AA%D9%85%D8%AF%D9%86-%D9%87%D9%81%D8%AA-%D9%87%D8%B2%D8%A7%D8%B1%D8%B3%D8%A7%D9%84%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%87%D8%B3%D8%AA%DB%8C%D9%85",
+      "summary": "سخنگوی سپاه پاسداران انقلاب اسلامی گفت: کشوری که عمر آن بیش از ۲۵۰ سال نیست و تاریخ شکل‌گیری آن با جنایت، تجاوز، غارت منابع دیگر کشورها و کشتار مردم همراه بوده، امروز در برابر تمدن هفت‌هزارساله ایران و تمدن ۱۴۰۰ ساله ایران اسلامی قرار گرفته است؛ ما امروز حافظان چنین میراثی هستیم.",
+      "source": "ایسنا",
+      "source_color": "#1a6b3a",
+      "published": "۱۴۰۵/۱۰/۱۱ ۱۰:۱۴",
+      "timestamp": 1798798444,
+      "categories": [
+        "wetlands_marine"
+      ],
+      "is_critical": true
+    },
     {
       "id": "47f913008562eb5dddeea44c74f1a268",
       "title": "معاون سپاه پاسداران: سردار سلیمانی جان و آبرویش را برای دین خدا و کرامت ملت ایران نثار کرد",
