@@ -1,12 +1,12 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۱۱ ۱۴:۵۹",
-  "generated_at": 1798815558,
+  "last_updated": "۱۴۰۵/۱۰/۱۱ ۱۶:۵۶",
+  "generated_at": 1798822586,
   "statistics": {
     "total_count": 45,
     "critical_count": 5,
-    "last24h_count": 7,
-    "top_category_24h": "💧 آب و تالاب (6 خبر)",
+    "last24h_count": 5,
+    "top_category_24h": "💧 آب و تالاب (4 خبر)",
     "category_distribution": [
       {
         "id": "wetlands_marine",
