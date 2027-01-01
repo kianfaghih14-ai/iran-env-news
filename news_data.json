@@ -1,11 +1,11 @@
 {
   "schema_version": "5.0",
-  "last_updated": "۱۴۰۵/۱۰/۱۱ ۱۰:۵۷",
-  "generated_at": 1798801027,
+  "last_updated": "۱۴۰۵/۱۰/۱۱ ۱۳:۰۶",
+  "generated_at": 1798808778,
   "statistics": {
-    "total_count": 46,
+    "total_count": 45,
     "critical_count": 5,
-    "last24h_count": 12,
+    "last24h_count": 9,
     "top_category_24h": "💧 آب و تالاب (7 خبر)",
     "category_distribution": [
       {
@@ -51,7 +51,7 @@
         "icon": "🏭",
         "color": "#6366f1",
         "bg": "#eef2ff",
-        "count": 7
+        "count": 6
       }
     ],
     "source_distribution": [
@@ -62,7 +62,7 @@
       },
       {
         "name": "همشهری",
-        "count": 14,
+        "count": 13,
         "color": "#33691e"
       },
       {
@@ -526,20 +526,6 @@
       "timestamp": 1798344356,
       "categories": [
         "wetlands_marine"
-      ],
-      "is_critical": false
-    },
-    {
-      "id": "5d0c4e470773c574e5a707c89eba672a",
-      "title": "تهران در صدر استان‌ های آلوده | تداوم آلودگی هوای کلانشهرها برای پنجمین روز پیاپی",
-      "link": "https://www.hamshahrionline.ir/news/1097924/%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%A2%D9%84%D9%88%D8%AF%D9%87-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7%DB%8C-%DA%A9%D9%84%D8%A7%D9%86%D8%B4%D9%87%D8%B1%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C",
-      "summary": "پایداری هوا، نبود وزش باد و فعالیت نداشتن سامانه‌های بارشی، آلودگی را برای پنجمین روز پیاپی در شهرها و مراکز جمعیتی کشور تشدید کرد و استان تهران با ۱۸ منطقه ناسالم در صدر مناطق آلوده قرار گرفت و شازند نیز به مرز وضعیت بسیار ناسالم رسید.",
-      "source": "همشهری",
-      "source_color": "#33691e",
-      "published": "۱۴۰۵/۱۰/۰۵ ۱۵:۴۸",
-      "timestamp": 1798300093,
-      "categories": [
-        "human_industrial"
       ],
       "is_critical": false
     },
